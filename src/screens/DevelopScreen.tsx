@@ -7,7 +7,7 @@ import { calcAge, formatAge } from '../engine/age';
 import { assessSpeech } from '../engine/speech';
 import { hashSeed } from '../engine/suggestions';
 import { formatVN, todayISO } from '../lib/date';
-import { ChildTabs, Disclaimer, Field, Seg, Sheet, Toggle2, TopBar, parseNumber, toast } from '../components/ui';
+import { ChildTabs, Disclaimer, Field, Seg, Sheet, Toggle2, TopBar, confirmDialog, parseNumber, toast } from '../components/ui';
 import { ActivityItem } from './LearnScreen';
 import { go } from '../lib/router';
 
@@ -142,7 +142,7 @@ function Speech({ child }: { child: Child }) {
             {logs.map((l) => (
               <li key={l.id} className="row">
                 <span className="grow"><b>{formatVN(l.date)}</b><br /><span className="muted small">~{l.wordCount} từ · câu {l.longestSentence} từ · người lạ hiểu {l.strangerPct}%{l.note ? ` · ${l.note}` : ''}</span></span>
-                <button className="btn sm ghost" onClick={() => { if (confirm('Xóa ghi nhận này?')) void remove('speech', l.id); }}>Xóa</button>
+                <button className="btn sm ghost" onClick={async () => { if (await confirmDialog('Xóa ghi nhận này?')) void remove('speech', l.id); }}>Xóa</button>
               </li>
             ))}
           </ul>

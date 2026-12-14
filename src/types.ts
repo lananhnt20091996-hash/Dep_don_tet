@@ -29,7 +29,7 @@ export interface Measurement extends BaseRecord {
 
 export type BlockType =
   | 'thuc-day' | 'an-chinh' | 'an-phu' | 'hoc' | 'van-dong' | 'choi'
-  | 'doc-truyen' | 'ngu-trua' | 'di-ngu' | 'man-hinh' | 'tieng-anh' | 'khac';
+  | 'doc-truyen' | 'ngu-trua' | 'di-ngu' | 'man-hinh' | 'tieng-anh' | 'truong' | 'khac';
 
 export interface ScheduleBlock {
   id: string;
@@ -37,13 +37,24 @@ export interface ScheduleBlock {
   minutes: number;
   type: BlockType;
   label: string;
+  /** Chỉ dùng cho khối `truong`: số phút ngủ trưa ước tính ở trường. */
+  napMinutes?: number;
+  /** Chỉ dùng cho khối `truong`: số phút vận động ước tính ở trường. */
+  activeMinutes?: number;
 }
 
 /** Lịch hằng ngày của một bé (id = childId). */
 export interface Schedule extends BaseRecord {
   childId: string;
   bandId: string;
+  /** Lịch ngày ở nhà (cuối tuần, nghỉ lễ). */
   blocks: ScheduleBlock[];
+  /** Lịch ngày đi học. Không có thì dùng khung mặc định theo tuổi. */
+  schoolBlocks?: ScheduleBlock[];
+  /** Các thứ đi học trong tuần (0 = Chủ nhật … 6 = Thứ bảy). Mặc định thứ 2–thứ 6. */
+  schoolDays?: number[];
+  /** Đang nghỉ học dài ngày (hè, Tết): mọi ngày dùng lịch ở nhà. */
+  schoolOff?: boolean;
 }
 
 /** Buổi học tiếng Anh cố định hằng tuần ở trung tâm. */

@@ -1,6 +1,6 @@
 // Lịch hằng ngày: chọn khung giờ mặc định theo tuổi, ghép buổi tiếng Anh, tính tổng ngủ/vận động/màn hình.
 import type { BlockType, EnglishClass, ScheduleBlock } from '../types';
-import { timeToMinutes } from '../lib/date';
+import { minutesToTime, timeToMinutes } from '../lib/date';
 
 export interface ScheduleBand {
   id: string;
@@ -11,8 +11,16 @@ export interface ScheduleBand {
   activityMinutes: number;
   activityNote: string;
   screenMaxMinutes: number;
-  blocks: { time: string; minutes: number; type: BlockType; label: string }[];
+  /** Khung giờ ngày ở nhà (cuối tuần, nghỉ lễ). */
+  blocks: TemplateBlock[];
+  /** Khung giờ ngày đi học. */
+  schoolBlocks?: TemplateBlock[];
 }
+
+type TemplateBlock = Omit<ScheduleBlock, 'id'>;
+
+/** Mặc định đi học từ thứ 2 đến thứ 6. */
+export const DEFAULT_SCHOOL_DAYS = [1, 2, 3, 4, 5];
 
 export function bandForAge(bands: ScheduleBand[], ageMonths: number): ScheduleBand {
   const found = bands.find((b) => ageMonths >= b.minMonths && ageMonths <= b.maxMonths);
@@ -22,6 +30,17 @@ export function bandForAge(bands: ScheduleBand[], ageMonths: number): ScheduleBa
 
 export function defaultBlocks(band: ScheduleBand): ScheduleBlock[] {
   return band.blocks.map((b, i) => ({ ...b, id: `${band.id}-${i + 1}` }));
+}
+
+/** Khung giờ mặc định cho ngày đi học (chưa có thì dùng tạm khung ngày ở nhà). */
+export function defaultSchoolBlocks(band: ScheduleBand): ScheduleBlock[] {
+  if (!band.schoolBlocks) return defaultBlocks(band);
+  return band.schoolBlocks.map((b, i) => ({ ...b, id: `${band.id}-t${i + 1}` }));
+}
+
+/** Hôm đó bé có đi học không. */
+export function isSchoolDay(weekdayIndex: number, schoolDays: number[] = DEFAULT_SCHOOL_DAYS, schoolOff = false): boolean {
+  return !schoolOff && schoolDays.includes(weekdayIndex);
 }
 
 export function sortBlocks<T extends { time: string }>(blocks: T[]): T[] {
@@ -35,9 +54,14 @@ function overlaps(aStart: number, aEnd: number, bStart: number, bEnd: number): b
   return aStart < bEnd && bStart < aEnd;
 }
 
+/** Sau buổi tiếng Anh buổi tối, dành chừng này phút về nhà – vệ sinh rồi mới đi ngủ. */
+export const AFTER_CLASS_MINUTES = 30;
+
 /**
  * Lịch của một ngày cụ thể: lịch nền + buổi tiếng Anh (nếu hôm đó có).
  * Ngày có tiếng Anh ở trung tâm thì bỏ giờ học ở nhà, và bỏ các khối linh hoạt trùng giờ.
+ * Buổi học kết thúc sát hoặc sau giờ ngủ thường ngày thì bỏ giờ đọc truyện trùng giờ
+ * và lùi giờ đi ngủ đến sau khi tan học 30 phút.
  */
 export function buildDaySchedule(base: ScheduleBlock[], classes: EnglishClass[], weekdayIndex: number): ScheduleBlock[] {
   const todays = classes.filter((c) => !c.deleted && c.weekday === weekdayIndex);
@@ -46,11 +70,19 @@ export function buildDaySchedule(base: ScheduleBlock[], classes: EnglishClass[],
   for (const c of todays) {
     const s = timeToMinutes(c.start);
     const e = Math.max(timeToMinutes(c.end), s + 15);
+    const bed = blocks.find((b) => b.type === 'di-ngu');
+    const late = !!bed && timeToMinutes(bed.time) > s && timeToMinutes(bed.time) < e + AFTER_CLASS_MINUTES;
     blocks = blocks.filter((b) => {
-      if (!FLEXIBLE.includes(b.type)) return true;
+      if (!FLEXIBLE.includes(b.type) && !(late && b.type === 'doc-truyen')) return true;
       const bs = timeToMinutes(b.time);
       return !overlaps(bs, bs + Math.max(b.minutes, 1), s, e);
     });
+    if (late && bed) {
+      blocks = blocks.map((b) =>
+        b.id === bed.id ? { ...b, time: minutesToTime(e + AFTER_CLASS_MINUTES), label: 'Đi ngủ (muộn hơn vì có buổi tiếng Anh)' } : b,
+      );
+      blocks.push({ id: `ta-ve-${c.id}`, time: minutesToTime(e), minutes: AFTER_CLASS_MINUTES, type: 'khac', label: 'Về nhà, vệ sinh, chuẩn bị đi ngủ' });
+    }
     blocks.push({
       id: `ta-${c.id}`,
       time: c.start,
@@ -71,6 +103,8 @@ export interface ScheduleTotals {
   sleepMinutes: number;
   activeMinutes: number;
   screenMinutes: number;
+  /** true nếu tổng có cộng số phút ước tính ở trường */
+  estimated: boolean;
 }
 
 export function scheduleTotals(blocks: ScheduleBlock[]): ScheduleTotals {
@@ -81,7 +115,15 @@ export function scheduleTotals(blocks: ScheduleBlock[]): ScheduleTotals {
     night = (timeToMinutes(wake.time) - timeToMinutes(bed.time) + 1440) % 1440;
   }
   const sum = (t: BlockType) => blocks.filter((b) => b.type === t).reduce((s, b) => s + b.minutes, 0);
-  return { sleepMinutes: night + sum('ngu-trua'), activeMinutes: sum('van-dong'), screenMinutes: sum('man-hinh') };
+  const school = blocks.filter((b) => b.type === 'truong');
+  const schoolNap = school.reduce((s, b) => s + (b.napMinutes ?? 0), 0);
+  const schoolActive = school.reduce((s, b) => s + (b.activeMinutes ?? 0), 0);
+  return {
+    sleepMinutes: night + sum('ngu-trua') + schoolNap,
+    activeMinutes: sum('van-dong') + schoolActive,
+    screenMinutes: sum('man-hinh'),
+    estimated: school.length > 0,
+  };
 }
 
 export interface ScheduleCheck {
@@ -93,14 +135,15 @@ export function checkSchedule(band: ScheduleBand, totals: ScheduleTotals): { sle
   const h = totals.sleepMinutes / 60;
   const [lo, hi] = band.sleepHours;
   const fmt = (n: number) => (Math.round(n * 10) / 10).toString().replace('.', ',');
+  const est = totals.estimated ? ', có tính phần ước tính ở trường' : '';
   return {
     sleep: {
       ok: h >= lo && h <= hi,
-      text: `Ngủ ${fmt(h)} giờ/ngày (mục tiêu ${lo}–${hi} giờ)`,
+      text: `Ngủ ${fmt(h)} giờ/ngày (mục tiêu ${lo}–${hi} giờ${est})`,
     },
     active: {
       ok: totals.activeMinutes >= band.activityMinutes,
-      text: `Vận động ${totals.activeMinutes} phút (mục tiêu từ ${band.activityMinutes} phút)`,
+      text: `Vận động ${totals.activeMinutes} phút (mục tiêu từ ${band.activityMinutes} phút${est})`,
     },
     screen: {
       ok: totals.screenMinutes < band.screenMaxMinutes,

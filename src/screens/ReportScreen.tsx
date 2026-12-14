@@ -13,7 +13,8 @@ import { ADVICE_LABEL } from '../engine/who';
 import { addDays, formatShort, formatVN, startOfWeek, todayISO } from '../lib/date';
 import { ChildTabs, TopBar, formatNumber, toast } from '../components/ui';
 import { elementToPdf } from '../lib/pdf';
-import { saveFile } from '../lib/download';
+import { lastSaveProblem, saveFile } from '../lib/download';
+import { IS_ARTIFACT } from '../platform';
 import { HEALTH_DISCLAIMER } from '../data';
 
 const EAT_LABEL: Record<string, string> = { tot: 'ăn tốt', vua: 'ăn vừa', kem: 'ăn kém' };
@@ -60,11 +61,12 @@ export function ReportScreen() {
     setBusy(true);
     try {
       const blob = await elementToPdf(ref.current);
-      await saveFile(`bao-cao-tuan-${child.id}-${weekStart}.pdf`, blob);
-      toast('Đã tạo file PDF');
+      const result = await saveFile(`bao-cao-tuan-${child.id}-${weekStart}.pdf`, blob);
+      if (result === 'da-luu') toast('Đã tạo file PDF');
+      else if (result === 'khong-luu-duoc') toast(lastSaveProblem);
     } catch (e) {
       console.error(e);
-      toast('Chưa tạo được PDF – mẹ thử nút In nhé');
+      toast(IS_ARTIFACT ? 'Chưa tạo được PDF – mẹ thử lại nhé' : 'Chưa tạo được PDF – mẹ thử nút In nhé');
     } finally {
       setBusy(false);
     }
@@ -135,7 +137,7 @@ export function ReportScreen() {
 
       <div className="row mt no-print">
         <button className="btn grow" disabled={busy} onClick={exportPdf}>{busy ? 'Đang tạo PDF…' : '⬇ Xuất PDF'}</button>
-        <button className="btn ghost" onClick={() => window.print()}>In</button>
+        {!IS_ARTIFACT && <button className="btn ghost" onClick={() => window.print()}>In</button>}
       </div>
     </>
   );

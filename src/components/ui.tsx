@@ -125,6 +125,54 @@ export function ToastHost() {
   return msg ? <div className="toast" role="status">{msg}</div> : null;
 }
 
+interface ConfirmState {
+  message: string;
+  okLabel: string;
+  danger: boolean;
+  resolve: (ok: boolean) => void;
+}
+let confirmSetter: ((s: ConfirmState | null) => void) | null = null;
+
+/**
+ * Hỏi lại trước khi làm việc khó hoàn tác. Dùng hộp thoại của app thay cho `confirm()` của trình duyệt
+ * (bị chặn khi app chạy nhúng trong trang khác).
+ */
+export function confirmDialog(message: string, okLabel = 'Xóa', danger = true): Promise<boolean> {
+  return new Promise((resolve) => {
+    if (!confirmSetter) {
+      resolve(false);
+      return;
+    }
+    confirmSetter({ message, okLabel, danger, resolve });
+  });
+}
+
+export function ConfirmHost() {
+  const [state, setState] = useState<ConfirmState | null>(null);
+  useEffect(() => {
+    confirmSetter = setState;
+    return () => {
+      confirmSetter = null;
+    };
+  }, []);
+  if (!state) return null;
+  const answer = (ok: boolean) => {
+    state.resolve(ok);
+    setState(null);
+  };
+  return (
+    <div className="confirm-back" onClick={() => answer(false)}>
+      <div className="confirm" role="alertdialog" aria-modal="true" aria-label={state.message} onClick={(e) => e.stopPropagation()}>
+        <p>{state.message}</p>
+        <div className="row mt">
+          <button className="btn ghost grow" onClick={() => answer(false)}>Không</button>
+          <button className={`btn grow${state.danger ? ' danger' : ''}`} onClick={() => answer(true)}>{state.okLabel}</button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 /** Đổi chuỗi người dùng gõ ("17,5" hoặc "17.5") thành số. */
 export function parseNumber(text: string): number | undefined {
   const t = text.trim().replace(',', '.');

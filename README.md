@@ -10,9 +10,23 @@
 | **Sức khỏe** | Nhập chiều cao, cân nặng; biểu đồ chuẩn WHO bé trai (chiều cao, cân nặng, BMI theo tuổi) với vùng −2SD…+2SD và đường trung vị; diễn giải bằng lời. Nhật ký ốm/sốt, thuốc, đi khám; nhắc khám định kỳ 6 tháng. Dinh dưỡng theo tuổi. *Không có mục tiêm chủng.* |
 | **Phát triển** | Mốc phát triển theo tuổi (5 lĩnh vực), theo dõi ngôn ngữ của Minh Trí kèm trò chơi luyện nói, gợi ý ứng xử với cảm xúc. |
 | **Học tập** | Lộ trình tiền tiểu học 12 tuần × 5 buổi cho Quốc Trí (Tiếng Việt, Toán, Viết), lịch + bài tập tiếng Anh ở trung tâm, học qua chơi cho Minh Trí. |
-| **Thêm** | Lịch hằng ngày (chỉnh giờ), báo cáo tuần (xuất PDF), nhắc việc, góc thần số học, sao lưu/khôi phục, đổi mã PIN. |
+| **Thêm** | Lịch hằng ngày (ngày đi học / ngày ở nhà, chỉnh giờ), báo cáo tuần (xuất PDF), nhắc việc, góc thần số học, sao lưu/khôi phục, đổi mã PIN. |
 
 An toàn: mọi lời khuyên sức khỏe kèm câu *“Thông tin tham khảo, không thay thế bác sĩ.”*; app không đưa liều thuốc; khi mẹ nhập dấu hiệu nguy hiểm (co giật, khó thở, sốt cao kéo dài…) app hiện **“Đưa bé đi khám ngay”**. Thần số học chỉ dùng để chọn lời khen và chủ đề trò chơi.
+
+## Mở ngay trên điện thoại (không cần Vercel)
+
+App có một bản chạy thẳng trong trang Claude (artifact) – mở link là dùng, dữ liệu lưu riêng theo tài khoản Claude của mẹ nên mở trên điện thoại hay máy tính đều thấy như nhau.
+
+- Bản này **không** có thông báo đẩy, không cài được lên màn hình chính như PWA và cần có mạng. Nhắc giờ thì dùng **Thêm → Nhắc việc → Thêm vào Lịch điện thoại**.
+- Đóng gói bản này: `npm run build:artifact` → ra đúng một file `dist-artifact/index.html`, rồi đưa file đó lên artifact “Nhà Trí” (khai báo các quyền `db`, `user`, `downloads`, `ui`).
+- Khác biệt so với bản PWA nằm ở `src/platform.ts` (cờ `IS_ARTIFACT`): lưu trữ dùng `src/storage/claudedb.ts`, đường đi trang giữ trong bộ nhớ (`src/lib/router.ts`), tải file đi qua trang Claude (`src/lib/download.ts`).
+
+## Lịch đi học và tiếng Anh
+
+- Hai bé học mầm non **8:00–17:00, thứ 2 đến thứ 6**. Mỗi bé có 2 khung giờ: **ngày đi học** (sáng ở nhà → ở trường → chiều tối ở nhà) và **ngày ở nhà** (cuối tuần, nghỉ lễ). Trong **Thêm → Lịch hằng ngày** mẹ đổi được thứ đi học, sửa từng mục, hoặc bật “Đang nghỉ học dài ngày”.
+- Số phút ngủ trưa và vận động ở trường là **ước tính** (sửa được khi chạm vào mục “Ở trường”), dùng để so với mục tiêu ngủ và vận động theo tuổi.
+- Trí Anh học tiếng Anh **thứ 2, 4, 5 lúc 19:45–21:15** (đã nhập sẵn, sửa ở **Học tập → Tiếng Anh**). Những ngày đó app bỏ giờ học ở nhà và giờ đọc truyện trùng giờ, lùi giờ ngủ đến 21:45 (tan học 30 phút). Vì vậy bài tiền tiểu học rơi vào 4 buổi/tuần (thứ 3, 6, 7, Chủ nhật): 60 buổi sẽ đi trong khoảng 15 tuần thay vì 12.
 
 ## Chạy trên máy tính
 
@@ -24,6 +38,7 @@ npm run dev        # chạy thử, mở http://localhost:5173
 npm test           # chạy unit test
 npm run build      # đóng gói vào thư mục dist/
 npm run preview    # xem thử bản đã đóng gói (có service worker, cài được như PWA)
+npm run build:artifact   # bản một file để mở trong trang Claude (dist-artifact/index.html)
 ```
 
 Lần mở đầu tiên app yêu cầu tạo mã PIN 4 số. Quên mã: bấm “Quên mã PIN?” và nhập ngày sinh của Quốc Trí (01/03/2021) để đặt lại.
@@ -57,7 +72,7 @@ Toàn bộ nội dung nằm trong `src/data/`, là file JSON – sửa chữ tro
 | File | Nội dung |
 | --- | --- |
 | `curriculum/tuan-01.json` … `tuan-12.json` | **Giáo án**: mỗi tuần một file, 5 buổi |
-| `children.json` | Hồ sơ hai bé và số đo ban đầu (chỉ dùng cho lần khởi tạo đầu tiên) |
+| `children.json` | Hồ sơ hai bé, số đo ban đầu, lịch tiếng Anh và các thứ đi học (chỉ dùng cho lần khởi tạo đầu tiên) |
 | `milestones.json` | Mốc phát triển theo tuổi + việc tập cùng con |
 | `activities.json` | Hoạt động cho Minh Trí, việc hai anh em làm chung, trò chơi luyện nói |
 | `suggestions.json` | Kho gợi ý hằng ngày |
@@ -111,7 +126,7 @@ src/
   engine/      Bộ quy tắc thuần, có unit test (engine.test.ts)
     age.ts          tính tuổi (năm + tháng)
     who.ts          tra bảng WHO, z-score, phân vùng, tụt kênh, diễn giải
-    schedule.ts     lịch theo tuổi, ghép buổi tiếng Anh, kiểm tra mục tiêu ngủ/vận động
+    schedule.ts     lịch theo tuổi (ngày đi học / ngày ở nhà), ghép buổi tiếng Anh, kiểm tra mục tiêu ngủ/vận động
     suggestions.ts  sinh 3–5 gợi ý mỗi ngày, tránh lặp
     review.ts       buổi kế tiếp, chọn nội dung cần ôn
     sibling.ts      việc cho em khi mẹ dạy anh
@@ -120,11 +135,12 @@ src/
     health.ts       nhắc khám định kỳ
     numerology.ts   số chủ đạo
     report.ts       báo cáo tuần
-  storage/     Lớp lưu trữ: IndexedDB, sao lưu JSON, khung đồng bộ cloud
+  storage/     Lớp lưu trữ: IndexedDB, lưu theo tài khoản Claude (claudedb.ts), sao lưu JSON, khung đồng bộ cloud
   state/       Trạng thái app (React context) và các phép ghép dữ liệu
   screens/     Các màn hình
   components/  Thành phần dùng chung, biểu đồ tăng trưởng
   lib/         Ngày tháng, định tuyến, PIN, thông báo, .ics, PDF
+  platform.ts  Cờ IS_ARTIFACT: bản PWA hay bản chạy trong trang Claude
 ```
 
 ### Bộ quy tắc gợi ý (tóm tắt)
@@ -142,14 +158,15 @@ Việc đã làm trong 3 ngày gần đây không được gợi ý lại. Thầ
 
 ## Dữ liệu, sao lưu, đồng bộ
 
-- Dữ liệu lưu trong **IndexedDB** của trình duyệt trên máy. Xóa dữ liệu trình duyệt hoặc gỡ app sẽ mất dữ liệu → vào **Thêm → Sao lưu & khôi phục** để tạo file JSON định kỳ (nên mỗi tuần) và cất vào Zalo/Drive/iCloud.
+- **Bản trong trang Claude:** dữ liệu lưu theo tài khoản Claude (mỗi bản ghi một tài liệu trong vùng riêng của người dùng), không mất khi đổi máy. Vẫn nên thỉnh thoảng tạo file sao lưu.
+- **Bản PWA:** dữ liệu lưu trong **IndexedDB** của trình duyệt trên máy. Xóa dữ liệu trình duyệt hoặc gỡ app sẽ mất dữ liệu → vào **Thêm → Sao lưu & khôi phục** để tạo file JSON định kỳ (nên mỗi tuần) và cất vào Zalo/Drive/iCloud.
 - Mã PIN chỉ là khóa màn hình, không mã hóa dữ liệu.
 - **Đồng bộ cloud sau này:** mọi bản ghi đều có `id`, `updatedAt` và xóa mềm (`deleted`). Chỉ cần viết một lớp theo giao diện `CloudSync` trong `src/storage/types.ts` (hai hàm `push`, `pull`) cho Supabase hoặc Firebase rồi gọi `syncOnce()` trong `src/storage/sync.ts`; phần còn lại của app không phải đổi. Quy tắc gộp: bản sửa sau cùng thắng.
 
 ## Nhắc việc
 
 - **Thông báo trong app** (Thêm → Nhắc việc): dùng thông báo cục bộ của trình duyệt. Trình duyệt chỉ cho hẹn giờ khi app đang mở hoặc vừa chuyển sang app khác, nên không nhắc được khi app đã đóng hẳn. Trên iPhone cần cài app lên màn hình chính (iOS 16.4 trở lên).
-- **Thêm vào Lịch điện thoại**: tải file `.ics` của từng bé, mở bằng app Lịch – nhắc mỗi ngày kể cả khi Nhà Trí đang đóng.
+- **Thêm vào Lịch điện thoại**: tải file `.ics` của từng bé, mở bằng app Lịch – nhắc theo đúng ngày đi học, ngày ở nhà và ngày có tiếng Anh, kể cả khi Nhà Trí đang đóng.
 - Muốn có Web Push thật (nhắc khi app đóng) cần thêm một máy chủ gửi push (ví dụ Supabase Edge Functions + khóa VAPID); khung service worker đã sẵn.
 
 ## Giới hạn hiện tại

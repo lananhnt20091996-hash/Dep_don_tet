@@ -6,7 +6,7 @@ import { curriculumWeeks, playActivities, sessions } from '../data';
 import { curriculumProgress, nextSession, reviewStatus } from '../engine/review';
 import { hashSeed } from '../engine/suggestions';
 import { formatShort, formatVN, todayISO, WEEKDAY_NAMES } from '../lib/date';
-import { Field, Seg, Sheet, TopBar, toast } from '../components/ui';
+import { Field, Seg, Sheet, TopBar, confirmDialog, toast } from '../components/ui';
 import { go } from '../lib/router';
 
 type Tab = 'lo-trinh' | 'tieng-anh' | 'tri-em';
@@ -136,7 +136,7 @@ function English({ child }: { child: Child }) {
           {classes.map((c) => (
             <li key={c.id} className="row">
               <span className="grow"><b>{WEEKDAY_NAMES[c.weekday]}</b> · {c.start}–{c.end}{c.place && <><br /><span className="muted small">{c.place}</span></>}</span>
-              <button className="btn sm ghost" onClick={() => { if (confirm('Xóa buổi học này?')) void remove('englishClasses', c.id); }}>Xóa</button>
+              <button className="btn sm ghost" onClick={async () => { if (await confirmDialog('Xóa buổi học này?')) void remove('englishClasses', c.id); }}>Xóa</button>
             </li>
           ))}
         </ul>

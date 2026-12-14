@@ -2,16 +2,17 @@
 import { useRef, useState } from 'react';
 import type { BlockType } from '../types';
 import { useStore } from '../state/store';
-import { baseBlocks } from '../state/selectors';
+import { weekBlocks } from '../state/selectors';
 import { numerology, scheduleTypes } from '../data';
 import { lifePathNumber } from '../engine/numerology';
 import { exportBackup, importBackup, parseBackup } from '../storage/backup';
 import type { BackupFile } from '../storage/types';
 import { buildIcs } from '../lib/ics';
-import { saveFile } from '../lib/download';
+import { lastSaveProblem, saveFile } from '../lib/download';
+import { IS_ARTIFACT } from '../platform';
 import { notifyPermission, notifySupported, requestNotify, showNotification } from '../lib/notify';
 import { formatVN, todayISO } from '../lib/date';
-import { Avatar, Field, TopBar, toast } from '../components/ui';
+import { Avatar, Field, TopBar, confirmDialog, toast } from '../components/ui';
 import { CreatePin } from './Lock';
 
 export function NumerologyScreen() {
@@ -77,10 +78,11 @@ export function RemindersScreen() {
     const child = data.children.find((c) => c.id === childId);
     if (!child) return;
     const ics = buildIcs({
-      childName: child.nickname, startDate: todayISO(), blocks: baseBlocks(data, child, todayISO()),
-      classes: data.englishClasses.filter((c) => c.childId === child.id), leadMinutes: settings.notifyLeadMinutes, types: settings.notifyTypes,
+      childName: child.nickname, startDate: todayISO(), week: weekBlocks(data, child, todayISO()),
+      leadMinutes: settings.notifyLeadMinutes, types: settings.notifyTypes,
     });
-    await saveFile(`lich-${child.id}.ics`, new Blob([ics], { type: 'text/calendar' }));
+    const result = await saveFile(`lich-${child.id}.ics`, new Blob([ics], { type: 'text/calendar' }));
+    if (result === 'khong-luu-duoc') toast(lastSaveProblem);
   };
 
   return (
@@ -88,7 +90,9 @@ export function RemindersScreen() {
       <TopBar title="Nhắc việc" backTo="/them" />
       <div className="card">
         <h2>Thông báo trên điện thoại</h2>
-        {!notifySupported() ? (
+        {IS_ARTIFACT ? (
+          <div className="note info">Bản mở trong Claude không tự gửi thông báo được. Mẹ dùng mục “Thêm vào Lịch điện thoại” bên dưới để điện thoại nhắc đúng giờ.</div>
+        ) : !notifySupported() ? (
           <div className="note warn">Trình duyệt này chưa hỗ trợ thông báo. Trên iPhone: mở bằng Safari, bấm Chia sẻ → “Thêm vào Màn hình chính”, rồi mở app từ màn hình chính.</div>
         ) : settings.notifyEnabled && perm === 'granted' ? (
           <>
@@ -104,7 +108,7 @@ export function RemindersScreen() {
             <button className="btn block" onClick={enable}>Bật nhắc việc</button>
           </>
         )}
-        <p className="muted small mt">Lưu ý: thông báo này chỉ hoạt động khi Nhà Trí đang mở hoặc vừa chuyển sang app khác. Muốn nhắc cả khi đã đóng app, dùng mục “Thêm vào Lịch điện thoại” bên dưới.</p>
+        {!IS_ARTIFACT && <p className="muted small mt">Lưu ý: thông báo này chỉ hoạt động khi Nhà Trí đang mở hoặc vừa chuyển sang app khác. Muốn nhắc cả khi đã đóng app, dùng mục “Thêm vào Lịch điện thoại” bên dưới.</p>}
       </div>
 
       <div className="card">
@@ -127,7 +131,7 @@ export function RemindersScreen() {
 
       <div className="card">
         <h2>Thêm vào Lịch điện thoại</h2>
-        <p className="muted small mb">Tải file lịch (.ics) rồi mở bằng app Lịch của điện thoại. Lịch sẽ lặp lại mỗi ngày kèm chuông báo, kể cả khi Nhà Trí đang đóng. Khi mẹ đổi giờ trong app, cần tải lại file.</p>
+        <p className="muted small mb">Tải file lịch (.ics) rồi mở bằng app Lịch của điện thoại. Lịch lặp lại hằng tuần theo đúng ngày đi học, ngày ở nhà và ngày có tiếng Anh, kèm chuông báo, kể cả khi Nhà Trí đang đóng. Khi mẹ đổi giờ trong app, cần tải lại file.</p>
         <div className="row wrap">
           {data.children.map((c) => <button key={c.id} className="btn sm soft" onClick={() => void exportIcs(c.id)}>⬇ Lịch của {c.nickname}</button>)}
         </div>
@@ -137,14 +141,16 @@ export function RemindersScreen() {
 }
 
 export function BackupScreen() {
-  const { store, settings, save, reload, volatile, data } = useStore();
+  const { store, settings, save, reload, volatile, cloud, data } = useStore();
   const input = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<BackupFile | null>(null);
   const [error, setError] = useState('');
 
   const doExport = async () => {
     const backup = await exportBackup(store);
-    await saveFile(`nha-tri-sao-luu-${todayISO()}.json`, new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
+    const result = await saveFile(`nha-tri-sao-luu-${todayISO()}.json`, new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
+    if (result === 'khong-luu-duoc') toast(lastSaveProblem);
+    if (result !== 'da-luu') return;
     await save('settings', { ...settings, lastBackupAt: Date.now() });
     toast('Đã tạo file sao lưu');
   };
@@ -161,7 +167,7 @@ export function BackupScreen() {
   };
   const doImport = async (mode: 'thay-the' | 'gop') => {
     if (!pending) return;
-    if (mode === 'thay-the' && !confirm('Thay toàn bộ dữ liệu hiện có bằng dữ liệu trong file?')) return;
+    if (mode === 'thay-the' && !(await confirmDialog('Thay toàn bộ dữ liệu hiện có bằng dữ liệu trong file?', 'Thay thế'))) return;
     await importBackup(store, pending, mode);
     setPending(null);
     await reload();
@@ -175,7 +181,9 @@ export function BackupScreen() {
       {volatile && <div className="note danger mb">Trình duyệt đang chặn lưu dữ liệu – hãy sao lưu ngay trước khi đóng app.</div>}
       <div className="card">
         <h2>Sao lưu ra file</h2>
-        <p className="muted">Dữ liệu của Nhà Trí chỉ nằm trên điện thoại này. Mẹ nên sao lưu mỗi tuần và cất file vào Zalo, Google Drive hoặc iCloud.</p>
+        <p className="muted">{cloud
+          ? 'Dữ liệu của Nhà Trí lưu theo tài khoản Claude của mẹ, mở trên máy nào cũng thấy. Thỉnh thoảng mẹ vẫn nên tạo một file sao lưu để giữ riêng.'
+          : 'Dữ liệu của Nhà Trí chỉ nằm trên điện thoại này. Mẹ nên sao lưu mỗi tuần và cất file vào Zalo, Google Drive hoặc iCloud.'}</p>
         <p className="mt">Lần sao lưu gần nhất: <b>{settings.lastBackupAt ? new Date(settings.lastBackupAt).toLocaleString('vi-VN') : 'chưa có'}</b></p>
         <p className="muted small">Đang lưu {data.days.length} ngày nhật ký, {data.measurements.length} lần đo, {data.lessons.length} buổi học.</p>
         <button className="btn block mt" onClick={doExport}>⬇ Tạo file sao lưu (JSON)</button>
@@ -225,12 +233,12 @@ export function SettingsScreen() {
         <h2>Về Nhà Trí</h2>
         <p>App giúp mẹ theo dõi, chăm sóc và dạy hai bé Quốc Trí và Minh Trí mỗi ngày.</p>
         <ul className="steps">
-          <li>Dữ liệu chỉ lưu trên máy này, không gửi đi đâu.</li>
+          <li>{IS_ARTIFACT ? 'Dữ liệu lưu riêng theo tài khoản Claude của mẹ; người khác mở trang này không thấy.' : 'Dữ liệu chỉ lưu trên máy này, không gửi đi đâu.'}</li>
           <li>Chuẩn tăng trưởng: WHO 2006 (0–5 tuổi) và WHO 2007 (5–19 tuổi), bảng số liệu nhúng sẵn trong app.</li>
           <li>Thông tin sức khỏe chỉ để tham khảo, không thay thế bác sĩ. App không đưa liều thuốc.</li>
           <li>App không có mục tiêm chủng.</li>
         </ul>
-        <p className="muted small mt">Phiên bản 1.0.0</p>
+        <p className="muted small mt">Phiên bản 1.1.0</p>
       </div>
     </>
   );

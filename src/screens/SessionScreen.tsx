@@ -6,7 +6,7 @@ import { playActivities, sessions, siblingActivities } from '../data';
 import { pickReviewItems, type ReviewPick } from '../engine/review';
 import { pickSiblingActivities } from '../engine/sibling';
 import { formatVN, todayISO } from '../lib/date';
-import { Field, Toggle2, TopBar, toast } from '../components/ui';
+import { Field, Toggle2, TopBar, confirmDialog, toast } from '../components/ui';
 import { ActivityItem } from './LearnScreen';
 import { replace } from '../lib/router';
 
@@ -125,7 +125,7 @@ export function SessionScreen({ id }: { id: string }) {
         <Field label="Ghi chú (không bắt buộc)"><textarea value={note} onChange={(e) => setNote(e.target.value)} placeholder="Con thích phần nào, vướng chỗ nào…" /></Field>
         <button className="btn block" onClick={submit}>{record ? 'Lưu thay đổi' : '✓ Đánh dấu đã học'}</button>
         {record && (
-          <button className="btn block danger mt" onClick={() => { if (confirm('Bỏ đánh dấu đã học buổi này?')) { void remove('lessons', record.id); replace('/hoc'); } }}>Bỏ đánh dấu đã học</button>
+          <button className="btn block danger mt" onClick={async () => { if (await confirmDialog('Bỏ đánh dấu đã học buổi này?', 'Bỏ đánh dấu')) { void remove('lessons', record.id); replace('/hoc'); } }}>Bỏ đánh dấu đã học</button>
         )}
       </div>
     </>

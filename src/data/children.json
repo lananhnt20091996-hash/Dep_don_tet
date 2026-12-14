@@ -29,5 +29,15 @@
   "measurements": [
     { "childId": "quoc-tri", "date": "2026-12-14", "heightCm": 109, "weightKg": 17.5 },
     { "childId": "minh-tri", "date": "2026-12-14", "heightCm": 97, "weightKg": 16.2 }
-  ]
+  ],
+  "englishClasses": [
+    { "childId": "quoc-tri", "weekday": 1, "start": "19:45", "end": "21:15" },
+    { "childId": "quoc-tri", "weekday": 3, "start": "19:45", "end": "21:15" },
+    { "childId": "quoc-tri", "weekday": 4, "start": "19:45", "end": "21:15" }
+  ],
+  "school": {
+    "start": "08:00",
+    "end": "17:00",
+    "days": [1, 2, 3, 4, 5]
+  }
 }

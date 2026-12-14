@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { useStore } from '../state/store';
 import { hashPin, makeSalt } from '../lib/pin';
 import { parseVN } from '../lib/date';
+import logo from '../assets/logo.svg';
 
 const KEYS = ['1', '2', '3', '4', '5', '6', '7', '8', '9'];
 
@@ -23,7 +24,7 @@ export function PinPad({ title, hint, error, onDone, footer }: {
   };
   return (
     <div className="lock">
-      <img src="favicon.svg" alt="" width={72} height={72} />
+      <img src={logo} alt="" width={72} height={72} />
       <h1>{title}</h1>
       {hint && <p className="muted">{hint}</p>}
       <div className="dots" aria-label={`Đã nhập ${pin.length} trên 4 số`}>

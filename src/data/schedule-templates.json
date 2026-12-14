@@ -1,5 +1,5 @@
 {
-  "ghiChu": "Khung giờ mặc định theo độ tuổi. minMonths/maxMonths tính bằng tháng tuổi. Mục tiêu ngủ: 3–5 tuổi 10–13 giờ, từ 6 tuổi 9–12 giờ (dưới 3 tuổi: 11–14 giờ). Vận động: 3–4 tuổi ít nhất 180 phút/ngày; từ 5 tuổi ít nhất 60 phút vận động mạnh. Màn hình: dưới 60 phút/ngày.",
+  "ghiChu": "Khung giờ mặc định theo độ tuổi. minMonths/maxMonths tính bằng tháng tuổi. Mục tiêu ngủ: 3–5 tuổi 10–13 giờ, từ 6 tuổi 9–12 giờ (dưới 3 tuổi: 11–14 giờ). Vận động: 3–4 tuổi ít nhất 180 phút/ngày; từ 5 tuổi ít nhất 60 phút vận động mạnh. Màn hình: dưới 60 phút/ngày. Mỗi độ tuổi có 2 khung: `blocks` cho ngày ở nhà (cuối tuần, nghỉ lễ) và `schoolBlocks` cho ngày đi học. Khối `truong` có `napMinutes` và `activeMinutes` là số phút ngủ trưa / vận động ƯỚC TÍNH ở trường, dùng để cộng vào tổng ngủ và vận động.",
   "types": {
     "thuc-day": { "label": "Thức dậy", "icon": "🌤️" },
     "an-chinh": { "label": "Bữa chính", "icon": "🍚" },
@@ -12,7 +12,8 @@
     "di-ngu": { "label": "Đi ngủ", "icon": "🌙" },
     "man-hinh": { "label": "Màn hình", "icon": "📺" },
     "tieng-anh": { "label": "Tiếng Anh ở trung tâm", "icon": "🔤" },
-    "khac": { "label": "Việc khác", "icon": "📌" }
+    "khac": { "label": "Việc khác", "icon": "📌" },
+    "truong": { "label": "Ở trường", "icon": "🏫" }
   },
   "bands": [
     {
@@ -38,6 +39,17 @@
         { "time": "16:15", "minutes": 75, "type": "van-dong", "label": "Chơi vận động ngoài trời" },
         { "time": "17:45", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
         { "time": "19:15", "minutes": 30, "type": "choi", "label": "Chơi yên tĩnh cạnh anh" },
+        { "time": "20:00", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện tranh" },
+        { "time": "20:30", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ],
+      "schoolBlocks": [
+        { "time": "06:30", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, vệ sinh, thay đồ (cho con tự làm phần con làm được)" },
+        { "time": "07:00", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "08:00", "minutes": 540, "type": "truong", "label": "Ở trường mầm non (ăn trưa, ngủ trưa, học và chơi ở lớp)", "napMinutes": 120, "activeMinutes": 120 },
+        { "time": "17:15", "minutes": 60, "type": "van-dong", "label": "Chạy nhảy ngoài trời sau giờ học" },
+        { "time": "18:15", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:00", "minutes": 15, "type": "hoc", "label": "Học qua chơi + luyện nói" },
+        { "time": "19:20", "minutes": 30, "type": "choi", "label": "Chơi yên tĩnh cạnh anh, tự làm việc nhỏ" },
         { "time": "20:00", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện tranh" },
         { "time": "20:30", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
       ]
@@ -67,6 +79,17 @@
         { "time": "19:15", "minutes": 30, "type": "choi", "label": "Chơi yên tĩnh cạnh anh" },
         { "time": "20:00", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện tranh" },
         { "time": "20:30", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ],
+      "schoolBlocks": [
+        { "time": "06:30", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, tự vệ sinh, tự thay đồ" },
+        { "time": "07:00", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "08:00", "minutes": 540, "type": "truong", "label": "Ở trường mầm non (ăn trưa, ngủ trưa, học và chơi ở lớp)", "napMinutes": 105, "activeMinutes": 120 },
+        { "time": "17:15", "minutes": 60, "type": "van-dong", "label": "Chạy nhảy ngoài trời sau giờ học" },
+        { "time": "18:15", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:00", "minutes": 20, "type": "hoc", "label": "Học qua chơi + luyện nói" },
+        { "time": "19:25", "minutes": 30, "type": "choi", "label": "Chơi yên tĩnh cạnh anh, tự làm việc nhỏ" },
+        { "time": "20:00", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện tranh" },
+        { "time": "20:30", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
       ]
     },
     {
@@ -92,6 +115,16 @@
         { "time": "19:15", "minutes": 35, "type": "hoc", "label": "Học cùng mẹ (tiền tiểu học)" },
         { "time": "20:15", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện trước khi ngủ" },
         { "time": "20:45", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ],
+      "schoolBlocks": [
+        { "time": "06:30", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, tự vệ sinh, tự thay đồ" },
+        { "time": "07:00", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "08:00", "minutes": 540, "type": "truong", "label": "Ở trường mầm non (ăn trưa, ngủ trưa, học và chơi ở lớp)", "napMinutes": 90, "activeMinutes": 45 },
+        { "time": "17:15", "minutes": 45, "type": "van-dong", "label": "Vận động mạnh ngoài trời sau giờ học (chạy, đạp xe, đá bóng)" },
+        { "time": "18:15", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:15", "minutes": 35, "type": "hoc", "label": "Học cùng mẹ (tiền tiểu học)" },
+        { "time": "20:15", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện trước khi ngủ" },
+        { "time": "20:45", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
       ]
     },
     {
@@ -111,6 +144,16 @@
         { "time": "12:15", "minutes": 60, "type": "ngu-trua", "label": "Nghỉ trưa" },
         { "time": "15:00", "minutes": 15, "type": "an-phu", "label": "Bữa phụ chiều" },
         { "time": "16:45", "minutes": 60, "type": "van-dong", "label": "Vận động mạnh ngoài trời" },
+        { "time": "18:15", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:15", "minutes": 40, "type": "hoc", "label": "Học cùng mẹ" },
+        { "time": "20:15", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện trước khi ngủ" },
+        { "time": "21:00", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ],
+      "schoolBlocks": [
+        { "time": "06:15", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, tự vệ sinh, tự thay đồ" },
+        { "time": "06:45", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "08:00", "minutes": 540, "type": "truong", "label": "Ở trường (ăn trưa, nghỉ trưa, học và chơi ở lớp)", "napMinutes": 60, "activeMinutes": 30 },
+        { "time": "17:15", "minutes": 45, "type": "van-dong", "label": "Vận động mạnh ngoài trời sau giờ học" },
         { "time": "18:15", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
         { "time": "19:15", "minutes": 40, "type": "hoc", "label": "Học cùng mẹ" },
         { "time": "20:15", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện trước khi ngủ" },

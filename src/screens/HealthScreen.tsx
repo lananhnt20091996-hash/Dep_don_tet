@@ -10,7 +10,7 @@ import { checkDanger } from '../engine/danger';
 import { checkupStatus } from '../engine/health';
 import { dangerConfig, nutrition, whoSource, whoTables } from '../data';
 import { formatVN, todayISO } from '../lib/date';
-import { ChildTabs, Disclaimer, Field, Seg, Sheet, TopBar, formatNumber, parseNumber, toast } from '../components/ui';
+import { ChildTabs, Disclaimer, Field, Seg, Sheet, TopBar, confirmDialog, formatNumber, parseNumber, toast } from '../components/ui';
 import { GrowthChart } from '../components/GrowthChart';
 import { go } from '../lib/router';
 
@@ -96,7 +96,7 @@ function Growth({ child }: { child: Child }) {
                 <br />
                 <span className="muted">{m.heightCm ? `${formatNumber(m.heightCm)} cm` : ''}{m.heightCm && m.weightKg ? ' · ' : ''}{m.weightKg ? `${formatNumber(m.weightKg)} kg` : ''}</span>
               </span>
-              <button className="btn sm ghost" aria-label="Xóa lần đo" onClick={() => { if (confirm(`Xóa lần đo ngày ${formatVN(m.date)}?`)) void remove('measurements', m.id); }}>Xóa</button>
+              <button className="btn sm ghost" aria-label="Xóa lần đo" onClick={async () => { if (await confirmDialog(`Xóa lần đo ngày ${formatVN(m.date)}?`)) void remove('measurements', m.id); }}>Xóa</button>
             </li>
           ))}
         </ul>
@@ -174,7 +174,7 @@ function Diary({ child }: { child: Child }) {
               <li key={e.id}>
                 <div className="row">
                   <span className="grow"><b>{formatVN(e.date)}</b> · {KIND_LABEL[e.kind]}{e.checkup ? ' (định kỳ)' : ''}</span>
-                  <button className="btn sm ghost" onClick={() => { if (confirm('Xóa ghi nhận này?')) void remove('health', e.id); }}>Xóa</button>
+                  <button className="btn sm ghost" onClick={async () => { if (await confirmDialog('Xóa ghi nhận này?')) void remove('health', e.id); }}>Xóa</button>
                 </div>
                 <div>{e.title}</div>
                 {e.symptoms.length > 0 && <div className="muted small">{e.symptoms.map(symptomName).join(' · ')}</div>}

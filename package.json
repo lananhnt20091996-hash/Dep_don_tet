@@ -1,7 +1,7 @@
 {
   "name": "nha-tri",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Nhà Trí – ứng dụng chăm sóc và giáo dục hai bé trai (PWA, tiếng Việt)",
   "type": "module",
   "scripts": {
@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "build:artifact": "tsc -b && VITE_TARGET=artifact vite build"
   },
   "dependencies": {
     "html2canvas": "^1.4.1",

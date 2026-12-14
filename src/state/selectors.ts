@@ -6,11 +6,11 @@ import {
 } from '../data';
 import { calcAge } from '../engine/age';
 import { assessGrowth, type GrowthAssessment } from '../engine/who';
-import { bandForAge, buildDaySchedule, defaultBlocks, type ScheduleBand } from '../engine/schedule';
+import { bandForAge, buildDaySchedule, defaultBlocks, defaultSchoolBlocks, isSchoolDay, type ScheduleBand } from '../engine/schedule';
 import { generateSuggestions, hashSeed } from '../engine/suggestions';
 import { nextSession } from '../engine/review';
 import { lifePathNumber, pickCheer } from '../engine/numerology';
-import { weekday } from '../lib/date';
+import { addDays, weekday } from '../lib/date';
 
 export function growthOf(data: AppData, child: Child): GrowthAssessment | null {
   return assessGrowth(whoTables, child.birthDate, data.measurements.filter((m) => m.childId === child.id));
@@ -20,9 +20,33 @@ export function bandOf(child: Child, date: string): ScheduleBand {
   return bandForAge(scheduleBands, calcAge(child.birthDate, date).totalMonths);
 }
 
-export function baseBlocks(data: AppData, child: Child, date: string): ScheduleBlock[] {
+export type DayKind = 'di-hoc' | 'o-nha';
+
+/** Hôm đó là ngày đi học hay ngày ở nhà (cuối tuần, đang nghỉ dài ngày). */
+export function dayKind(data: AppData, child: Child, date: string): DayKind {
   const saved = data.schedules.find((s) => s.childId === child.id);
+  return isSchoolDay(weekday(date), saved?.schoolDays, saved?.schoolOff) ? 'di-hoc' : 'o-nha';
+}
+
+/** Lịch nền của một loại ngày: lịch mẹ đã sửa, chưa có thì lấy khung mặc định theo tuổi. */
+export function blocksFor(data: AppData, child: Child, kind: DayKind, date: string): ScheduleBlock[] {
+  const saved = data.schedules.find((s) => s.childId === child.id);
+  if (kind === 'di-hoc') return saved?.schoolBlocks ?? defaultSchoolBlocks(bandOf(child, date));
   return saved?.blocks ?? defaultBlocks(bandOf(child, date));
+}
+
+export function baseBlocks(data: AppData, child: Child, date: string): ScheduleBlock[] {
+  return blocksFor(data, child, dayKind(data, child, date), date);
+}
+
+/** Lịch đầy đủ của 7 ngày tới, xếp theo thứ (0 = Chủ nhật … 6 = Thứ bảy). */
+export function weekBlocks(data: AppData, child: Child, from: string): ScheduleBlock[][] {
+  const out: ScheduleBlock[][] = [];
+  for (let i = 0; i < 7; i++) {
+    const d = addDays(from, i);
+    out[weekday(d)] = dayBlocks(data, child, d);
+  }
+  return out;
 }
 
 export function dayBlocks(data: AppData, child: Child, date: string): ScheduleBlock[] {

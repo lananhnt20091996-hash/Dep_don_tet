@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useStore } from './state/store';
 import { go, useRoute } from './lib/router';
-import { ToastHost } from './components/ui';
+import { ConfirmHost, ToastHost } from './components/ui';
 import { Lock } from './screens/Lock';
 import { Today } from './screens/Today';
 import { ScheduleScreen } from './screens/ScheduleScreen';
@@ -74,7 +74,7 @@ function screenFor(route: string[]): ReactNode {
 }
 
 export function App() {
-  const { ready } = useStore();
+  const { ready, sync } = useStore();
   const route = useRoute();
   const [unlocked, setUnlocked] = useState(false);
   const hiddenAt = useRef<number | null>(null);
@@ -95,7 +95,16 @@ export function App() {
   const tab = route[0] ?? '';
   return (
     <>
-      <main className="app">{screenFor(route)}</main>
+      <main className="app">
+        {sync.failing && (
+          <div className="note danger" role="alert" style={{ marginTop: 10 }}>
+            {sync.stopped
+              ? 'Thay đổi vừa rồi chưa lưu được vào tài khoản. Mẹ đóng trang rồi mở lại; nếu vẫn bị, báo cho người làm app.'
+              : 'Chưa lưu được vào tài khoản – mẹ kiểm tra mạng. App sẽ tự lưu lại khi có mạng, mẹ đừng đóng trang vội.'}
+          </div>
+        )}
+        {screenFor(route)}
+      </main>
       <nav className="nav" aria-label="Điều hướng chính">
         <div className="nav-inner">
           {TABS.map((t) => (
@@ -107,6 +116,7 @@ export function App() {
         </div>
       </nav>
       <ToastHost />
+      <ConfirmHost />
     </>
   );
 }

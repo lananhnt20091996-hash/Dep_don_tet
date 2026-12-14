@@ -2,7 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { calcAge, daysToBirthday, formatAge } from './age';
 import { lifePathNumber } from './numerology';
 import { assessGrowth, bmiOf, classifyZ, lmsAt, valueAtZ, zScore, type LmsRow, type WhoTables } from './who';
-import { bandForAge, buildDaySchedule, checkSchedule, currentAndNext, defaultBlocks, scheduleTotals, type ScheduleBand } from './schedule';
+import {
+  bandForAge, buildDaySchedule, checkSchedule, currentAndNext, defaultBlocks, defaultSchoolBlocks, isSchoolDay, scheduleTotals,
+  type ScheduleBand,
+} from './schedule';
 import { curriculumProgress, nextSession, pickReviewItems } from './review';
 import { pickSiblingActivities } from './sibling';
 import { assessSpeech } from './speech';
@@ -176,6 +179,51 @@ describe('lịch hằng ngày', () => {
     const other = buildDaySchedule(base, [cls], 4);
     expect(other.some((b) => b.type === 'tieng-anh')).toBe(false);
     expect(other.some((b) => b.type === 'hoc')).toBe(true);
+  });
+  it('ngày đi học: có khối ở trường 8:00–17:00 và vẫn đạt mục tiêu ngủ, vận động', () => {
+    for (const band of bands) {
+      const blocks = defaultSchoolBlocks(band);
+      const school = blocks.find((b) => b.type === 'truong');
+      expect(school?.time, band.id).toBe('08:00');
+      expect(school?.minutes, band.id).toBe(540);
+      // Không có việc ở nhà nào chen vào giờ ở trường.
+      expect(blocks.filter((b) => b.time > '08:00' && b.time < '17:00'), band.id).toEqual([]);
+      const totals = scheduleTotals(blocks);
+      expect(totals.estimated).toBe(true);
+      const check = checkSchedule(band, totals);
+      expect(check.sleep.ok, `${band.id}: ${check.sleep.text}`).toBe(true);
+      expect(check.active.ok, `${band.id}: ${check.active.text}`).toBe(true);
+      expect(check.sleep.text).toContain('ước tính');
+    }
+    expect(scheduleTotals(defaultBlocks(bands[0])).estimated).toBe(false);
+  });
+  it('đi học thứ 2–thứ 6, nghỉ cuối tuần và khi mẹ bật nghỉ dài ngày', () => {
+    expect([0, 1, 2, 3, 4, 5, 6].filter((d) => isSchoolDay(d))).toEqual([1, 2, 3, 4, 5]);
+    expect(isSchoolDay(6, [1, 2, 3, 4, 5, 6])).toBe(true);
+    expect(isSchoolDay(2, [1, 2, 3, 4, 5], true)).toBe(false);
+  });
+  it('tiếng Anh buổi tối 19:45–21:15: bỏ học ở nhà và đọc truyện trùng giờ, lùi giờ ngủ sau tan học 30 phút', () => {
+    const band = bandForAge(bands, 69);
+    const base = defaultSchoolBlocks(band);
+    const cls: EnglishClass = { id: 'c2', updatedAt: 0, childId: 'quoc-tri', weekday: 1, start: '19:45', end: '21:15' };
+    const day = buildDaySchedule(base, [cls], 1);
+    expect(day.some((b) => b.type === 'hoc')).toBe(false);
+    expect(day.some((b) => b.type === 'doc-truyen')).toBe(false);
+    expect(day.find((b) => b.type === 'tieng-anh')).toMatchObject({ time: '19:45', minutes: 90 });
+    expect(day.find((b) => b.type === 'di-ngu')?.time).toBe('21:45');
+    expect(day.filter((b) => b.type === 'di-ngu').length).toBe(1);
+    expect(day.some((b) => b.type === 'an-chinh' && b.time === '18:15')).toBe(true);
+    expect(day.some((b) => b.type === 'truong')).toBe(true);
+    // Ngủ muộn hơn nhưng vẫn trong khoảng 10–13 giờ (đêm 8 giờ 45 + trưa ở trường).
+    expect(checkSchedule(band, scheduleTotals(day)).sleep.ok).toBe(true);
+    // Ngày không có tiếng Anh giữ nguyên giờ ngủ, có học ở nhà và đọc truyện.
+    const other = buildDaySchedule(base, [cls], 2);
+    expect(other.find((b) => b.type === 'di-ngu')?.time).toBe('20:45');
+    expect(other.some((b) => b.type === 'hoc')).toBe(true);
+    expect(other.some((b) => b.type === 'doc-truyen')).toBe(true);
+    // Buổi học ban ngày không làm đổi giờ ngủ.
+    const noon: EnglishClass = { ...cls, id: 'c3', start: '09:00', end: '10:30', weekday: 6 };
+    expect(buildDaySchedule(defaultBlocks(band), [noon], 6).find((b) => b.type === 'di-ngu')?.time).toBe('20:45');
   });
   it('tìm việc đang diễn ra và việc kế tiếp', () => {
     const base = defaultBlocks(bandForAge(bands, 69));
