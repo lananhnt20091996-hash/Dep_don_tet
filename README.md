@@ -1,0 +1,159 @@
+# Nhà Trí
+
+Ứng dụng web (PWA) tiếng Việt để mẹ theo dõi, chăm sóc và dạy hai bé **Quốc Trí (Trí Anh)** và **Minh Trí (Trí Em)** mỗi ngày. Chạy tốt trên điện thoại, cài được lên màn hình chính, dùng được khi không có mạng. Dữ liệu chỉ lưu trên máy của mẹ.
+
+## Có gì trong app
+
+| Tab | Nội dung |
+| --- | --- |
+| **Hôm nay** | Mỗi bé một thẻ: tuổi (tự tính), việc đang diễn ra + lịch cả ngày, 3–5 gợi ý việc nên làm (tick được), ghi chú cuối ngày. Có nút xem trước ngày mai. |
+| **Sức khỏe** | Nhập chiều cao, cân nặng; biểu đồ chuẩn WHO bé trai (chiều cao, cân nặng, BMI theo tuổi) với vùng −2SD…+2SD và đường trung vị; diễn giải bằng lời. Nhật ký ốm/sốt, thuốc, đi khám; nhắc khám định kỳ 6 tháng. Dinh dưỡng theo tuổi. *Không có mục tiêm chủng.* |
+| **Phát triển** | Mốc phát triển theo tuổi (5 lĩnh vực), theo dõi ngôn ngữ của Minh Trí kèm trò chơi luyện nói, gợi ý ứng xử với cảm xúc. |
+| **Học tập** | Lộ trình tiền tiểu học 12 tuần × 5 buổi cho Quốc Trí (Tiếng Việt, Toán, Viết), lịch + bài tập tiếng Anh ở trung tâm, học qua chơi cho Minh Trí. |
+| **Thêm** | Lịch hằng ngày (chỉnh giờ), báo cáo tuần (xuất PDF), nhắc việc, góc thần số học, sao lưu/khôi phục, đổi mã PIN. |
+
+An toàn: mọi lời khuyên sức khỏe kèm câu *“Thông tin tham khảo, không thay thế bác sĩ.”*; app không đưa liều thuốc; khi mẹ nhập dấu hiệu nguy hiểm (co giật, khó thở, sốt cao kéo dài…) app hiện **“Đưa bé đi khám ngay”**. Thần số học chỉ dùng để chọn lời khen và chủ đề trò chơi.
+
+## Chạy trên máy tính
+
+Cần [Node.js](https://nodejs.org) bản 20 trở lên.
+
+```bash
+npm install        # cài thư viện (chỉ lần đầu)
+npm run dev        # chạy thử, mở http://localhost:5173
+npm test           # chạy unit test
+npm run build      # đóng gói vào thư mục dist/
+npm run preview    # xem thử bản đã đóng gói (có service worker, cài được như PWA)
+```
+
+Lần mở đầu tiên app yêu cầu tạo mã PIN 4 số. Quên mã: bấm “Quên mã PIN?” và nhập ngày sinh của Quốc Trí (01/03/2021) để đặt lại.
+
+## Triển khai lên mạng (miễn phí)
+
+App là trang tĩnh, không cần máy chủ. PWA và thông báo cần **https** – Vercel và Netlify đều có sẵn.
+
+### Vercel
+1. Vào <https://vercel.com>, đăng nhập bằng GitHub.
+2. **Add New → Project**, chọn repo này, chọn nhánh chứa code.
+3. Vercel tự nhận Vite (đã có `vercel.json`: lệnh build `npm run build`, thư mục `dist`). Bấm **Deploy**.
+4. Mở địa chỉ `https://….vercel.app` trên điện thoại.
+
+### Netlify
+1. Vào <https://app.netlify.com>, **Add new site → Import an existing project**, chọn repo.
+2. Cấu hình đã có trong `netlify.toml` (build `npm run build`, publish `dist`). Bấm **Deploy**.
+
+Cách khác không cần GitHub: chạy `npm run build` rồi kéo thả thư mục `dist` vào <https://app.netlify.com/drop>.
+
+### Cài lên màn hình chính
+- **iPhone (Safari):** nút Chia sẻ → *Thêm vào Màn hình chính*.
+- **Android (Chrome):** menu ⋮ → *Cài đặt ứng dụng* / *Thêm vào màn hình chính*.
+
+Mỗi lần đẩy code mới, Vercel/Netlify tự build lại; app trên điện thoại tự cập nhật ở lần mở sau. Dữ liệu của mẹ không bị ảnh hưởng.
+
+## Sửa nội dung (không cần biết lập trình nhiều)
+
+Toàn bộ nội dung nằm trong `src/data/`, là file JSON – sửa chữ trong dấu ngoặc kép rồi build lại.
+
+| File | Nội dung |
+| --- | --- |
+| `curriculum/tuan-01.json` … `tuan-12.json` | **Giáo án**: mỗi tuần một file, 5 buổi |
+| `children.json` | Hồ sơ hai bé và số đo ban đầu (chỉ dùng cho lần khởi tạo đầu tiên) |
+| `milestones.json` | Mốc phát triển theo tuổi + việc tập cùng con |
+| `activities.json` | Hoạt động cho Minh Trí, việc hai anh em làm chung, trò chơi luyện nói |
+| `suggestions.json` | Kho gợi ý hằng ngày |
+| `schedule-templates.json` | Khung giờ mặc định và mục tiêu ngủ/vận động theo tuổi |
+| `emotions.json`, `nutrition.json` | Ứng xử với cảm xúc, dinh dưỡng |
+| `danger-signs.json` | Danh sách triệu chứng, dấu hiệu nguy hiểm, ngưỡng sốt |
+| `numerology.json` | Mô tả các số chủ đạo |
+| `who/*.json` | Bảng LMS của WHO cho bé trai (không nên sửa) |
+
+### Sửa giáo án
+
+Mở `src/data/curriculum/tuan-XX.json`. Mỗi buổi có dạng:
+
+```json
+{
+  "id": "t01b1",
+  "week": 1,
+  "session": 1,
+  "title": "Âm a · Đếm 1–3 · Tư thế ngồi và cầm bút",
+  "minutes": 35,
+  "goals": ["Nhận ra và đọc đúng âm a"],
+  "parts": [
+    { "subject": "tieng-viet", "minutes": 12, "content": "Âm a", "steps": ["Bước 1…", "Bước 2…"] },
+    { "subject": "toan", "minutes": 10, "content": "Đếm 1–3", "steps": ["…", "…"] },
+    { "subject": "viet", "minutes": 8, "content": "Cầm bút", "steps": ["…", "…"] }
+  ],
+  "materials": ["Thẻ chữ a", "3 xe ô tô đồ chơi"],
+  "game": { "name": "Bãi đỗ xe số", "theme": "o-to", "minutes": 5, "how": "Cách chơi…" },
+  "reviewItems": [
+    { "id": "t01b1-tv", "subject": "tieng-viet", "text": "Việc ôn 2–3 phút" },
+    { "id": "t01b1-toan", "subject": "toan", "text": "…" },
+    { "id": "t01b1-viet", "subject": "viet", "text": "…" }
+  ]
+}
+```
+
+Quy tắc cần giữ (chạy `npm test` sẽ báo nếu sai):
+- **Không đổi `id`** của buổi và của `reviewItems` (app dùng để nhớ buổi đã học, mục cần ôn).
+- `minutes` = tổng phút của 3 phần + trò chơi, nằm trong 30–40.
+- `parts` đủ 3 môn theo thứ tự `tieng-viet`, `toan`, `viet`; mỗi phần ít nhất 2 bước.
+- `game.theme` là `"o-to"` hoặc `"ve"`; mỗi tuần có cả hai.
+- `reviewItems[].text` là việc sẽ hiện ở buổi sau khi mẹ chấm môn đó “Cần ôn”.
+
+Sau khi sửa: `npm test && npm run build`, rồi đẩy lên GitHub (Vercel/Netlify tự cập nhật).
+
+## Cấu trúc code
+
+```
+src/
+  data/        Nội dung JSON + index.ts (nơi duy nhất nạp JSON)
+  engine/      Bộ quy tắc thuần, có unit test (engine.test.ts)
+    age.ts          tính tuổi (năm + tháng)
+    who.ts          tra bảng WHO, z-score, phân vùng, tụt kênh, diễn giải
+    schedule.ts     lịch theo tuổi, ghép buổi tiếng Anh, kiểm tra mục tiêu ngủ/vận động
+    suggestions.ts  sinh 3–5 gợi ý mỗi ngày, tránh lặp
+    review.ts       buổi kế tiếp, chọn nội dung cần ôn
+    sibling.ts      việc cho em khi mẹ dạy anh
+    speech.ts       quy tắc theo dõi ngôn ngữ
+    danger.ts       dấu hiệu nguy hiểm
+    health.ts       nhắc khám định kỳ
+    numerology.ts   số chủ đạo
+    report.ts       báo cáo tuần
+  storage/     Lớp lưu trữ: IndexedDB, sao lưu JSON, khung đồng bộ cloud
+  state/       Trạng thái app (React context) và các phép ghép dữ liệu
+  screens/     Các màn hình
+  components/  Thành phần dùng chung, biểu đồ tăng trưởng
+  lib/         Ngày tháng, định tuyến, PIN, thông báo, .ics, PDF
+```
+
+### Bộ quy tắc gợi ý (tóm tắt)
+Mỗi ngày, mỗi bé nhận tối đa 5 việc, theo thứ tự ưu tiên:
+1. Việc cụ thể của vấn đề đang theo dõi: buổi học kế tiếp (Quốc Trí, trừ ngày đi tiếng Anh), bài tập tiếng Anh chưa làm, trò chơi luyện nói (Minh Trí).
+2. Một việc hôm qua chưa làm (mang sang đúng 1 việc).
+3. Một việc tập theo mốc phát triển của tuổi mà bé chưa đạt.
+4. Xoay vòng theo ngày giữa: vấn đề đang theo dõi, sở thích, tăng trưởng (dựa trên z-score mới nhất), anh em, nếp sinh hoạt.
+
+Việc đã làm trong 3 ngày gần đây không được gợi ý lại. Thần số học không tham gia vào bộ quy tắc này.
+
+### Tăng trưởng WHO
+- Số liệu: WHO Child Growth Standards 2006 (0–60 tháng) và WHO Growth Reference 2007 (61–228 tháng), tham số LMS theo tháng, nhúng trong `src/data/who/`. Cân nặng theo tuổi của WHO chỉ có đến 10 tuổi.
+- z-score tính theo công thức LMS; trong ±1SD: “trong khoảng bình thường”; ±1SD đến ±2SD: “hơi thấp/cao hơn trung bình”; ngoài ±2SD hoặc tụt kênh (z giảm từ 1,0 so với lần đo cách ít nhất 60 ngày): “nên hỏi bác sĩ”.
+
+## Dữ liệu, sao lưu, đồng bộ
+
+- Dữ liệu lưu trong **IndexedDB** của trình duyệt trên máy. Xóa dữ liệu trình duyệt hoặc gỡ app sẽ mất dữ liệu → vào **Thêm → Sao lưu & khôi phục** để tạo file JSON định kỳ (nên mỗi tuần) và cất vào Zalo/Drive/iCloud.
+- Mã PIN chỉ là khóa màn hình, không mã hóa dữ liệu.
+- **Đồng bộ cloud sau này:** mọi bản ghi đều có `id`, `updatedAt` và xóa mềm (`deleted`). Chỉ cần viết một lớp theo giao diện `CloudSync` trong `src/storage/types.ts` (hai hàm `push`, `pull`) cho Supabase hoặc Firebase rồi gọi `syncOnce()` trong `src/storage/sync.ts`; phần còn lại của app không phải đổi. Quy tắc gộp: bản sửa sau cùng thắng.
+
+## Nhắc việc
+
+- **Thông báo trong app** (Thêm → Nhắc việc): dùng thông báo cục bộ của trình duyệt. Trình duyệt chỉ cho hẹn giờ khi app đang mở hoặc vừa chuyển sang app khác, nên không nhắc được khi app đã đóng hẳn. Trên iPhone cần cài app lên màn hình chính (iOS 16.4 trở lên).
+- **Thêm vào Lịch điện thoại**: tải file `.ics` của từng bé, mở bằng app Lịch – nhắc mỗi ngày kể cả khi Nhà Trí đang đóng.
+- Muốn có Web Push thật (nhắc khi app đóng) cần thêm một máy chủ gửi push (ví dụ Supabase Edge Functions + khóa VAPID); khung service worker đã sẵn.
+
+## Giới hạn hiện tại
+
+- Chỉ có bảng WHO cho bé trai.
+- Xuất PDF là ảnh chụp báo cáo (chữ không bôi chọn được).
+- Mốc phát triển, dinh dưỡng, gợi ý cảm xúc là nội dung tham khảo phổ thông, không thay cho đánh giá của bác sĩ hay chuyên viên.

@@ -8,7 +8,7 @@ import { pickSiblingActivities } from '../engine/sibling';
 import { formatVN, todayISO } from '../lib/date';
 import { Field, Toggle2, TopBar, toast } from '../components/ui';
 import { ActivityItem } from './LearnScreen';
-import { back } from '../lib/router';
+import { replace } from '../lib/router';
 
 const SUBJECT_LABEL: Record<Subject, string> = { 'tieng-viet': 'Tiếng Việt', toan: 'Toán', viet: 'Tập viết' };
 const SUBJECT_CLASS: Record<Subject, string> = { 'tieng-viet': '', toan: 'toan', viet: 'viet' };
@@ -54,7 +54,7 @@ export function SessionScreen({ id }: { id: string }) {
       await save('days', { ...log, suggestions: log.suggestions.map((s) => (s.id === `bai-hoc:${session.id}` ? { ...s, done: true } : s)) });
     }
     toast(record ? 'Đã cập nhật buổi học' : 'Đã đánh dấu buổi học xong 🎉');
-    back('/hoc');
+    replace('/hoc');
   };
 
   return (
@@ -125,7 +125,7 @@ export function SessionScreen({ id }: { id: string }) {
         <Field label="Ghi chú (không bắt buộc)"><textarea value={note} onChange={(e) => setNote(e.target.value)} placeholder="Con thích phần nào, vướng chỗ nào…" /></Field>
         <button className="btn block" onClick={submit}>{record ? 'Lưu thay đổi' : '✓ Đánh dấu đã học'}</button>
         {record && (
-          <button className="btn block danger mt" onClick={() => { if (confirm('Bỏ đánh dấu đã học buổi này?')) { void remove('lessons', record.id); back('/hoc'); } }}>Bỏ đánh dấu đã học</button>
+          <button className="btn block danger mt" onClick={() => { if (confirm('Bỏ đánh dấu đã học buổi này?')) { void remove('lessons', record.id); replace('/hoc'); } }}>Bỏ đánh dấu đã học</button>
         )}
       </div>
     </>

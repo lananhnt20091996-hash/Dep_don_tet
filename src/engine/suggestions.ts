@@ -109,7 +109,7 @@ export function generateSuggestions(input: SuggestionInput): DaySuggestion[] {
   if (input.speechGames?.length && child.concernTags.includes('noi-chua-ro')) {
     const games = input.speechGames.map((g) => ({ ...g, id: `luyen-noi:${g.id}` }));
     const g = pick(games, recent, seed, taken);
-    if (g) add({ id: g.id, text: `Trò chơi luyện nói (${g.minutes} phút): ${g.name}`, source: 'van-de', done: false, link: '#/phat-trien/ngon-ngu' });
+    if (g) add({ id: g.id, text: `Trò chơi luyện nói (${g.minutes} phút): ${g.name}`, source: 'van-de', done: false, link: `#/phat-trien/ngon-ngu/${child.id}` });
   }
 
   // 2. Việc hôm qua chưa làm: mang sang tối đa 1 việc (không tính bài học).
@@ -121,7 +121,7 @@ export function generateSuggestions(input: SuggestionInput): DaySuggestion[] {
   // 3. Một việc theo mốc phát triển bé chưa làm được.
   const milestoneCandidates = milestonesNotYet.map((m) => ({ ...m, id: `moc:${m.id}` }));
   const m = pick(milestoneCandidates, recent, seed >>> 3, taken);
-  if (m) add({ id: m.id, text: `${m.tip} (mốc: ${m.text.charAt(0).toLowerCase()}${m.text.slice(1)})`, source: 'moc', done: false, link: '#/phat-trien' });
+  if (m) add({ id: m.id, text: `${m.tip} (mốc: ${m.text.charAt(0).toLowerCase()}${m.text.slice(1)})`, source: 'moc', done: false, link: `#/phat-trien/moc/${child.id}` });
 
   // 4. Các nguồn còn lại xoay vòng theo ngày để hôm nào cũng đổi món.
   const eligible = pool.filter((t) => isEligible(t, child, ageMonths, growthTags));

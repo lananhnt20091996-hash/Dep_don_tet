@@ -26,3 +26,8 @@ export function back(fallback: string): void {
   if (window.history.length > 1) window.history.back();
   else go(fallback);
 }
+
+/** Chuyển trang và thay luôn trang hiện tại trong lịch sử (bấm Back sẽ không quay lại trang vừa rời). */
+export function replace(path: string): void {
+  window.location.replace(`#${path.replace(/^#/, '')}`);
+}
