@@ -7,6 +7,8 @@ import { Today } from './screens/Today';
 import { ScheduleScreen } from './screens/ScheduleScreen';
 import { More } from './screens/More';
 import { HealthScreen } from './screens/HealthScreen';
+import { LearnScreen } from './screens/LearnScreen';
+import { SessionScreen } from './screens/SessionScreen';
 
 const TABS = [
   { id: '', label: 'Hôm nay', icon: '🏠' },
@@ -24,9 +26,10 @@ function Soon() {
 }
 
 function screenFor(route: string[]): ReactNode {
-  const [a, b] = route;
+  const [a, b, c] = route;
   if (!a) return <Today />;
   if (a === 'suc-khoe') return <HealthScreen tab={b} />;
+  if (a === 'hoc') return b === 'buoi' && c ? <SessionScreen key={c} id={c} /> : <LearnScreen tab={b} />;
   if (a === 'them') {
     if (b === 'lich') return <ScheduleScreen />;
     if (!b) return <More />;
