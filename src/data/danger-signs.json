@@ -1,0 +1,34 @@
+{
+  "loiNhac": "Thông tin tham khảo, không thay thế bác sĩ.",
+  "khanCap": "Đưa bé đi khám ngay",
+  "trieuChung": [
+    { "id": "sot", "ten": "Sốt", "nguyHiem": false },
+    { "id": "ho", "ten": "Ho", "nguyHiem": false },
+    { "id": "so-mui", "ten": "Sổ mũi, nghẹt mũi", "nguyHiem": false },
+    { "id": "dau-hong", "ten": "Đau họng", "nguyHiem": false },
+    { "id": "non", "ten": "Nôn", "nguyHiem": false },
+    { "id": "tieu-chay", "ten": "Tiêu chảy", "nguyHiem": false },
+    { "id": "dau-bung", "ten": "Đau bụng", "nguyHiem": false },
+    { "id": "phat-ban", "ten": "Phát ban", "nguyHiem": false },
+    { "id": "bieng-an", "ten": "Biếng ăn, mệt", "nguyHiem": false },
+    { "id": "dau-tai", "ten": "Đau tai", "nguyHiem": false },
+    { "id": "co-giat", "ten": "Co giật", "nguyHiem": true },
+    { "id": "kho-tho", "ten": "Khó thở, thở nhanh, thở rít, rút lõm ngực", "nguyHiem": true },
+    { "id": "tim-tai", "ten": "Tím tái môi, đầu chi", "nguyHiem": true },
+    { "id": "li-bi", "ten": "Li bì, lơ mơ, khó đánh thức", "nguyHiem": true },
+    { "id": "non-lien-tuc", "ten": "Nôn liên tục, không uống được", "nguyHiem": true },
+    { "id": "mat-nuoc", "ten": "Dấu hiệu mất nước (không tiểu trên 8 giờ, môi khô, khóc không nước mắt)", "nguyHiem": true },
+    { "id": "ban-xuat-huyet", "ten": "Chấm, mảng đỏ tím trên da ấn không mất", "nguyHiem": true },
+    { "id": "co-cung", "ten": "Cổ cứng, đau đầu dữ dội", "nguyHiem": true },
+    { "id": "dau-bung-du-doi", "ten": "Đau bụng dữ dội, bụng cứng", "nguyHiem": true },
+    { "id": "phan-mau", "ten": "Đi ngoài hoặc nôn ra máu", "nguyHiem": true },
+    { "id": "chan-thuong-dau", "ten": "Ngã đập đầu rồi nôn, lơ mơ", "nguyHiem": true },
+    { "id": "di-ung-nang", "ten": "Sưng môi, mặt, nổi mề đay toàn thân", "nguyHiem": true }
+  ],
+  "sot": {
+    "nhietDoRatCao": 40,
+    "nhietDoCao": 39,
+    "soNgayCaoKeoDai": 2,
+    "soNgayKeoDai": 3
+  }
+}

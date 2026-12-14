@@ -1,0 +1,327 @@
+{
+  "week": 6,
+  "title": "Hoàn thành bảng chữ cái · Phép cộng trong 10 · Chữ c, e, ê, ă, â, x",
+  "focus": {
+    "tiengViet": "Âm ng, ngh, tr, gi; chữ ă, â (qua vần ăn, ân), y, p; ôn bảng 29 chữ cái và các âm ghép",
+    "toan": "Phép cộng trong 10",
+    "viet": "Viết chữ c, e, ê, ă, â, x cỡ nhỡ"
+  },
+  "sessions": [
+    {
+      "id": "t06b1",
+      "week": 6,
+      "session": 1,
+      "title": "ng, ngh · Cộng trong 6, 7 · Chữ c",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm ng “ngờ”, ngh “ngờ kép”; nhớ ngh chỉ đi với e, ê, i",
+        "Làm được phép cộng có kết quả 6, 7",
+        "Viết được chữ c bằng nét cong hở phải"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Âm ng, ngh",
+          "steps": [
+            "Mẹ giơ thẻ ng, đọc “ngờ”, con đọc theo; đánh vần “ngờ – ô – ngô”, “ngờ – u – ngu – hỏi – ngủ”, “ngờ – o – ngo – ngã – ngõ”.",
+            "Mẹ giơ thẻ ngh, đọc “ngờ kép” và dặn con: ngh chỉ đi với e, ê, i, giống gh; đánh vần “ngờ – e – nghe”, “ngờ – i – nghi – hỏi – nghỉ”.",
+            "Con đọc trơn: ngô, ngủ, ngõ, ngà, nghe, nghé, nghỉ, nghệ; rồi đọc từ: ngõ nhỏ, cá ngừ, ngã tư, nghỉ hè, củ nghệ.",
+            "Con đọc câu: “Bé ngủ, mẹ nghỉ.”, “Xe ô tô qua ngã tư.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép cộng trong 6, 7",
+          "steps": [
+            "Ôn nhanh 3 phép cộng trong 5: 2 + 3, 4 + 1, 3 + 1.",
+            "Mẹ xếp 5 xe rồi thêm 1 xe: “5 cộng 1 bằng mấy?”; con đếm và nói 5 + 1 = 6, làm tiếp 4 + 2, 3 + 3.",
+            "Con dùng que tính tìm kết quả: 5 + 2, 4 + 3, 6 + 1; mẹ ghi lại phép tính, con đọc.",
+            "Mẹ dạy cách đếm thêm: giữ số lớn trong đầu rồi đếm tiếp, ví dụ 5 + 2: “năm… sáu, bảy”."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ c",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ o để nhớ nét cong.",
+            "Mẹ viết mẫu chữ c: một nét cong hở phải, cao 2 ô li, giống chữ o nhưng không khép kín.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ c."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ ng, ngh và thẻ tiếng",
+        "7 xe đồ chơi hoặc nắp chai, 7 que tính",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu"
+      ],
+      "game": {
+        "name": "Ngã tư bốn màu",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Con vẽ một ngã tư có 4 ngả đường. Mẹ viết ở mỗi ngả một tiếng: ngô, nghỉ, ngủ, nghe. Mẹ đọc tiếng nào, con chỉ đúng ngả đó, nói tiếng ấy viết bằng ng hay ngh rồi tô ngả đường một màu. Tô đủ 4 ngả, con vẽ thêm một chiếc xe ở giữa ngã tư."
+      },
+      "reviewItems": [
+        { "id": "t06b1-tv", "subject": "tieng-viet", "text": "Đọc ng “ngờ”, ngh “ngờ kép”; đọc trơn: ngô, ngủ, nghe, nghỉ, ngã tư" },
+        { "id": "t06b1-toan", "subject": "toan", "text": "Tính bằng que tính: 5 + 1, 4 + 2, 5 + 2, 4 + 3" },
+        { "id": "t06b1-viet", "subject": "viet", "text": "Viết 5 chữ c, nét cong hở phải cao 2 ô li" }
+      ]
+    },
+    {
+      "id": "t06b2",
+      "week": 6,
+      "session": 2,
+      "title": "tr, gi · Cộng trong 8, 9 · Chữ e, ê",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm tr “trờ”, gi “gi” và tiếng có tr, gi",
+        "Làm được phép cộng có kết quả 8, 9",
+        "Viết được chữ e và chữ ê"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Âm tr, gi",
+          "steps": [
+            "Mẹ giơ thẻ tr, đọc “trờ”, con đọc theo; đánh vần “trờ – e – tre”, “trờ – a – tra – huyền – trà”.",
+            "Mẹ giơ thẻ gi, đọc “gi”, con đọc theo; đánh vần “gi – a – gia – huyền – già”, “gi – o – gio – hỏi – giỏ”.",
+            "Con đọc trơn: tre, trà, trẻ, trê, trú, già, giá, giỏ, giò, giờ; rồi đọc từ: lá tre, nhà trẻ, cá trê, cụ già, giỏ cá.",
+            "Con đọc câu: “Xe chở tre về nhà.”, “Cụ già đi xe về quê.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép cộng trong 8, 9",
+          "steps": [
+            "Ôn: con đếm thêm để tính 5 + 2 và 4 + 3.",
+            "Mẹ xếp 8 nắp chai thành hai nhóm, con nói phép cộng tương ứng: 5 + 3 = 8, 6 + 2 = 8, 4 + 4 = 8, 7 + 1 = 8.",
+            "Làm tương tự với 9 nắp chai: 5 + 4, 6 + 3, 7 + 2, 8 + 1; con đếm thêm từ số lớn.",
+            "Mẹ hỏi miệng: “Bãi có 6 xe, thêm 3 xe vào, có tất cả mấy xe?”; con nói phép tính và kết quả."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ e, ê",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ c.",
+            "Mẹ viết mẫu chữ e: một nét liền, đưa bút xiên lên tạo vòng nhỏ ở đầu rồi cong xuống như chữ c, cao 2 ô li.",
+            "Con tô 3 chữ mẫu rồi tự viết nửa dòng chữ e.",
+            "Mẹ viết mẫu chữ ê: chữ e thêm dấu mũ; con viết nửa dòng chữ ê."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ tr, gi và 8 thẻ tiếng: tre, giỏ, trà, già, trê, giò, trẻ, giá",
+        "9 nắp chai",
+        "Vở ô li, bút chì",
+        "2 xe ô tô đồ chơi",
+        "Giấy to hoặc phấn để kẻ đường đua"
+      ],
+      "game": {
+        "name": "Đua xe tr – gi",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ kẻ hai làn đường, mỗi làn 4 ô; một xe dán chữ tr, một xe dán chữ gi. Mẹ giơ lần lượt các thẻ tre, giỏ, trà, già, trê, giò, trẻ, giá; con đọc to rồi đẩy đúng xe tiến 1 ô. Khi hai xe cùng về đích, con nói phép cộng: 4 ô cộng 4 ô bằng 8 ô."
+      },
+      "reviewItems": [
+        { "id": "t06b2-tv", "subject": "tieng-viet", "text": "Đọc tr “trờ”, gi “gi”; đọc trơn: tre, trà, giỏ, già, cá trê" },
+        { "id": "t06b2-toan", "subject": "toan", "text": "Tính bằng cách đếm thêm: 6 + 2, 5 + 3, 6 + 3, 7 + 2" },
+        { "id": "t06b2-viet", "subject": "viet", "text": "Viết 3 chữ e và 3 chữ ê, có vòng nhỏ ở đầu chữ" }
+      ]
+    },
+    {
+      "id": "t06b3",
+      "week": 6,
+      "session": 3,
+      "title": "ă, â, y, p · Cộng trong 10 · Chữ ă, â",
+      "minutes": 36,
+      "goals": [
+        "Nhận biết chữ ă “á”, â “ớ” qua vần ăn, ân; đọc đúng y “i dài”, p “pờ”",
+        "Thuộc các cặp số cộng lại bằng 10",
+        "Viết được chữ ă, â từ chữ a"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Chữ ă, â (qua vần ăn, ân), y, p",
+          "steps": [
+            "Mẹ giơ thẻ ă, đọc “á”, rồi thẻ â, đọc “ớ”; nói với con: hai chữ này không đứng một mình mà luôn đi cùng âm khác.",
+            "Mẹ đọc trơn vần ăn, ân và các tiếng ăn, khăn, sân, cân; con đọc theo mẹ và chỉ chữ ă, â trong từng thẻ.",
+            "Mẹ giơ thẻ y, đọc “i dài”; con đọc theo rồi đọc từ: y tá, chú ý.",
+            "Mẹ giơ thẻ p, đọc “pờ”; con đánh vần “pờ – i – pi – sắc – pí”, “pờ – o – po” rồi đọc tiếng còi xe “pí po”."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép cộng trong 10",
+          "steps": [
+            "Ôn: con tính nhanh 6 + 3 và 4 + 4.",
+            "Mẹ xếp 10 nắp chai thành một hàng, tách dần và hỏi: “9 cộng mấy bằng 10?”; con nói 9 + 1, 8 + 2, 7 + 3, 6 + 4, 5 + 5.",
+            "Mẹ giơ một số ngón tay, con giơ số ngón còn thiếu cho đủ 10 và nói phép cộng.",
+            "Con viết kết quả 4 phép tính: 7 + 3, 6 + 4, 8 + 2, 5 + 5."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ ă, â",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ a.",
+            "Mẹ viết mẫu chữ ă: chữ a thêm dấu á là một nét cong nhỏ như cái bát ở trên; con tô rồi viết nửa dòng.",
+            "Mẹ viết mẫu chữ â: chữ a thêm dấu mũ như ở chữ ô; con tô rồi viết nửa dòng."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ ă, â, y, p và thẻ tiếng ăn, khăn, sân, cân",
+        "10 nắp chai",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu đỏ và xanh"
+      ],
+      "game": {
+        "name": "Bãi đỗ mười ô hai màu",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ một bãi đỗ xe gồm 10 ô liền nhau. Mẹ tô đỏ một số ô (ví dụ 6 ô), con tô xanh những ô còn lại rồi nói phép cộng: 6 + 4 = 10. Chơi 3 lượt với 3 bãi đỗ khác nhau; lượt cuối con tự tô trước rồi đố lại mẹ."
+      },
+      "reviewItems": [
+        { "id": "t06b3-tv", "subject": "tieng-viet", "text": "Đọc ă “á”, â “ớ”, y “i dài”, p “pờ”; đọc theo mẹ: ăn, sân, y tá, pí po" },
+        { "id": "t06b3-toan", "subject": "toan", "text": "Nói các cặp số cộng lại bằng 10: 9 + 1, 8 + 2, 7 + 3, 6 + 4, 5 + 5" },
+        { "id": "t06b3-viet", "subject": "viet", "text": "Viết 3 chữ ă và 3 chữ â, dấu đặt ngay trên đầu chữ a" }
+      ]
+    },
+    {
+      "id": "t06b4",
+      "week": 6,
+      "session": 4,
+      "title": "Ôn 29 chữ cái và âm ghép · Luyện cộng trong 10 · Chữ x",
+      "minutes": 36,
+      "goals": [
+        "Đọc đúng âm của 29 chữ cái và 11 âm ghép",
+        "Biết cộng với 0; biết đổi chỗ hai số thì kết quả không đổi",
+        "Viết được chữ x bằng hai nét cong chạm lưng nhau"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Ôn bảng 29 chữ cái và các âm ghép",
+          "steps": [
+            "Mẹ xếp 29 thẻ theo thứ tự a, ă, â, b, c, d, đ, e, ê, g, h, i, k, l, m, n, o, ô, ơ, p, q, r, s, t, u, ư, v, x, y; con chỉ từng thẻ và đọc theo âm (“bờ”, “cờ”, “dờ”…).",
+            "Mẹ nhắc riêng: k đọc “ca”; q đọc “cu”, luôn đi với u thành qu “quờ”; y đọc “i dài”.",
+            "Con đọc 11 thẻ âm ghép: ch, gh, gi, kh, ng, ngh, nh, ph, qu, th, tr.",
+            "Mẹ đọc 5 tiếng: ghế, nghỉ, kẻ, quà, tre; con chỉ thẻ âm đứng đầu tiếng đó."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Luyện cộng trong 10: cộng với 0, đổi chỗ hai số",
+          "steps": [
+            "Mẹ để 4 xe vào hộp, không thêm xe nào: “4 cộng 0 bằng mấy?”; con nói 4 + 0 = 4, rồi 0 + 7 = 7.",
+            "Mẹ xếp 3 nắp đỏ và 5 nắp xanh, con nói 3 + 5 = 8; mẹ đổi chỗ hai nhóm, con nói 5 + 3 = 8 và nhận ra kết quả không đổi.",
+            "Con tính 6 phép tính mẹ viết: 2 + 6, 6 + 2, 1 + 8, 0 + 9, 7 + 3, 4 + 5."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ x",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ c.",
+            "Mẹ viết mẫu chữ x: nét cong hở trái trước, rồi nét cong hở phải, hai nét chạm lưng vào nhau, cao 2 ô li.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ x."
+          ]
+        }
+      ],
+      "materials": [
+        "Bộ 29 thẻ chữ cái và 11 thẻ âm ghép",
+        "10 nắp chai hai màu, 1 hộp nhỏ",
+        "Vở ô li, bút chì",
+        "1 xe ô tô đồ chơi",
+        "5 mảnh giấy làm biển số xe"
+      ],
+      "game": {
+        "name": "Đọc biển số xe",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ làm 5 biển số bằng giấy, mỗi biển gồm 1 âm và 2 số: “th 3 5”, “ngh 4 4”, “qu 6 1”, “tr 2 7”, “gi 5 5”. Mẹ gắn lần lượt từng biển lên xe; con đọc âm trên biển rồi cộng hai số. Đúng cả hai thì xe được chạy một vòng quanh bàn."
+      },
+      "reviewItems": [
+        { "id": "t06b4-tv", "subject": "tieng-viet", "text": "Đọc đúng 10 thẻ rút bất kì trong bộ 29 chữ cái và 11 âm ghép (đọc theo âm)" },
+        { "id": "t06b4-toan", "subject": "toan", "text": "Tính: 5 + 0, 0 + 8, 2 + 6 và 6 + 2; nói vì sao hai phép tính cuối bằng nhau" },
+        { "id": "t06b4-viet", "subject": "viet", "text": "Viết 5 chữ x, hai nét cong chạm lưng vào nhau" }
+      ]
+    },
+    {
+      "id": "t06b5",
+      "week": 6,
+      "session": 5,
+      "title": "Ôn tập tuần 6: ng, ngh, tr, gi, ă, â, y, p · Cộng trong 10 · Chữ c, e, ê, ă, â, x",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng ng, ngh, tr, gi, ă, â, y, p và tiếng, từ, câu ngắn; tìm nhanh chữ trong bảng chữ cái",
+        "Cộng đúng trong 10 bằng cách đếm thêm",
+        "Viết đúng 6 chữ c, e, ê, ă, â, x trên vở ô li"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Ôn ng, ngh, tr, gi, ă, â, y, p và bảng chữ cái",
+          "steps": [
+            "Mẹ xáo các thẻ ng, ngh, tr, gi, ă, â, y, p; con rút và đọc đúng từng thẻ.",
+            "Con đọc trơn: ngô, nghỉ, tre, giỏ, ngủ, nghe, trà, già, y tá, pí po.",
+            "Con đọc 2 câu: “Xe chở tre qua ngã tư.”, “Bé nghe bà kể về quê.”",
+            "Kiểm tra vui: mẹ đọc 8 âm bất kì, con tìm nhanh thẻ chữ trong bảng chữ cái; đúng 6 thẻ trở lên là đạt."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn phép cộng trong 10",
+          "steps": [
+            "Con nói lại các cặp số cộng lại bằng 10, dùng 10 ngón tay để kiểm tra.",
+            "Con tính bằng cách đếm thêm: 5 + 4, 6 + 3, 7 + 2, 3 + 6, 0 + 9.",
+            "Kiểm tra vui: mẹ đọc 5 câu đố về xe, ví dụ “4 xe đỏ và 5 xe xanh, có tất cả mấy xe?”; con nói phép tính và kết quả."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn chữ c, e, ê, ă, â, x",
+          "steps": [
+            "Nhắc tư thế ngồi, cách cầm bút.",
+            "Con viết mỗi chữ c, e, ê, ă, â, x 2 lần trên vở ô li.",
+            "Mẹ đọc 3 chữ bất kì trong 6 chữ đó, con tự viết không nhìn mẫu; mẹ và con cùng sửa chữ chưa đẹp."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ ng, ngh, tr, gi, ă, â, y, p và bộ thẻ chữ cái",
+        "10 que tính",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu"
+      ],
+      "game": {
+        "name": "Tô xe sáu mảnh",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ một chiếc ô tô chia thành 6 mảnh: thân xe, mui xe, cửa, đèn và 2 bánh. Mẹ ra 6 câu kiểm tra vui: 2 câu đọc tiếng, 2 phép cộng trong 10, 2 câu viết chữ; mỗi câu đúng con được tô màu 1 mảnh. Tô kín cả xe thì con được đặt tên cho chiếc xe của mình."
+      },
+      "reviewItems": [
+        { "id": "t06b5-tv", "subject": "tieng-viet", "text": "Đọc thẻ ng, ngh, tr, gi, y, p; đọc trơn: nghỉ, tre, giỏ, ngã tư" },
+        { "id": "t06b5-toan", "subject": "toan", "text": "Tính 5 phép cộng trong 10: 6 + 3, 4 + 5, 7 + 3, 2 + 6, 8 + 0" },
+        { "id": "t06b5-viet", "subject": "viet", "text": "Viết mỗi chữ c, e, ê, ă, â, x 1 lần, không nhìn mẫu" }
+      ]
+    }
+  ]
+}

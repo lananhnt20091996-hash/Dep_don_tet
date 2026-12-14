@@ -1,0 +1,33 @@
+{
+  "children": [
+    {
+      "id": "quoc-tri",
+      "name": "Quốc Trí",
+      "nickname": "Trí Anh",
+      "birthDate": "2021-03-01",
+      "sex": "nam",
+      "color": "#d9892b",
+      "interests": ["Vẽ tranh, tô màu", "Ghi nhớ nhanh", "Đam mê xe ô tô"],
+      "interestTags": ["ve", "o-to", "ghi-nho"],
+      "concerns": ["Chuẩn bị vào lớp 1 (tháng 9/2027)", "Đang học tiếng Anh ở trung tâm"],
+      "concernTags": ["vao-lop-1", "tieng-anh"],
+      "schoolStart": "2027-09-05"
+    },
+    {
+      "id": "minh-tri",
+      "name": "Minh Trí",
+      "nickname": "Trí Em",
+      "birthDate": "2024-01-05",
+      "sex": "nam",
+      "color": "#3d8fb3",
+      "interests": ["Thích tự làm mọi việc", "Thích vận động"],
+      "interestTags": ["tu-lap", "van-dong"],
+      "concerns": ["Nói chưa rõ"],
+      "concernTags": ["noi-chua-ro"]
+    }
+  ],
+  "measurements": [
+    { "childId": "quoc-tri", "date": "2026-12-14", "heightCm": 109, "weightKg": 17.5 },
+    { "childId": "minh-tri", "date": "2026-12-14", "heightCm": 97, "weightKg": 16.2 }
+  ]
+}

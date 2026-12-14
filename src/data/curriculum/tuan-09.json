@@ -1,0 +1,391 @@
+{
+  "week": 9,
+  "title": "Vần kết thúc bằng m, o, u · Số 11–20",
+  "focus": {
+    "tiengViet": "Vần am, om, ăm, âm, em, êm, im, um, ao, eo, au, âu",
+    "toan": "Số 11–20: 1 chục và mấy đơn vị, đếm đến 20",
+    "viet": "Chữ d, đ, q, g, y"
+  },
+  "sessions": [
+    {
+      "id": "t09b1",
+      "week": 9,
+      "session": 1,
+      "title": "Vần am, om · Số 11, 12, 13 · Chữ d, đ",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng vần am, om và tiếng, câu ngắn có vần am, om",
+        "Biết 11, 12, 13 gồm 1 chục và 1, 2, 3 đơn vị",
+        "Viết được chữ d, đ cỡ nhỡ trên vở ô li"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần am, om",
+          "steps": [
+            "Mẹ đưa thẻ am, đánh vần “a – mờ – am”, con đọc theo 3 lần; làm tương tự với om: “o – mờ – om”.",
+            "Con ghép thẻ và đánh vần: “cờ – am – cam”, “xờ – om – xom – sắc – xóm”.",
+            "Con đọc trơn các thẻ: cam, tám, làm, xóm, khóm, đom đóm.",
+            "Con đọc câu: “Mẹ mua cam.” và “Xe đi qua xóm.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Số 11, 12, 13",
+          "steps": [
+            "Con đếm 10 que tính, mẹ buộc lại thành 1 bó và nói: “Đây là 1 chục.”",
+            "Đặt thêm 1 que rời cạnh bó chục: 1 chục và 1 đơn vị là 11, đọc là “mười một”.",
+            "Thêm từng que để có 12, 13; mỗi lần con nói: “12 gồm 1 chục và 2 đơn vị.”",
+            "Mẹ giơ thẻ số 11, 12, 13 bất kì, con đọc và lấy đúng số que tính."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ d, đ",
+          "steps": [
+            "Nhắc con ngồi thẳng lưng, cầm bút bằng 3 ngón, mắt cách vở một gang tay.",
+            "Mẹ viết mẫu chữ d cao 4 li: nét cong kín rồi nét móc ngược; con tô theo 3 chữ, tự viết 1 dòng ngắn.",
+            "Chữ đ viết như chữ d rồi thêm nét ngang ngắn; con viết 1 dòng ngắn."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần am, om và thẻ tiếng",
+        "20 que tính, 1 sợi dây buộc",
+        "Thẻ số 11, 12, 13",
+        "Xe ô tô đồ chơi",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Trạm xe am – om",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Đặt thẻ am và thẻ om làm hai trạm xe. Mẹ đọc một tiếng (cam, xóm, tám, khóm, làm, đóm), con lái xe về đúng trạm và đọc lại tiếng đó."
+      },
+      "reviewItems": [
+        {
+          "id": "t09b1-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần am, om và 4 tiếng: cam, tám, xóm, khóm"
+        },
+        {
+          "id": "t09b1-toan",
+          "subject": "toan",
+          "text": "Dùng que tính xếp và đọc số 11, 12, 13 (1 chục và mấy đơn vị)"
+        },
+        {
+          "id": "t09b1-viet",
+          "subject": "viet",
+          "text": "Viết chữ d, đ mỗi chữ 3 lần trên vở ô li"
+        }
+      ]
+    },
+    {
+      "id": "t09b2",
+      "week": 9,
+      "session": 2,
+      "title": "Vần ăm, âm · Số 14, 15, 16 · Chữ q",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng vần ăm, âm và tiếng, câu ngắn có vần ăm, âm",
+        "Biết 14, 15, 16 gồm 1 chục và 4, 5, 6 đơn vị; đọc đúng “mười lăm”",
+        "Viết được chữ q cỡ nhỡ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần ăm, âm",
+          "steps": [
+            "Mẹ đưa thẻ ăm, đánh vần “á – mờ – ăm”, con đọc theo 3 lần; làm tương tự với âm: “ớ – mờ – âm”.",
+            "Con đánh vần: “nờ – ăm – năm”, “tờ – ăm – tăm – sắc – tắm”, “mờ – âm – mâm”, “nờ – âm – nâm – sắc – nấm”.",
+            "Con đọc trơn các thẻ: năm, chăm chỉ, tắm, mâm, nấm, ấm trà.",
+            "Con đọc câu: “Bé đi thăm bà.” và “Mẹ cầm ấm trà.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Số 14, 15, 16",
+          "steps": [
+            "Ôn nhanh: con xếp 1 bó chục và 3 que rời, đọc số 13.",
+            "Thêm từng que để có 14, 15, 16; con nói mỗi số gồm 1 chục và mấy đơn vị.",
+            "Mẹ lưu ý số 15 đọc là “mười lăm”, con đọc lại 3 lần.",
+            "Con xếp 16 nắp chai thành 1 hàng 10 và 1 hàng 6 rồi đếm lại từ 1 đến 16."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ q",
+          "steps": [
+            "Nhắc con tư thế ngồi và cách cầm bút.",
+            "Mẹ viết mẫu chữ q: nét cong kín rồi nét sổ thẳng kéo xuống dưới dòng kẻ 2 li.",
+            "Con tô theo 3 chữ q rồi tự viết 1 dòng ngắn, mẹ khen chữ đẹp nhất."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ăm, âm và thẻ tiếng",
+        "20 que tính",
+        "Thẻ số 14, 15, 16",
+        "16 nắp chai",
+        "Giấy trắng, bút màu",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Tô nấm theo vần",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ 6 cây nấm, mỗi cây ghi một tiếng: năm, tắm, chăm, nấm, mâm, ấm. Con đọc đúng tiếng nào thì tô cây nấm đó: tiếng có vần ăm tô màu đỏ, tiếng có vần âm tô màu nâu."
+      },
+      "reviewItems": [
+        {
+          "id": "t09b2-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần ăm, âm và 4 tiếng: năm, tắm, mâm, nấm"
+        },
+        {
+          "id": "t09b2-toan",
+          "subject": "toan",
+          "text": "Đọc số 14, 15, 16; nói mỗi số gồm 1 chục và mấy đơn vị"
+        },
+        {
+          "id": "t09b2-viet",
+          "subject": "viet",
+          "text": "Viết chữ q 3 lần, chú ý nét sổ thẳng kéo xuống 2 li"
+        }
+      ]
+    },
+    {
+      "id": "t09b3",
+      "week": 9,
+      "session": 3,
+      "title": "Vần em, êm, im, um · Số 17, 18, 19 · Chữ g",
+      "minutes": 36,
+      "goals": [
+        "Đọc đúng vần em, êm, im, um và tiếng, câu ngắn có các vần đó",
+        "Biết 17, 18, 19 gồm 1 chục và 7, 8, 9 đơn vị; đếm đến 19",
+        "Viết được chữ g cỡ nhỡ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần em, êm, im, um",
+          "steps": [
+            "Mẹ lần lượt đưa 4 thẻ vần, đánh vần mẫu “e – mờ – em”, “ê – mờ – êm”, “i – mờ – im”, “u – mờ – um”, con đọc theo.",
+            "Con đánh vần: “xờ – em – xem”, “đờ – êm – đêm”, “chờ – im – chim”, “chờ – um – chum”.",
+            "Con đọc trơn các thẻ: em bé, que kem, đếm xe, chim sẻ, tìm xe, chùm nho.",
+            "Con đọc câu: “Em bé xem xe.” và “Bé đem xe ra sân.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Số 17, 18, 19",
+          "steps": [
+            "Con xếp 1 bó chục và 6 que rời, đọc số 16 rồi thêm từng que để có 17, 18, 19.",
+            "Với mỗi số con nói: “17 gồm 1 chục và 7 đơn vị.”",
+            "Mẹ xếp thẻ số từ 11 đến 19 nhưng để trống 3 chỗ, con tìm thẻ đặt vào.",
+            "Con đếm to từ 1 đến 19, tay chỉ vào từng thẻ số."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ g",
+          "steps": [
+            "Ôn nét khuyết dưới: con viết 3 nét trên giấy trắng.",
+            "Mẹ viết mẫu chữ g: nét cong kín rồi nét khuyết dưới kéo xuống dưới dòng kẻ 3 li.",
+            "Con tô theo 3 chữ g rồi tự viết 1 dòng ngắn, mẹ nhắc ngồi thẳng lưng."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần em, êm, im, um và thẻ tiếng",
+        "20 que tính",
+        "Thẻ số 11–19",
+        "6 xe ô tô đồ chơi",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Tìm xe trong đêm",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ dán lên mỗi xe một thẻ tiếng (xem, kem, đêm, đếm, chim, chùm) rồi giấu quanh phòng. Con đi tìm, thấy xe nào thì đọc to tiếng trên xe đó; đủ 6 xe, con lái cả đoàn về bãi, vừa đi vừa đếm từ 11 đến 19."
+      },
+      "reviewItems": [
+        {
+          "id": "t09b3-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần em, êm, im, um và 4 tiếng: xem, đêm, chim, chum"
+        },
+        {
+          "id": "t09b3-toan",
+          "subject": "toan",
+          "text": "Đếm từ 1 đến 19; đọc các số 17, 18, 19"
+        },
+        {
+          "id": "t09b3-viet",
+          "subject": "viet",
+          "text": "Viết chữ g 3 lần, chú ý nét khuyết dưới"
+        }
+      ]
+    },
+    {
+      "id": "t09b4",
+      "week": 9,
+      "session": 4,
+      "title": "Vần ao, eo, au, âu · Số 20, đếm đến 20 · Chữ y",
+      "minutes": 36,
+      "goals": [
+        "Đọc đúng vần ao, eo, au, âu và tiếng, câu ngắn có các vần đó",
+        "Biết 20 gồm 2 chục; đếm và xếp thứ tự các số từ 1 đến 20",
+        "Viết được chữ y cỡ nhỡ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần ao, eo, au, âu",
+          "steps": [
+            "Mẹ lần lượt đưa 4 thẻ vần, đánh vần mẫu “a – o – ao”, “e – o – eo”, “a – u – au”, “ớ – u – âu”, con đọc theo.",
+            "Con đánh vần: “sờ – ao – sao”, “mờ – eo – meo – huyền – mèo”, “rờ – au – rau”, “cờ – âu – câu – huyền – cầu”.",
+            "Con đọc trơn các thẻ: ngôi sao, quả táo, con mèo, cái kéo, lau xe, màu nâu.",
+            "Con đọc câu: “Xe qua cầu.” và “Bé tô màu nâu.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Số 20, đếm đến 20",
+          "steps": [
+            "Con xếp 1 bó chục và 9 que rời (19), thêm 1 que rồi gom 10 que rời thành bó chục thứ hai.",
+            "Mẹ nói: “2 chục là 20, đọc là hai mươi”, con nhắc lại và tìm thẻ số 20.",
+            "Con xếp thẻ số từ 1 đến 20 thành hàng dài rồi đếm to cả hàng.",
+            "Mẹ úp 1 thẻ bất kì trong hàng, con đoán số bị úp."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ y",
+          "steps": [
+            "Mẹ viết mẫu chữ y: nét xiên phải, nét móc ngược rồi nét khuyết dưới.",
+            "Con ngồi đúng tư thế, tô theo 3 chữ y rồi tự viết 1 dòng ngắn.",
+            "Con viết chữ g cạnh chữ y và chỉ ra chỗ giống nhau: cùng có nét khuyết dưới."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ao, eo, au, âu và thẻ từ",
+        "20 que tính, 2 sợi dây buộc",
+        "Thẻ số 1–20",
+        "Giấy trắng, bút màu",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Đọc gì vẽ nấy",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Úp 6 thẻ từ: ngôi sao, quả táo, con mèo, cái kéo, cái cầu, con tàu. Con lật một thẻ, đọc to rồi vẽ nhanh hình đó; vẽ xong 4 hình thì tô màu hình con thích nhất."
+      },
+      "reviewItems": [
+        {
+          "id": "t09b4-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần ao, eo, au, âu và 4 tiếng: sao, mèo, rau, cầu"
+        },
+        {
+          "id": "t09b4-toan",
+          "subject": "toan",
+          "text": "Đếm từ 1 đến 20; nói 20 gồm 2 chục"
+        },
+        {
+          "id": "t09b4-viet",
+          "subject": "viet",
+          "text": "Viết chữ y 3 lần, chú ý nét khuyết dưới"
+        }
+      ]
+    },
+    {
+      "id": "t09b5",
+      "week": 9,
+      "session": 5,
+      "title": "Ôn tập tuần 9 · 12 vần mới · Số 11–20 · Chữ d, đ, q, g, y",
+      "minutes": 36,
+      "goals": [
+        "Đọc trơn 12 vần của tuần và từ, câu ngắn có các vần đó",
+        "Đếm, đọc, nhận biết các số từ 11 đến 20",
+        "Viết đúng các chữ d, đ, q, g, y"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Ôn 12 vần: am, om, ăm, âm, em, êm, im, um, ao, eo, au, âu",
+          "steps": [
+            "Mẹ xáo 12 thẻ vần của tuần, con đọc nhanh từng thẻ; thẻ nào chậm thì để riêng đọc lại.",
+            "Con đọc các từ: quả cam, xóm nhỏ, chăm chỉ, ấm trà, đếm xe, chim sẻ, chùm nho, con mèo, lau xe, cái cầu.",
+            "Kiểm tra vui: con tự đọc 3 câu “Bé đếm xe.”, “Mèo leo cau.”, “Bố lau xe màu nâu.”; mỗi câu đúng được 1 ngôi sao."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn số 11–20",
+          "steps": [
+            "Con đếm từ 1 đến 20, rồi đếm tiếp từ 10 đến 20.",
+            "Mẹ giơ thẻ số bất kì từ 11 đến 20, con đọc và xếp đúng số que tính: bó chục và que rời.",
+            "Kiểm tra vui: mẹ đọc 5 số, con chỉ đúng thẻ và nói số đó gồm mấy chục, mấy đơn vị."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn chữ d, đ, q, g, y",
+          "steps": [
+            "Con ngồi đúng tư thế, viết mỗi chữ d, đ, q, g, y 2 lần trên vở ô li.",
+            "Con tự khoanh chữ đẹp nhất của mỗi loại.",
+            "Kiểm tra vui: mẹ đọc âm “dờ”, “đờ”, “cu”, “gờ”, “i dài”, con nghe và viết đúng chữ."
+          ]
+        }
+      ],
+      "materials": [
+        "12 thẻ vần của tuần và thẻ từ",
+        "20 que tính",
+        "Thẻ số 11–20",
+        "Xe ô tô đồ chơi",
+        "Vở ô li, bút chì",
+        "Ngôi sao giấy hoặc hình dán"
+      ],
+      "game": {
+        "name": "Thi bằng lái tuần 9",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ bày 3 trạm trên sàn, con lái xe qua từng trạm: trạm 1 đọc 3 thẻ vần, trạm 2 xếp thẻ số từ 11 đến 20, trạm 3 viết chữ g và chữ y. Qua mỗi trạm con được dán 1 ngôi sao lên tấm “bằng lái” mẹ vẽ."
+      },
+      "reviewItems": [
+        {
+          "id": "t09b5-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc 6 từ: quả cam, chăm chỉ, đếm xe, chùm nho, con mèo, cái cầu"
+        },
+        {
+          "id": "t09b5-toan",
+          "subject": "toan",
+          "text": "Đếm từ 1 đến 20; đọc 5 số bất kì từ 11 đến 20"
+        },
+        {
+          "id": "t09b5-viet",
+          "subject": "viet",
+          "text": "Viết các chữ d, đ, q, g, y mỗi chữ 2 lần"
+        }
+      ]
+    }
+  ]
+}

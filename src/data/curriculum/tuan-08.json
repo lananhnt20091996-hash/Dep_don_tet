@@ -1,0 +1,326 @@
+{
+  "week": 8,
+  "title": "Vần có âm cuối n · Cộng trừ trong 10 và bốn hình · Chữ l, b, h, k",
+  "focus": {
+    "tiengViet": "Vần an, on, ăn, ân, en, ên, in, un, ôn, ơn; đọc tiếng, từ, câu có vần",
+    "toan": "Luyện cộng trừ trong 10; hình vuông, hình tròn, hình tam giác, hình chữ nhật",
+    "viet": "Viết chữ l, b, h, k cỡ nhỡ (cao 5 ô li)"
+  },
+  "sessions": [
+    {
+      "id": "t08b1",
+      "week": 8,
+      "session": 1,
+      "title": "Vần an, on · Cộng trong 10; hình tròn, hình vuông · Chữ l",
+      "minutes": 36,
+      "goals": [
+        "Đánh vần, đọc trơn được vần an, on và tiếng có vần an, on",
+        "Cộng thành thạo trong 10; gọi đúng tên hình tròn, hình vuông",
+        "Viết được chữ l cao 5 ô li"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần an, on",
+          "steps": [
+            "Mẹ giơ thẻ an, đánh vần “a – nờ – an”; con đánh vần “bờ – an – ban – huyền – bàn”, “thờ – an – than”; rồi đọc trơn: bàn, bạn, than, đàn, nhãn.",
+            "Mẹ giơ thẻ on, đánh vần “o – nờ – on”; con đánh vần “cờ – on – con”, “đờ – on – đon – sắc – đón”; rồi đọc trơn: con, đón, nón, ngon, chọn.",
+            "Con đọc từ: cái bàn, bạn nhỏ, xe con, nón lá.",
+            "Con đọc câu: “Mẹ lái xe đón con.”, “Xe tải chở than về kho.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 11,
+          "content": "Luyện cộng trong 10; hình tròn, hình vuông",
+          "steps": [
+            "Con tính nhanh 5 phép cộng mẹ đọc: 4 + 3, 5 + 5, 6 + 2, 3 + 6, 7 + 1.",
+            "Mẹ cho con xem nắp chai, bánh xe: đây là hình tròn; rồi tờ giấy gấp vuông: đây là hình vuông, có 4 cạnh bằng nhau.",
+            "Con đi tìm quanh nhà 3 đồ vật có hình tròn, 3 đồ vật có hình vuông và gọi tên hình.",
+            "Mẹ vẽ lẫn 4 hình tròn và 3 hình vuông, con đếm từng loại rồi nói phép cộng 4 + 3 = 7."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ l",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết 3 nét khuyết trên để khởi động.",
+            "Mẹ viết mẫu chữ l: nét khuyết trên cao 5 ô li nối liền nét móc ngược ở dưới; con dùng ngón tay đếm đủ 5 ô li.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ l."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần an, on và 8 thẻ tiếng",
+        "Nắp chai, 1 tờ giấy gấp hình vuông",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu"
+      ],
+      "game": {
+        "name": "Xe ô tô vuông tròn",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Con vẽ một chiếc xe ô tô chỉ bằng hình vuông và hình tròn: thân xe, cửa kính là hình vuông; bánh xe, đèn xe là hình tròn. Vẽ xong, con đếm số hình vuông, số hình tròn rồi cộng lại xem đã dùng tất cả mấy hình. Mẹ viết lên thân xe các tiếng con, bạn, đón, bàn để con đọc rồi tô màu xe."
+      },
+      "reviewItems": [
+        { "id": "t08b1-tv", "subject": "tieng-viet", "text": "Đánh vần “a – nờ – an”, “o – nờ – on”; đọc trơn: bàn, bạn, con, đón con" },
+        { "id": "t08b1-toan", "subject": "toan", "text": "Tính 6 + 2, 3 + 6, 5 + 5; chỉ 2 đồ vật hình tròn và 2 đồ vật hình vuông trong nhà" },
+        { "id": "t08b1-viet", "subject": "viet", "text": "Viết 5 chữ l, nét khuyết trên cao đủ 5 ô li" }
+      ]
+    },
+    {
+      "id": "t08b2",
+      "week": 8,
+      "session": 2,
+      "title": "Vần ăn, ân · Trừ trong 10; hình tam giác, hình chữ nhật · Chữ b",
+      "minutes": 36,
+      "goals": [
+        "Đánh vần, đọc trơn được vần ăn, ân và tiếng có vần ăn, ân",
+        "Trừ thành thạo trong 10; gọi đúng tên hình tam giác, hình chữ nhật",
+        "Viết được chữ b cao 5 ô li, có nét thắt"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần ăn, ân",
+          "steps": [
+            "Ôn nhanh 4 thẻ: bàn, bạn, con, đón.",
+            "Mẹ giơ thẻ ăn, đánh vần “á – nờ – ăn”; con đánh vần “khờ – ăn – khăn”, “lờ – ăn – lăn”; rồi đọc trơn: ăn, khăn, lăn, chăn, rắn, ngắn.",
+            "Mẹ giơ thẻ ân, đánh vần “ớ – nờ – ân”; con đánh vần “sờ – ân – sân”, “gờ – ân – gân – huyền – gần”; rồi đọc trơn: sân, gần, cân, mận, phấn.",
+            "Con đọc từ và câu: cái khăn, sân nhà, quả mận; “Xe đỗ ở sân nhà.”, “Nhà bé gần chợ.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 11,
+          "content": "Luyện trừ trong 10; hình tam giác, hình chữ nhật",
+          "steps": [
+            "Con tính nhanh 5 phép trừ mẹ đọc: 7 − 2, 9 − 4, 10 − 3, 8 − 6, 6 − 6.",
+            "Mẹ đưa hình tam giác và hình chữ nhật cắt sẵn: hình tam giác có 3 cạnh, hình chữ nhật có 2 cạnh dài và 2 cạnh ngắn; con sờ và đếm cạnh.",
+            "Con tìm quanh nhà đồ vật hình chữ nhật (cánh cửa, quyển vở) và hình tam giác (mái nhà đồ chơi, miếng bánh cắt góc).",
+            "Mẹ xếp 9 hình cắt sẵn, lấy đi 4 hình; con nói phép trừ 9 − 4 = 5 và gọi tên các hình còn lại."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ b",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ l.",
+            "Mẹ viết mẫu chữ b: nét khuyết trên cao 5 ô li nối nét móc ngược, cuối nét lượn vào thành một nét thắt nhỏ.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ b; mẹ nhắc nét thắt nhỏ ở phía trên bên phải."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ăn, ân và 8 thẻ tiếng",
+        "9 hình cắt sẵn bằng giấy: tròn, vuông, tam giác, chữ nhật",
+        "Vở ô li, bút chì",
+        "1 xe ô tô đồ chơi"
+      ],
+      "game": {
+        "name": "Biển báo trên phố",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ lấy 4 hình cắt sẵn (tròn, vuông, tam giác, chữ nhật) làm biển báo, viết lên mỗi biển một tiếng: sân, khăn, gần, ăn, rồi đặt dọc một con phố tưởng tượng. Con lái xe tới biển nào thì dừng lại, nói tên hình của biển và đọc to tiếng trên biển. Đọc đúng cả 4 biển, xe được về đỗ ở sân."
+      },
+      "reviewItems": [
+        { "id": "t08b2-tv", "subject": "tieng-viet", "text": "Đánh vần “á – nờ – ăn”, “ớ – nờ – ân”; đọc trơn: khăn, sân nhà, gần, quả mận" },
+        { "id": "t08b2-toan", "subject": "toan", "text": "Tính 9 − 4, 10 − 3, 8 − 6; chỉ 1 đồ vật hình tam giác và 2 đồ vật hình chữ nhật" },
+        { "id": "t08b2-viet", "subject": "viet", "text": "Viết 5 chữ b cao 5 ô li, có nét thắt nhỏ ở cuối chữ" }
+      ]
+    },
+    {
+      "id": "t08b3",
+      "week": 8,
+      "session": 3,
+      "title": "Vần en, ên, in · Cộng trừ xen kẽ trong 10 · Chữ h",
+      "minutes": 36,
+      "goals": [
+        "Đánh vần, đọc trơn được vần en, ên, in và tiếng có các vần đó",
+        "Làm đúng phép cộng, trừ xen kẽ trong 10; phân loại được 4 hình",
+        "Viết được chữ h bằng nét khuyết trên và nét móc hai đầu"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần en, ên, in",
+          "steps": [
+            "Mẹ giơ thẻ en, đánh vần “e – nờ – en”; con đánh vần “đờ – en – đen – huyền – đèn”; rồi đọc trơn: đèn, ben, sen, khen, kèn.",
+            "Mẹ giơ thẻ ên, đánh vần “ê – nờ – ên”; con đánh vần “bờ – ên – bên – sắc – bến”; rồi đọc trơn: bến, lên, tên, đến, trên.",
+            "Mẹ giơ thẻ in, đánh vần “i – nờ – in”; con đánh vần “nhờ – in – nhin – huyền – nhìn”; rồi đọc trơn: nhìn, pin, chín, xin, tin.",
+            "Con đọc từ và câu: xe ben, bến xe, đèn pin; “Xe ben đỗ ở bến xe.”, “Bé lên xe về quê.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Cộng trừ xen kẽ trong 10; phân loại 4 hình",
+          "steps": [
+            "Mẹ xếp 6 nắp chai, thêm 3 nắp rồi bớt 4 nắp; con nói từng phép tính: 6 + 3 = 9, 9 − 4 = 5.",
+            "Con tính 6 phép tính mẹ viết xen kẽ: 5 + 4, 8 − 3, 2 + 7, 10 − 6, 3 + 3, 9 − 9; mẹ nhắc con nhìn kĩ dấu + hay − trước khi tính.",
+            "Mẹ trộn các hình cắt sẵn, con xếp thành 4 nhóm: tròn, vuông, tam giác, chữ nhật rồi đếm mỗi nhóm."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ h",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 2 chữ l và 2 chữ n.",
+            "Mẹ viết mẫu chữ h: nét khuyết trên cao 5 ô li, rồi nét móc hai đầu cao 2 ô li như ở chữ n.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ h."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần en, ên, in và 9 thẻ tiếng",
+        "10 nắp chai",
+        "Các hình cắt sẵn: tròn, vuông, tam giác, chữ nhật",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu đỏ, vàng, xanh"
+      ],
+      "game": {
+        "name": "Cột đèn ba vần",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Con vẽ một cột đèn giao thông hình chữ nhật có 3 bóng tròn; mẹ ghi vào ba bóng: en, ên, in. Mẹ đọc lần lượt: đèn, bến, pin, khen, lên, chín, sen, tên, nhìn; con chỉ đúng bóng có vần đó và vẽ 1 chấm màu vào bóng (en đỏ, ên vàng, in xanh). Bóng nào đủ 3 chấm thì con tô kín cho đèn “sáng”."
+      },
+      "reviewItems": [
+        { "id": "t08b3-tv", "subject": "tieng-viet", "text": "Đánh vần “e – nờ – en”, “ê – nờ – ên”, “i – nờ – in”; đọc trơn: xe ben, bến xe, đèn pin, nhìn" },
+        { "id": "t08b3-toan", "subject": "toan", "text": "Tính xen kẽ: 5 + 4, 8 − 3, 2 + 7, 10 − 6 (nhìn kĩ dấu trước khi tính)" },
+        { "id": "t08b3-viet", "subject": "viet", "text": "Viết 5 chữ h, nét khuyết trên cao 5 ô li, nét móc hai đầu cao 2 ô li" }
+      ]
+    },
+    {
+      "id": "t08b4",
+      "week": 8,
+      "session": 4,
+      "title": "Vần un, ôn, ơn · Cộng trừ trong 10; ghép hình · Chữ k",
+      "minutes": 36,
+      "goals": [
+        "Đánh vần, đọc trơn được vần un, ôn, ơn và tiếng có các vần đó",
+        "Lập được 4 phép tính cộng, trừ từ 3 số; ghép các hình thành xe tải",
+        "Viết được chữ k cao 5 ô li, có vòng thắt ở giữa"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần un, ôn, ơn",
+          "steps": [
+            "Mẹ giơ thẻ un, đánh vần “u – nờ – un”; con đánh vần “cờ – un – cun – sắc – cún”; rồi đọc trơn: cún, bún, phun, giun.",
+            "Mẹ giơ thẻ ôn, đánh vần “ô – nờ – ôn”; con đánh vần “bờ – ôn – bôn – sắc – bốn”; rồi đọc trơn: bốn, thôn, khôn, trốn.",
+            "Mẹ giơ thẻ ơn, đánh vần “ơ – nờ – ơn”; con đánh vần “lờ – ơn – lơn – sắc – lớn”; rồi đọc trơn: lớn, sơn, hơn, cơn mưa.",
+            "Con đọc từ và câu: số bốn, xe lớn, sơn xe; “Xe tải lớn hơn xe con.”, “Cún con lên xe đi chơi.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Cộng trừ trong 10: bốn phép tính từ ba số, tìm số còn thiếu; ghép hình",
+          "steps": [
+            "Mẹ đưa 3 thẻ số 3, 4, 7; con xếp thành 4 phép tính: 3 + 4 = 7, 4 + 3 = 7, 7 − 3 = 4, 7 − 4 = 3.",
+            "Mẹ viết phép tính có chỗ trống: 5 + … = 8, 9 − … = 6, … + 2 = 10; con dùng nắp chai tìm số còn thiếu.",
+            "Con ghép các hình cắt sẵn thành một chiếc xe tải: hình chữ nhật làm thùng xe, hình vuông làm đầu xe, hình tròn làm bánh, hình tam giác làm cờ; rồi đếm số hình đã dùng."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ k",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ h.",
+            "Mẹ viết mẫu chữ k: nét khuyết trên cao 5 ô li, rồi nét móc hai đầu có vòng thắt nhỏ ở giữa.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ k; mẹ nhắc lại: k đọc là “ca”, chỉ đi với e, ê, i."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần un, ôn, ơn và 6 thẻ tiếng: cún, phun, bốn, thôn, lớn, sơn",
+        "Thẻ số 1–10, 10 nắp chai",
+        "Các hình cắt sẵn: tròn, vuông, tam giác, chữ nhật",
+        "Vở ô li, bút chì",
+        "1 xe ô tô đồ chơi"
+      ],
+      "game": {
+        "name": "Ba bến un – ôn – ơn",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ đặt 3 tờ giấy làm 3 bến xe, ghi un, ôn, ơn. Mẹ đọc lần lượt: bốn, lớn, cún, sơn, thôn, phun; con lái xe tới đúng bến có vần đó và đọc lại tiếng. Tới mỗi bến, mẹ ra 1 phép cộng hoặc trừ trong 10; tính đúng con được nhận 1 nắp chai làm “thùng hàng” chở lên xe."
+      },
+      "reviewItems": [
+        { "id": "t08b4-tv", "subject": "tieng-viet", "text": "Đánh vần “u – nờ – un”, “ô – nờ – ôn”, “ơ – nờ – ơn”; đọc trơn: cún, số bốn, xe lớn, sơn xe" },
+        { "id": "t08b4-toan", "subject": "toan", "text": "Từ 3 số 2, 6, 8 nói đủ 4 phép tính cộng, trừ" },
+        { "id": "t08b4-viet", "subject": "viet", "text": "Viết 5 chữ k, nét khuyết trên cao 5 ô li, có vòng thắt nhỏ ở giữa" }
+      ]
+    },
+    {
+      "id": "t08b5",
+      "week": 8,
+      "session": 5,
+      "title": "Ôn tập tuần 8: vần an, on, ăn, ân, en, ên, in, un, ôn, ơn · Cộng trừ, bốn hình · Chữ l, b, h, k",
+      "minutes": 35,
+      "goals": [
+        "Đánh vần, đọc trơn đúng 10 vần có âm cuối n; đọc được đoạn 2 câu ngắn",
+        "Cộng trừ đúng trong 10; gọi đúng tên 4 hình",
+        "Viết đúng 4 chữ l, b, h, k cao 5 ô li"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Ôn 10 vần: an, on, ăn, ân, en, ên, in, un, ôn, ơn",
+          "steps": [
+            "Mẹ xáo 10 thẻ vần an, on, ăn, ân, en, ên, in, un, ôn, ơn; con rút từng thẻ, đánh vần rồi đọc trơn.",
+            "Con đọc trơn 10 tiếng mẹ chỉ bất kì: bạn, con, khăn, sân, đèn, bến, nhìn, cún, bốn, lớn.",
+            "Con đọc đoạn ngắn: “Xe ben đỗ ở bến. Bé và bạn lên xe về thôn.”",
+            "Mẹ hỏi: “Xe ben đỗ ở đâu?”, “Ai lên xe?”; con trả lời bằng lời của mình."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn cộng trừ trong 10 và 4 hình",
+          "steps": [
+            "Con tính 6 phép tính xen kẽ: 4 + 5, 10 − 7, 6 + 4, 9 − 3, 2 + 6, 8 − 8.",
+            "Mẹ đọc 2 câu đố: “Bến có 6 xe, thêm 3 xe đến, có tất cả mấy xe?”, “Bến có 10 xe, 4 xe chạy đi, còn mấy xe?”; con nói phép tính.",
+            "Kiểm tra vui: mẹ giơ lần lượt 4 hình cắt sẵn, con gọi tên hình và nói số cạnh của hình vuông, hình tam giác, hình chữ nhật."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn chữ l, b, h, k",
+          "steps": [
+            "Nhắc tư thế ngồi, cách cầm bút; con viết 2 nét khuyết trên để khởi động.",
+            "Con viết mỗi chữ l, b, h, k 3 lần trên vở ô li.",
+            "Mẹ và con cùng đếm ô li để kiểm tra chữ nào cũng cao đủ 5 ô li; chữ chưa đủ con viết lại 2 lần."
+          ]
+        }
+      ],
+      "materials": [
+        "10 thẻ vần và 10 thẻ tiếng",
+        "10 nắp chai",
+        "4 hình cắt sẵn: tròn, vuông, tam giác, chữ nhật",
+        "Vở ô li, bút chì",
+        "Giấy vẽ khổ to, bút màu"
+      ],
+      "game": {
+        "name": "Vẽ phố xe từng nét",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ ra 6 câu kiểm tra vui: 2 câu đọc tiếng có vần, 2 phép cộng trừ trong 10, 1 câu gọi tên hình, 1 câu viết chữ. Mỗi câu đúng, con được vẽ thêm một chi tiết vào bức tranh “phố xe”: ngôi nhà hình vuông, mái nhà hình tam giác, xe tải hình chữ nhật, bánh xe hình tròn, cột đèn, con đường. Đủ 6 chi tiết, con tô màu và kể cho mẹ nghe về bức tranh."
+      },
+      "reviewItems": [
+        { "id": "t08b5-tv", "subject": "tieng-viet", "text": "Rút 5 thẻ bất kì trong 10 vần có âm cuối n, đánh vần và đọc trơn; đọc câu “Xe ben đỗ ở bến.”" },
+        { "id": "t08b5-toan", "subject": "toan", "text": "Tính 4 + 5, 10 − 7, 9 − 3; gọi tên 4 hình: tròn, vuông, tam giác, chữ nhật" },
+        { "id": "t08b5-viet", "subject": "viet", "text": "Viết mỗi chữ l, b, h, k 2 lần, cao đủ 5 ô li" }
+      ]
+    }
+  ]
+}

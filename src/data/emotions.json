@@ -1,0 +1,65 @@
+{
+  "ghiChu": "Gợi ý ứng xử với cảm xúc theo tuổi. minMonths/maxMonths: tháng tuổi phù hợp.",
+  "topics": [
+    {
+      "id": "an-va",
+      "title": "Khi con ăn vạ",
+      "minMonths": 18,
+      "maxMonths": 60,
+      "why": "Tuổi lên 2–4 con có cảm xúc rất mạnh nhưng chưa đủ lời để nói. Với bé nói chưa rõ, ăn vạ càng dễ xảy ra vì con không diễn đạt được.",
+      "doList": ["Giữ an toàn, ở gần và bình tĩnh; nói ít, giọng thấp", "Gọi tên cảm xúc hộ con: “Con đang tức vì chưa được ra sân”", "Giữ nguyên giới hạn đã nói, không đổi ý vì con khóc", "Khi con dịu lại: ôm, rồi cho con 2 lựa chọn đều được"],
+      "dontList": ["Không giảng giải dài lúc con đang khóc", "Không dọa bỏ đi, không đánh mắng", "Không dỗ bằng điện thoại, bánh kẹo"],
+      "sayThis": ["“Mẹ ở đây. Khi nào con sẵn sàng thì mẹ ôm.”", "“Con tức lắm. Nhưng mình không ném đồ.”", "“Con muốn tự đi hay mẹ bế?”"]
+    },
+    {
+      "id": "muon-tu-lam",
+      "title": "Khi con đòi tự làm",
+      "minMonths": 18,
+      "maxMonths": 60,
+      "why": "Muốn tự làm là dấu hiệu tốt của tính tự lập. Bị làm hộ, con dễ cáu và mất dần hứng thú.",
+      "doList": ["Dậy sớm hơn 10 phút để con có thời gian tự làm", "Chia việc thành bước nhỏ, làm mẫu chậm một lần", "Cho chọn trong 2 phương án mẹ đều chấp nhận", "Khen nỗ lực cụ thể: “Con tự xỏ được một chân rồi!”"],
+      "dontList": ["Không làm hộ khi con chưa nhờ", "Không chê chậm, chê bẩn", "Không sửa lại ngay trước mặt con"],
+      "sayThis": ["“Con làm phần này, mẹ giúp phần khó nhé?”", "“Con cần mẹ giúp thì gọi mẹ.”", "“Con tự làm được rồi, con thấy thế nào?”"]
+    },
+    {
+      "id": "ganh-ti",
+      "title": "Ganh tị giữa hai anh em",
+      "minMonths": 24,
+      "maxMonths": 120,
+      "why": "Con nào cũng muốn chắc rằng mình được mẹ yêu. Ganh tị giảm khi mỗi con có thời gian riêng và không bị so sánh.",
+      "doList": ["Mỗi ngày 10 phút riêng với từng con, gọi rõ là “giờ của con”", "Tả lại điều mẹ thấy thay vì phân xử: “Hai con cùng muốn chiếc xe này”", "Để hai con tự nghĩ cách chia, mẹ chỉ hỗ trợ", "Khen khi hai con chơi được với nhau, khen từng con riêng"],
+      "dontList": ["Không so sánh “anh ngoan hơn”, “em giỏi hơn”", "Không luôn bắt anh nhường em", "Không hỏi “ai bắt đầu trước”"],
+      "sayThis": ["“Mẹ yêu Trí Anh theo kiểu Trí Anh, yêu Trí Em theo kiểu Trí Em.”", "“Anh đang chơi. Khi anh xong sẽ đến lượt em.”", "“Hai con nghĩ xem làm sao để cả hai cùng vui?”"]
+    },
+    {
+      "id": "danh-can",
+      "title": "Khi con đánh, cắn, giành đồ",
+      "minMonths": 18,
+      "maxMonths": 48,
+      "why": "Bé nhỏ dùng tay chân khi chưa nói kịp điều mình muốn. Dạy con lời nói thay cho hành động.",
+      "doList": ["Chặn tay ngay, nhẹ nhàng nhưng dứt khoát", "Quan tâm đến bé bị đau trước", "Dạy câu thay thế: “Cho em mượn”, “Của em”, “Không thích”", "Tập lại tình huống khi con đã bình tĩnh"],
+      "dontList": ["Không đánh lại hoặc cắn lại để “cho biết đau”", "Không bắt xin lỗi khi con còn đang giận"],
+      "sayThis": ["“Mẹ không để con đánh anh. Đánh là đau.”", "“Con muốn xe thì nói: Cho em mượn.”"]
+    },
+    {
+      "id": "lo-vao-lop-1",
+      "title": "Lo lắng trước khi vào lớp 1",
+      "minMonths": 60,
+      "maxMonths": 84,
+      "why": "Đổi trường, đổi cô, phải ngồi học lâu hơn khiến nhiều bé hồi hộp. Biết trước điều sẽ xảy ra giúp con yên tâm.",
+      "doList": ["Đưa con đi xem trường, sân chơi, nhà vệ sinh trước ngày nhập học", "Kể chuyện vui về hồi mẹ đi học", "Tập trước nếp sinh hoạt: giờ dậy, tự soạn cặp", "Lắng nghe khi con nói sợ, nhắc lại cảm xúc của con"],
+      "dontList": ["Không dọa “vào lớp 1 cô phạt cho”", "Không so con với bạn đã biết đọc", "Không nhồi học quá sức để “cho kịp”"],
+      "sayThis": ["“Hồi hộp là bình thường, mẹ ngày xưa cũng thế.”", "“Con cần gì cứ nói với cô, cô sẽ giúp.”", "“Mỗi ngày con học thêm một chút là đủ.”"]
+    },
+    {
+      "id": "nan-khi-sai",
+      "title": "Khi con nản, cáu vì làm sai",
+      "minMonths": 48,
+      "maxMonths": 120,
+      "why": "Bé nhớ nhanh thường quen làm đúng ngay, nên dễ bực khi gặp việc khó như tập viết. Con cần học rằng sai là một phần của việc học.",
+      "doList": ["Khen cách làm và sự cố gắng, không chỉ khen “giỏi”", "Chia nhỏ việc khó, dừng khi con còn vui", "Mẹ cũng sai và sửa trước mặt con một cách vui vẻ", "Cho nghỉ 5 phút vận động rồi quay lại"],
+      "dontList": ["Không tẩy xóa bắt viết lại nhiều lần", "Không nói “dễ thế mà không làm được”"],
+      "sayThis": ["“Chưa được – nghĩa là sắp được.”", "“Nét này khó thật. Mình thử lại một lần nữa nhé.”", "“Mẹ thấy con đã cố gắng nét này hơn hôm qua.”"]
+    }
+  ]
+}

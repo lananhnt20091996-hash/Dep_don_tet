@@ -1,0 +1,121 @@
+{
+  "ghiChu": "Khung giờ mặc định theo độ tuổi. minMonths/maxMonths tính bằng tháng tuổi. Mục tiêu ngủ: 3–5 tuổi 10–13 giờ, từ 6 tuổi 9–12 giờ (dưới 3 tuổi: 11–14 giờ). Vận động: 3–4 tuổi ít nhất 180 phút/ngày; từ 5 tuổi ít nhất 60 phút vận động mạnh. Màn hình: dưới 60 phút/ngày.",
+  "types": {
+    "thuc-day": { "label": "Thức dậy", "icon": "🌤️" },
+    "an-chinh": { "label": "Bữa chính", "icon": "🍚" },
+    "an-phu": { "label": "Bữa phụ", "icon": "🍌" },
+    "hoc": { "label": "Giờ học", "icon": "📖" },
+    "van-dong": { "label": "Vận động", "icon": "⚽" },
+    "choi": { "label": "Chơi tự do", "icon": "🧩" },
+    "doc-truyen": { "label": "Đọc truyện", "icon": "📚" },
+    "ngu-trua": { "label": "Ngủ trưa", "icon": "😴" },
+    "di-ngu": { "label": "Đi ngủ", "icon": "🌙" },
+    "man-hinh": { "label": "Màn hình", "icon": "📺" },
+    "tieng-anh": { "label": "Tiếng Anh ở trung tâm", "icon": "🔤" },
+    "khac": { "label": "Việc khác", "icon": "📌" }
+  },
+  "bands": [
+    {
+      "id": "duoi-3",
+      "label": "Dưới 3 tuổi",
+      "minMonths": 12,
+      "maxMonths": 35,
+      "sleepHours": [11, 14],
+      "activityMinutes": 180,
+      "activityNote": "Ít nhất 3 giờ vận động rải đều trong ngày.",
+      "screenMaxMinutes": 60,
+      "blocks": [
+        { "time": "06:30", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, vệ sinh, thay đồ (cho con tự làm phần con làm được)" },
+        { "time": "07:00", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "08:15", "minutes": 75, "type": "van-dong", "label": "Chơi vận động ngoài trời" },
+        { "time": "09:30", "minutes": 15, "type": "an-phu", "label": "Bữa phụ sáng (trái cây, sữa)" },
+        { "time": "10:00", "minutes": 15, "type": "hoc", "label": "Học qua chơi + luyện nói" },
+        { "time": "10:30", "minutes": 30, "type": "van-dong", "label": "Chơi vận động trong nhà (nhảy, bò, ném bóng)" },
+        { "time": "11:15", "minutes": 30, "type": "an-chinh", "label": "Bữa trưa" },
+        { "time": "12:00", "minutes": 120, "type": "ngu-trua", "label": "Ngủ trưa" },
+        { "time": "14:30", "minutes": 15, "type": "an-phu", "label": "Bữa phụ chiều" },
+        { "time": "15:00", "minutes": 45, "type": "choi", "label": "Chơi tự do, tự làm việc nhỏ" },
+        { "time": "16:15", "minutes": 75, "type": "van-dong", "label": "Chơi vận động ngoài trời" },
+        { "time": "17:45", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:15", "minutes": 30, "type": "choi", "label": "Chơi yên tĩnh cạnh anh" },
+        { "time": "20:00", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện tranh" },
+        { "time": "20:30", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ]
+    },
+    {
+      "id": "3-4",
+      "label": "3–4 tuổi",
+      "minMonths": 36,
+      "maxMonths": 59,
+      "sleepHours": [10, 13],
+      "activityMinutes": 180,
+      "activityNote": "Ít nhất 3 giờ vận động/ngày, trong đó khoảng 1 giờ chạy nhảy mạnh.",
+      "screenMaxMinutes": 60,
+      "blocks": [
+        { "time": "06:30", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, tự vệ sinh, tự thay đồ" },
+        { "time": "07:00", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "08:15", "minutes": 75, "type": "van-dong", "label": "Chơi vận động ngoài trời" },
+        { "time": "09:30", "minutes": 15, "type": "an-phu", "label": "Bữa phụ sáng (trái cây, sữa)" },
+        { "time": "10:00", "minutes": 20, "type": "hoc", "label": "Học qua chơi + luyện nói" },
+        { "time": "10:30", "minutes": 30, "type": "van-dong", "label": "Chơi vận động trong nhà" },
+        { "time": "11:15", "minutes": 30, "type": "an-chinh", "label": "Bữa trưa" },
+        { "time": "12:15", "minutes": 105, "type": "ngu-trua", "label": "Ngủ trưa" },
+        { "time": "14:30", "minutes": 15, "type": "an-phu", "label": "Bữa phụ chiều" },
+        { "time": "15:00", "minutes": 45, "type": "choi", "label": "Chơi tự do, tự làm việc nhỏ" },
+        { "time": "16:15", "minutes": 75, "type": "van-dong", "label": "Chơi vận động ngoài trời" },
+        { "time": "17:45", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:15", "minutes": 30, "type": "choi", "label": "Chơi yên tĩnh cạnh anh" },
+        { "time": "20:00", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện tranh" },
+        { "time": "20:30", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "5 tuổi",
+      "minMonths": 60,
+      "maxMonths": 71,
+      "sleepHours": [10, 13],
+      "activityMinutes": 60,
+      "activityNote": "Ít nhất 60 phút vận động mạnh mỗi ngày (chạy, đạp xe, đá bóng, bơi).",
+      "screenMaxMinutes": 60,
+      "blocks": [
+        { "time": "06:30", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, tự vệ sinh, tự thay đồ" },
+        { "time": "07:00", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "08:30", "minutes": 45, "type": "van-dong", "label": "Chơi vận động ngoài trời" },
+        { "time": "09:30", "minutes": 15, "type": "an-phu", "label": "Bữa phụ sáng (trái cây, sữa)" },
+        { "time": "10:00", "minutes": 45, "type": "choi", "label": "Vẽ, tô màu, chơi tự do" },
+        { "time": "11:30", "minutes": 30, "type": "an-chinh", "label": "Bữa trưa" },
+        { "time": "12:30", "minutes": 90, "type": "ngu-trua", "label": "Ngủ trưa" },
+        { "time": "14:30", "minutes": 15, "type": "an-phu", "label": "Bữa phụ chiều" },
+        { "time": "16:30", "minutes": 60, "type": "van-dong", "label": "Vận động mạnh ngoài trời (chạy, đạp xe, đá bóng)" },
+        { "time": "18:00", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:15", "minutes": 35, "type": "hoc", "label": "Học cùng mẹ (tiền tiểu học)" },
+        { "time": "20:15", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện trước khi ngủ" },
+        { "time": "20:45", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ]
+    },
+    {
+      "id": "6-len",
+      "label": "Từ 6 tuổi",
+      "minMonths": 72,
+      "maxMonths": 240,
+      "sleepHours": [9, 12],
+      "activityMinutes": 60,
+      "activityNote": "Ít nhất 60 phút vận động mạnh mỗi ngày.",
+      "screenMaxMinutes": 60,
+      "blocks": [
+        { "time": "06:15", "minutes": 30, "type": "thuc-day", "label": "Thức dậy, tự vệ sinh, tự thay đồ" },
+        { "time": "06:45", "minutes": 30, "type": "an-chinh", "label": "Bữa sáng" },
+        { "time": "09:30", "minutes": 15, "type": "an-phu", "label": "Bữa phụ sáng" },
+        { "time": "11:30", "minutes": 30, "type": "an-chinh", "label": "Bữa trưa" },
+        { "time": "12:15", "minutes": 60, "type": "ngu-trua", "label": "Nghỉ trưa" },
+        { "time": "15:00", "minutes": 15, "type": "an-phu", "label": "Bữa phụ chiều" },
+        { "time": "16:45", "minutes": 60, "type": "van-dong", "label": "Vận động mạnh ngoài trời" },
+        { "time": "18:15", "minutes": 30, "type": "an-chinh", "label": "Bữa tối" },
+        { "time": "19:15", "minutes": 40, "type": "hoc", "label": "Học cùng mẹ" },
+        { "time": "20:15", "minutes": 20, "type": "doc-truyen", "label": "Đọc truyện trước khi ngủ" },
+        { "time": "21:00", "minutes": 0, "type": "di-ngu", "label": "Đi ngủ" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "week": 11,
+  "title": "Đọc từ, đọc câu · Đo độ dài · Viết số và tiếng ngắn",
+  "focus": {
+    "tiengViet": "Đọc trơn từ 2 tiếng, câu 3–6 tiếng, 2 câu liền và trả lời câu hỏi",
+    "toan": "Dài hơn – ngắn hơn; đo bằng gang tay, que tính; làm quen xăng-ti-mét",
+    "viet": "Viết số 0–9; viết tiếng ba, cá, bé, mẹ"
+  },
+  "sessions": [
+    {
+      "id": "t11b1",
+      "week": 11,
+      "session": 1,
+      "title": "Đọc từ 2 tiếng · Dài hơn, ngắn hơn · Viết số 0–4",
+      "minutes": 36,
+      "goals": [
+        "Đọc trơn, đọc liền mạch các từ 2 tiếng về xe, gia đình, vẽ tranh",
+        "So sánh trực tiếp 2 vật: dài hơn, ngắn hơn",
+        "Viết được các số 0, 1, 2, 3, 4"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Đọc từ 2 tiếng",
+          "steps": [
+            "Mẹ đưa thẻ “bánh xe”, che tiếng sau cho con đọc tiếng đầu, mở ra đọc tiếng sau, rồi đọc liền cả từ.",
+            "Con đọc nhóm từ về xe: xe tải, ô tô, lái xe, kính xe, thùng xe, rửa xe.",
+            "Con đọc nhóm từ về gia đình: gia đình, ông bà, bố mẹ, anh em, cả nhà.",
+            "Con đọc nhóm từ về vẽ: vẽ tranh, tô màu, màu xanh, màu vàng, hình tròn."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Dài hơn – ngắn hơn",
+          "steps": [
+            "Mẹ đặt 2 bút chì sát nhau, một đầu bằng nhau, con chỉ bút nào dài hơn, bút nào ngắn hơn.",
+            "Con so 2 xe đồ chơi rồi nói đủ câu: “Xe tải dài hơn xe con.”",
+            "Con xếp 3 đồ vật theo thứ tự từ ngắn đến dài, chỉ vật dài nhất và vật ngắn nhất."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Viết số 0, 1, 2, 3, 4",
+          "steps": [
+            "Mẹ viết mẫu từng số 0, 1, 2, 3, 4 trên vở ô li, vừa viết vừa nói hướng đi của bút.",
+            "Con tô theo mẫu mỗi số 2 lần.",
+            "Con tự viết mỗi số 3 lần, mẹ nhắc ngồi thẳng lưng."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ từ 2 tiếng",
+        "10 thẻ tiếng rời để ghép từ",
+        "2 bút chì dài ngắn khác nhau",
+        "3 xe ô tô đồ chơi dài ngắn khác nhau",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Nối toa thành từ",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mỗi thẻ tiếng là một toa xe: bánh, xe, gia, đình, vẽ, tranh, tô, màu, ông, bà. Con nối 2 toa thành một từ đúng rồi đọc to; ghép xong, con xếp các toa thành 2 đoàn xe và nói đoàn nào dài hơn, đoàn nào ngắn hơn."
+      },
+      "reviewItems": [
+        {
+          "id": "t11b1-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc 6 từ: bánh xe, lái xe, gia đình, ông bà, vẽ tranh, tô màu"
+        },
+        {
+          "id": "t11b1-toan",
+          "subject": "toan",
+          "text": "So 2 đồ vật, nói vật nào dài hơn, vật nào ngắn hơn"
+        },
+        {
+          "id": "t11b1-viet",
+          "subject": "viet",
+          "text": "Viết các số 0, 1, 2, 3, 4 mỗi số 2 lần"
+        }
+      ]
+    },
+    {
+      "id": "t11b2",
+      "week": 11,
+      "session": 2,
+      "title": "Đọc câu 3–4 tiếng · Đo bằng gang tay · Viết số 5–9",
+      "minutes": 36,
+      "goals": [
+        "Đọc trơn câu 3–4 tiếng và trả lời được câu hỏi về câu vừa đọc",
+        "Biết đo độ dài bằng gang tay",
+        "Viết được các số 5, 6, 7, 8, 9"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Đọc câu 3–4 tiếng",
+          "steps": [
+            "Mẹ chỉ từng tiếng trong câu “Bé lái xe.”, con đọc chậm từng tiếng rồi đọc liền cả câu.",
+            "Con đọc các câu 3 tiếng: “Bố rửa xe.”, “Mẹ vẽ tranh.”, “Ông đọc báo.”",
+            "Con đọc các câu 4 tiếng: “Xe đi qua cầu.”, “Bé tô màu xanh.”, “Cả nhà đi chơi.”",
+            "Mẹ hỏi: “Ai rửa xe?”, “Bé tô màu gì?”, con trả lời theo câu vừa đọc."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Đo bằng gang tay",
+          "steps": [
+            "Mẹ làm mẫu đo cạnh bàn: căng gang tay, đặt các gang nối tiếp nhau và đếm.",
+            "Con tự đo cạnh bàn, cạnh ghế bằng gang tay của con và nói đủ câu, ví dụ: “Bàn dài 6 gang tay.”",
+            "Mẹ đo lại cạnh bàn bằng gang tay mẹ, cùng con nhận ra gang tay mẹ dài hơn nên đếm được ít gang hơn."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Viết số 5, 6, 7, 8, 9",
+          "steps": [
+            "Mẹ viết mẫu từng số 5, 6, 7, 8, 9 trên vở ô li, vừa viết vừa nói hướng đi của bút.",
+            "Con ngồi thẳng lưng, tô theo mẫu mỗi số 2 lần rồi tự viết mỗi số 3 lần.",
+            "Con viết lại dãy số từ 0 đến 9 một lần và đọc to."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ câu 3–4 tiếng",
+        "3 tranh nhỏ mẹ vẽ đơn giản",
+        "Bút màu",
+        "Bàn, ghế để đo",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Tranh nào câu nấy",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ nhanh 3 tranh: bé lái xe, xe qua cầu, mẹ vẽ tranh. Con đọc 3 thẻ câu “Bé lái xe.”, “Xe đi qua cầu.”, “Mẹ vẽ tranh.”, đặt mỗi thẻ dưới đúng tranh rồi tô màu tranh con thích nhất."
+      },
+      "reviewItems": [
+        {
+          "id": "t11b2-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc 4 câu: “Bé lái xe. Bố rửa xe. Xe đi qua cầu. Cả nhà đi chơi.”"
+        },
+        {
+          "id": "t11b2-toan",
+          "subject": "toan",
+          "text": "Đo cạnh bàn bằng gang tay và nói bàn dài mấy gang tay"
+        },
+        {
+          "id": "t11b2-viet",
+          "subject": "viet",
+          "text": "Viết các số 5, 6, 7, 8, 9 mỗi số 2 lần"
+        }
+      ]
+    },
+    {
+      "id": "t11b3",
+      "week": 11,
+      "session": 3,
+      "title": "Đọc câu 5–6 tiếng · Đo bằng que tính · Viết tiếng ba, cá",
+      "minutes": 36,
+      "goals": [
+        "Đọc trơn câu 5–6 tiếng, biết đọc theo cụm rồi đọc liền cả câu",
+        "Biết đo độ dài bằng que tính: đặt nối tiếp, không hở, không chồng",
+        "Viết được tiếng ba, cá"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Đọc câu 5–6 tiếng",
+          "steps": [
+            "Khởi động: con đọc lại 2 câu ngắn “Bé lái xe.”, “Bé tô màu xanh.”",
+            "Mẹ đưa câu “Bố lái xe chở cả nhà.”, con đọc từng cụm “Bố lái xe” – “chở cả nhà” rồi đọc liền cả câu.",
+            "Con đọc tiếp: “Bé vẽ xe tải màu đỏ.”, “Xe màu xanh đi qua cầu.”, “Bà mua kem cho bé.”",
+            "Mẹ hỏi: “Ai lái xe?”, “Xe tải màu gì?”, con trả lời tròn câu."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Đo bằng que tính",
+          "steps": [
+            "Mẹ làm mẫu đo quyển vở: đặt các que tính nối tiếp nhau thẳng hàng, không hở, không chồng lên nhau.",
+            "Con đo quyển vở, cạnh bàn bằng que tính và nói đủ câu, ví dụ: “Quyển vở dài 2 que tính.”",
+            "Con đo thêm hộp bút và chiếc khăn, rồi nói vật nào dài hơn."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Viết tiếng ba, cá",
+          "steps": [
+            "Mẹ viết mẫu tiếng “ba”: viết chữ b rồi nối liền sang chữ a.",
+            "Con ngồi đúng tư thế, tô theo mẫu 2 lần rồi tự viết tiếng “ba” 3 lần.",
+            "Mẹ viết mẫu tiếng “cá”, nhắc dấu sắc đặt trên chữ a; con viết 3 lần."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ câu 5–6 tiếng",
+        "10 que tính",
+        "Xe ô tô đồ chơi",
+        "Quyển vở, hộp bút, chiếc khăn để đo",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Đường đua que tính",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Con xếp 6 que tính nối nhau làm đường đua, cứ 2 que đặt một thẻ câu: “Ông cho bé xe ô tô.”, “Xe tải chở cát về làng.”, “Bé rửa xe cùng bố.”. Con lái xe đến thẻ nào đọc câu đó; về đích, con nói đường đua dài mấy que tính."
+      },
+      "reviewItems": [
+        {
+          "id": "t11b3-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc 3 câu: “Bố lái xe chở cả nhà. Bé vẽ xe tải màu đỏ. Xe màu xanh đi qua cầu.”"
+        },
+        {
+          "id": "t11b3-toan",
+          "subject": "toan",
+          "text": "Đo quyển vở bằng que tính và nói dài mấy que tính"
+        },
+        {
+          "id": "t11b3-viet",
+          "subject": "viet",
+          "text": "Viết tiếng ba, cá mỗi tiếng 3 lần"
+        }
+      ]
+    },
+    {
+      "id": "t11b4",
+      "week": 11,
+      "session": 4,
+      "title": "Đọc 2 câu liền, trả lời câu hỏi · Làm quen xăng-ti-mét · Viết tiếng bé, mẹ",
+      "minutes": 37,
+      "goals": [
+        "Đọc liền 2 câu, biết ngắt hơi ở dấu chấm và trả lời 1 câu hỏi",
+        "Làm quen thước kẻ và đơn vị xăng-ti-mét, đo được vật ngắn",
+        "Viết được tiếng bé, mẹ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 14,
+          "content": "Đọc 2 câu liền, trả lời 1 câu hỏi",
+          "steps": [
+            "Mẹ nhắc con: gặp dấu chấm thì ngắt hơi rồi mới đọc câu sau.",
+            "Con đọc: “Bố lái xe ô tô. Cả nhà về quê thăm bà.” Mẹ hỏi: “Cả nhà đi đâu?”",
+            "Con đọc: “Bé Trí vẽ xe tải. Xe có thùng to màu xanh.” Mẹ hỏi: “Thùng xe màu gì?”",
+            "Con đọc: “Mẹ mua cho bé xe ô tô. Bé cảm ơn mẹ.” Mẹ hỏi: “Mẹ mua gì cho bé?”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Làm quen xăng-ti-mét",
+          "steps": [
+            "Mẹ cho con xem thước kẻ, chỉ vạch số 0 rồi các vạch số 1, 2, 3.",
+            "Mẹ nói: “Từ vạch 0 đến vạch 1 dài 1 xăng-ti-mét”, con chỉ 1, 2, 5 xăng-ti-mét trên thước.",
+            "Con đặt vạch 0 trùng một đầu bút chì, đọc số ở đầu kia và nói, ví dụ: “Bút chì dài 12 xăng-ti-mét.”",
+            "Con đo tiếp xe đồ chơi và cục tẩy, mẹ ghi lại kết quả."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Viết tiếng bé, mẹ",
+          "steps": [
+            "Con ngồi đúng tư thế; mẹ viết mẫu tiếng “bé”, nhắc dấu sắc đặt trên chữ e, con tô 2 lần rồi viết 3 lần.",
+            "Mẹ viết mẫu tiếng “mẹ”, nhắc dấu nặng đặt dưới chữ e; con tô 2 lần rồi viết 3 lần.",
+            "Con đọc lại 4 tiếng đã viết trong tuần: ba, cá, bé, mẹ."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ đoạn 2 câu mẹ viết sẵn",
+        "Thước kẻ có vạch xăng-ti-mét",
+        "Xe ô tô đồ chơi, cục tẩy",
+        "Giấy trắng, bút màu",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Họa sĩ thước kẻ",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Con đọc thẻ “Bé vẽ xe tải. Xe có thùng to.” rồi vẽ đúng như câu vừa đọc. Mẹ ra yêu cầu: thùng xe dài 5 xăng-ti-mét, con đường dài 10 xăng-ti-mét; con dùng thước kẻ đo, vẽ rồi tô màu."
+      },
+      "reviewItems": [
+        {
+          "id": "t11b4-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc “Bố lái xe ô tô. Cả nhà về quê thăm bà.” rồi trả lời: Cả nhà đi đâu?"
+        },
+        {
+          "id": "t11b4-toan",
+          "subject": "toan",
+          "text": "Dùng thước kẻ đo bút chì, nói bút dài mấy xăng-ti-mét"
+        },
+        {
+          "id": "t11b4-viet",
+          "subject": "viet",
+          "text": "Viết tiếng bé, mẹ mỗi tiếng 3 lần"
+        }
+      ]
+    },
+    {
+      "id": "t11b5",
+      "week": 11,
+      "session": 5,
+      "title": "Ôn tập tuần 11 · Đọc từ và câu · Đo độ dài · Viết số, viết tiếng",
+      "minutes": 36,
+      "goals": [
+        "Đọc trơn từ 2 tiếng, câu ngắn và 2 câu liền, trả lời được câu hỏi",
+        "So sánh dài – ngắn; đo bằng gang tay, que tính, thước kẻ",
+        "Viết đúng các số 0–9 và tiếng ba, cá, bé, mẹ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Ôn đọc từ, đọc câu",
+          "steps": [
+            "Con đọc nhanh 8 thẻ từ: xe tải, bánh xe, kính xe, gia đình, ông bà, anh em, vẽ tranh, tô màu.",
+            "Con đọc 3 câu: “Bé lái xe.”, “Cả nhà đi chơi.”, “Bố lái xe chở cả nhà.”",
+            "Kiểm tra vui: con tự đọc “Ông bà đến thăm bé. Bé vẽ tranh cho ông bà xem.” rồi trả lời “Bé vẽ tranh cho ai xem?”; đọc tốt được 2 ngôi sao."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn đo độ dài",
+          "steps": [
+            "Con so 2 xe đồ chơi, nói xe nào dài hơn, xe nào ngắn hơn.",
+            "Con đo cạnh bàn bằng gang tay, đo quyển vở bằng que tính và nói kết quả.",
+            "Kiểm tra vui: con dùng thước kẻ đo 1 bút màu và 1 xe đồ chơi, nói mỗi vật dài mấy xăng-ti-mét."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn viết số 0–9 và tiếng ba, cá, bé, mẹ",
+          "steps": [
+            "Con ngồi đúng tư thế, viết dãy số từ 0 đến 9 một lần.",
+            "Con viết 4 tiếng ba, cá, bé, mẹ, mỗi tiếng 2 lần.",
+            "Kiểm tra vui: mẹ đọc 3 số và 2 tiếng đã học, con nghe rồi viết."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ từ và thẻ câu của tuần",
+        "4 lá thư ngắn mẹ viết sẵn",
+        "Xe ô tô đồ chơi",
+        "Thước kẻ, que tính",
+        "Vở ô li, bút chì",
+        "Ngôi sao giấy hoặc hình dán"
+      ],
+      "game": {
+        "name": "Xe thư gia đình",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ đặt 4 “nhà” của ông, bà, bố, mẹ quanh phòng. Con lái xe chở từng lá thư đến đúng nhà rồi đọc to: “Ông ơi, ông kể về xe đi.”, “Bà ơi, bé rất quý bà.”, “Bố ơi, bé rửa xe cùng bố nhé.”, “Mẹ ơi, bé vẽ tranh cho mẹ.”"
+      },
+      "reviewItems": [
+        {
+          "id": "t11b5-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc “Ông bà đến thăm bé. Bé vẽ tranh cho ông bà xem.” rồi trả lời: Bé vẽ tranh cho ai xem?"
+        },
+        {
+          "id": "t11b5-toan",
+          "subject": "toan",
+          "text": "Đo 1 đồ vật bằng gang tay, que tính hoặc thước kẻ và nói kết quả"
+        },
+        {
+          "id": "t11b5-viet",
+          "subject": "viet",
+          "text": "Viết dãy số 0–9 và 4 tiếng ba, cá, bé, mẹ"
+        }
+      ]
+    }
+  ]
+}

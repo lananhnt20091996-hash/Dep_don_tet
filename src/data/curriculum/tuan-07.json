@@ -1,0 +1,326 @@
+{
+  "week": 7,
+  "title": "Những vần đầu tiên · Phép trừ trong 10 · Chữ i, u, ư, t, n, m",
+  "focus": {
+    "tiengViet": "Vần ai, oi, ôi, ơi, ui, ưi, ia, ua, ưa; đánh vần và đọc trơn tiếng, từ, câu có vần",
+    "toan": "Phép trừ trong 5 rồi trong 10 (dấu −)",
+    "viet": "Viết chữ i, u, ư, t, n, m cỡ nhỡ"
+  },
+  "sessions": [
+    {
+      "id": "t07b1",
+      "week": 7,
+      "session": 1,
+      "title": "Vần ai, oi · Phép trừ: dấu − · Chữ i, u",
+      "minutes": 35,
+      "goals": [
+        "Đánh vần, đọc trơn được vần ai, oi và tiếng có vần ai, oi",
+        "Hiểu bớt đi là trừ; đọc và xếp được phép trừ trong 5 với dấu −",
+        "Viết được chữ i và chữ u"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần ai, oi",
+          "steps": [
+            "Mẹ nói: hôm nay con học vần, là hai âm đứng liền nhau đọc thành một; mẹ giơ thẻ ai, đánh vần “a – i – ai”, con đọc theo.",
+            "Con đánh vần “lờ – ai – lai – sắc – lái”, “tờ – ai – tai – hỏi – tải”; rồi đọc trơn: tai, vai, hai, lái, tải, bài.",
+            "Mẹ giơ thẻ oi, đánh vần “o – i – oi”; con đánh vần “cờ – oi – coi – huyền – còi”, “vờ – oi – voi”; rồi đọc trơn: voi, còi, nói, gọi, giỏi.",
+            "Con đọc từ và câu: lái xe, xe tải, cái còi; “Bố lái xe tải.”, “Xe tải có còi to.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép trừ trong 5: làm quen dấu −",
+          "steps": [
+            "Mẹ xếp 4 xe, lái 1 xe đi: “4 xe bớt 1 xe còn 3 xe”.",
+            "Mẹ viết 4 − 1 = 3, chỉ dấu − và đọc: “bốn trừ một bằng ba”; con đọc theo 2 lần.",
+            "Con dùng xe hoặc nắp chai làm và nói kết quả: 3 − 1, 2 − 1, 5 − 1, 5 − 2, 4 − 2.",
+            "Mẹ đưa thẻ dấu −, con xếp thẻ số và thẻ dấu thành phép tính 5 − 2 = 3."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ i, u",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết 3 nét móc ngược để khởi động.",
+            "Mẹ viết mẫu chữ i: nét xiên phải ngắn (nét hất), nét móc ngược cao 2 ô li, cuối cùng đặt dấu chấm ở trên; con tô rồi viết nửa dòng.",
+            "Mẹ viết mẫu chữ u: nét hất rồi hai nét móc ngược liền nhau, cao 2 ô li; con tô rồi viết nửa dòng."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ai, oi và 8 thẻ tiếng",
+        "5 xe ô tô đồ chơi (có 1 xe tải) hoặc nắp chai",
+        "Thẻ số 1–5, thẻ dấu − và =",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Xe tải và cái còi",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ đọc lần lượt các tiếng: tai, voi, lái, còi, hai, nói, tải, gọi. Nghe tiếng có vần ai, con đẩy xe tải tiến một gang tay; nghe tiếng có vần oi, con dừng xe và bấm còi “pí po”. Hết lượt, con xếp 5 xe thành hàng, lái đi 2 xe rồi nói phép trừ 5 − 2 = 3."
+      },
+      "reviewItems": [
+        { "id": "t07b1-tv", "subject": "tieng-viet", "text": "Đánh vần “a – i – ai”, “o – i – oi”; đọc trơn: lái xe, xe tải, cái còi, voi" },
+        { "id": "t07b1-toan", "subject": "toan", "text": "Dùng xe đồ chơi làm và đọc phép trừ: 4 − 1 = 3, 5 − 2 = 3" },
+        { "id": "t07b1-viet", "subject": "viet", "text": "Viết 3 chữ i và 3 chữ u, nét móc ngược cao 2 ô li" }
+      ]
+    },
+    {
+      "id": "t07b2",
+      "week": 7,
+      "session": 2,
+      "title": "Vần ôi, ơi · Trừ trong 6, 7 · Chữ ư, t",
+      "minutes": 35,
+      "goals": [
+        "Đánh vần, đọc trơn được vần ôi, ơi và tiếng có vần ôi, ơi",
+        "Làm được phép trừ trong 6, 7; biết trừ đi 0",
+        "Viết được chữ ư và chữ t"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần ôi, ơi",
+          "steps": [
+            "Ôn nhanh 4 thẻ: tai, lái, voi, còi.",
+            "Mẹ giơ thẻ ôi, đánh vần “ô – i – ôi”; con đánh vần “đờ – ôi – đôi – huyền – đồi”, “tờ – ôi – tôi – sắc – tối”; rồi đọc trơn: đồi, tối, nồi, ổi, thổi, rồi.",
+            "Mẹ giơ thẻ ơi, đánh vần “ơ – i – ơi”; con đánh vần “chờ – ơi – chơi”, “mờ – ơi – mơi – sắc – mới”; rồi đọc trơn: chơi, mới, bơi, trời, với, đợi.",
+            "Con đọc từ và câu: đi chơi, xe mới, trời tối; “Bé có xe ô tô mới.”, “Bố chở bé đi chơi.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép trừ trong 6, 7",
+          "steps": [
+            "Ôn: con tính 5 − 1, 4 − 2, 5 − 3 bằng ngón tay.",
+            "Mẹ xếp 6 nắp chai, lấy đi 2 nắp: con nói 6 − 2 = 4; làm tiếp 6 − 1, 6 − 3, 6 − 5.",
+            "Với 7 que tính, con tự bớt và nói kết quả: 7 − 1, 7 − 2, 7 − 3, 7 − 4.",
+            "Mẹ không lấy đi que nào: “7 trừ 0 bằng mấy?”; rồi lấy hết: “7 trừ 7 bằng mấy?”; con trả lời."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ ư, t",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ u.",
+            "Mẹ viết mẫu chữ ư: chữ u thêm nét râu bên phải như ở chữ ơ; con tô rồi viết nửa dòng.",
+            "Mẹ viết mẫu chữ t: nét hất, nét móc ngược cao 3 ô li, rồi nét ngang ngắn cắt ngang thân chữ; con tô rồi viết nửa dòng."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ôi, ơi và 8 thẻ tiếng",
+        "7 nắp chai, 7 que tính",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu"
+      ],
+      "game": {
+        "name": "Vẽ đồi và trời",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Con vẽ một ngọn đồi và khoảng trời phía trên. Mẹ đọc lần lượt: nồi, chơi, tối, mới, ổi, bơi, thổi, đợi; nghe vần ôi con vẽ thêm 1 cái cây lên đồi, nghe vần ơi con vẽ 1 đám mây lên trời. Xong, con vẽ một chiếc xe ô tô mới chạy qua đồi và đọc lại 2 thẻ tiếng con thích nhất."
+      },
+      "reviewItems": [
+        { "id": "t07b2-tv", "subject": "tieng-viet", "text": "Đánh vần “ô – i – ôi”, “ơ – i – ơi”; đọc trơn: đồi, trời tối, xe mới, đi chơi" },
+        { "id": "t07b2-toan", "subject": "toan", "text": "Tính bằng que tính: 6 − 2, 6 − 3, 7 − 3, 7 − 0" },
+        { "id": "t07b2-viet", "subject": "viet", "text": "Viết 3 chữ ư và 3 chữ t; chữ t cao 3 ô li, có nét ngang" }
+      ]
+    },
+    {
+      "id": "t07b3",
+      "week": 7,
+      "session": 3,
+      "title": "Vần ui, ưi · Trừ trong 8, 9 · Chữ n",
+      "minutes": 35,
+      "goals": [
+        "Đánh vần, đọc trơn được vần ui, ưi và tiếng có vần ui, ưi",
+        "Làm được phép trừ trong 8, 9 bằng đồ vật và đếm lùi",
+        "Viết được chữ n bằng nét móc xuôi và nét móc hai đầu"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần ui, ưi",
+          "steps": [
+            "Ôn nhanh 4 thẻ: đồi, tối, chơi, mới.",
+            "Mẹ giơ thẻ ui, đánh vần “u – i – ui”; con đánh vần “nờ – ui – nui – sắc – núi”, “lờ – ui – lui – huyền – lùi”; rồi đọc trơn: núi, lùi, túi, vui, củi, mũi.",
+            "Mẹ giơ thẻ ưi, đánh vần “ư – i – ưi”; con đánh vần “gờ – ưi – gưi – hỏi – gửi”; rồi đọc trơn: gửi, ngửi.",
+            "Con đọc từ và câu: núi đồi, gửi thư, gửi xe; “Xe chở củi qua núi.”, “Bố gửi xe ở chợ.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép trừ trong 8, 9",
+          "steps": [
+            "Ôn: con tính 6 − 4 và 7 − 5.",
+            "Mẹ xếp 8 xe (hoặc nắp chai) vào bãi, cho 3 xe chạy đi: con nói 8 − 3 = 5; làm tiếp 8 − 2, 8 − 4, 8 − 6.",
+            "Với 9 nắp chai, con làm 9 − 1, 9 − 3, 9 − 4, 9 − 5; mẹ dạy con đếm lùi, ví dụ 9 − 2: “chín… tám, bảy”.",
+            "Mẹ hỏi miệng: “Xe chở 8 bó củi, dỡ xuống 5 bó, còn mấy bó?”; con nói phép tính."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ n",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết 2 nét móc xuôi và 2 nét móc hai đầu để khởi động.",
+            "Mẹ viết mẫu chữ n: nét móc xuôi rồi nét móc hai đầu liền nhau, cao 2 ô li.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ n; mẹ nhắc hai nét cao bằng nhau."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ui, ưi và 6 thẻ tiếng: núi, lùi, túi, vui, gửi, ngửi",
+        "9 nắp chai hoặc 9 xe đồ chơi",
+        "Vở ô li, bút chì",
+        "1 tờ giấy to vẽ bãi gửi xe"
+      ],
+      "game": {
+        "name": "Bãi gửi xe lùi",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ vẽ một bãi gửi xe trên giấy, xếp 8 xe (hoặc nắp chai làm xe) vào bãi. Mỗi lượt con rút 1 thẻ tiếng có vần ui hoặc ưi và đọc to; đọc đúng thì mẹ hô “cho 3 xe lùi ra”, con lùi xe ra khỏi bãi và nói phép trừ 8 − 3 = 5. Chơi 4 lượt, mỗi lượt mẹ xếp lại bãi và đổi số xe lùi ra."
+      },
+      "reviewItems": [
+        { "id": "t07b3-tv", "subject": "tieng-viet", "text": "Đánh vần “u – i – ui”, “ư – i – ưi”; đọc trơn: núi, lùi xe, gửi xe, vui" },
+        { "id": "t07b3-toan", "subject": "toan", "text": "Tính bằng cách đếm lùi: 8 − 2, 8 − 3, 9 − 2, 9 − 4" },
+        { "id": "t07b3-viet", "subject": "viet", "text": "Viết 5 chữ n, nét móc xuôi và nét móc hai đầu cao bằng nhau" }
+      ]
+    },
+    {
+      "id": "t07b4",
+      "week": 7,
+      "session": 4,
+      "title": "Vần ia, ua, ưa · Trừ trong 10 · Chữ m",
+      "minutes": 36,
+      "goals": [
+        "Đánh vần, đọc trơn được vần ia, ua, ưa và tiếng có các vần đó",
+        "Làm được phép trừ trong 10",
+        "Viết được chữ m bằng hai nét móc xuôi và nét móc hai đầu"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần ia, ua, ưa",
+          "steps": [
+            "Mẹ giơ thẻ ia, đánh vần “i – a – ia”; con đánh vần “mờ – ia – mia – sắc – mía”; rồi đọc trơn: mía, đĩa, chia, kia.",
+            "Mẹ giơ thẻ ua, đánh vần “u – a – ua”; con đánh vần “đờ – ua – đua”; rồi đọc trơn: đua, cua, mua, rùa, lúa.",
+            "Mẹ giơ thẻ ưa, đánh vần “ư – a – ưa”; con đánh vần “sờ – ưa – sưa – hỏi – sửa”; rồi đọc trơn: sửa, rửa, mưa, cửa, đưa.",
+            "Con đọc từ và câu: xe đua, sửa xe, rửa xe; “Mẹ mua cho bé xe đua.”, “Bố sửa xe, bé rửa xe.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép trừ trong 10",
+          "steps": [
+            "Ôn: con nói lại các cặp số cộng lại bằng 10.",
+            "Mẹ xếp 10 nắp chai, lấy đi 3 nắp: con nói 10 − 3 = 7; làm tiếp 10 − 1, 10 − 2, 10 − 5, 10 − 6.",
+            "Mẹ giơ 10 ngón tay rồi cụp vài ngón; con nói phép trừ và kết quả.",
+            "Con viết kết quả 4 phép tính: 10 − 4, 10 − 7, 9 − 6, 8 − 5."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ m",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ n.",
+            "Mẹ viết mẫu chữ m: hai nét móc xuôi rồi một nét móc hai đầu, viết liền nhau, cao 2 ô li.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ m; mẹ nhắc ba nét cách đều nhau."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ia, ua, ưa và 6 thẻ tiếng: mía, cua, mưa, đĩa, rùa, cửa",
+        "10 nắp chai",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu vàng, đỏ, xanh"
+      ],
+      "game": {
+        "name": "Xe đua ba màu",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ một chiếc xe đua chia thành 6 ô, mỗi ô ghi một tiếng: mía, cua, mưa, đĩa, rùa, cửa. Con đọc từng tiếng; ô có vần ia tô màu vàng, vần ua tô màu đỏ, vần ưa tô màu xanh. Tô xong, mẹ hỏi: “Xe có 6 ô, 2 ô màu đỏ, còn mấy ô màu khác?” để con nói phép trừ 6 − 2 = 4."
+      },
+      "reviewItems": [
+        { "id": "t07b4-tv", "subject": "tieng-viet", "text": "Đánh vần “i – a – ia”, “u – a – ua”, “ư – a – ưa”; đọc trơn: mía, xe đua, sửa xe, mưa" },
+        { "id": "t07b4-toan", "subject": "toan", "text": "Tính bằng 10 ngón tay: 10 − 3, 10 − 5, 10 − 6, 10 − 8" },
+        { "id": "t07b4-viet", "subject": "viet", "text": "Viết 5 chữ m, ba nét cách đều và cao 2 ô li" }
+      ]
+    },
+    {
+      "id": "t07b5",
+      "week": 7,
+      "session": 5,
+      "title": "Ôn tập tuần 7: vần ai, oi, ôi, ơi, ui, ưi, ia, ua, ưa · Trừ trong 10 · Chữ i, u, ư, t, n, m",
+      "minutes": 35,
+      "goals": [
+        "Đánh vần, đọc trơn đúng 9 vần đã học; đọc được đoạn 2 câu ngắn",
+        "Trừ đúng trong 10; nói được phép tính cho câu đố đơn giản",
+        "Viết đúng 6 chữ i, u, ư, t, n, m trên vở ô li"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Ôn 9 vần: ai, oi, ôi, ơi, ui, ưi, ia, ua, ưa",
+          "steps": [
+            "Mẹ xáo 9 thẻ vần ai, oi, ôi, ơi, ui, ưi, ia, ua, ưa; con rút từng thẻ, đánh vần rồi đọc trơn.",
+            "Con đọc trơn 10 tiếng mẹ chỉ bất kì: lái, còi, đồi, mới, núi, gửi, mía, đua, sửa, chơi.",
+            "Con đọc đoạn ngắn: “Trời mưa. Bố lái xe tải đưa bé về nhà.”",
+            "Mẹ hỏi: “Ai lái xe?”, “Bố đưa bé về đâu?”; con trả lời bằng lời của mình."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn phép trừ trong 10",
+          "steps": [
+            "Con tính bằng đồ vật hoặc ngón tay: 5 − 2, 7 − 3, 8 − 4, 9 − 5, 10 − 6.",
+            "Mẹ đọc 3 câu đố về xe, ví dụ “Bãi có 9 xe, 4 xe chạy đi, còn mấy xe?”; con nói phép tính và kết quả.",
+            "Kiểm tra vui: mẹ viết 5 phép trừ 6 − 1, 8 − 3, 10 − 5, 7 − 7, 9 − 0; con viết kết quả, mỗi phép đúng được 1 ngôi sao."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn chữ i, u, ư, t, n, m",
+          "steps": [
+            "Nhắc tư thế ngồi, cách cầm bút.",
+            "Con viết mỗi chữ i, u, ư, t, n, m 2 lần trên vở ô li.",
+            "Mẹ đọc 3 chữ bất kì trong 6 chữ đó, con tự viết không nhìn mẫu; mẹ và con cùng sửa chữ chưa đẹp."
+          ]
+        }
+      ],
+      "materials": [
+        "9 thẻ vần và 10 thẻ tiếng",
+        "10 nắp chai",
+        "Vở ô li, bút chì",
+        "1 xe ô tô đồ chơi",
+        "1 thẻ giấy cứng làm “bằng lái”, bút màu"
+      ],
+      "game": {
+        "name": "Bằng lái xe tí hon",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ cắt một thẻ giấy làm “bằng lái xe” có 3 ô trống. Con qua 3 phần thi: đọc đúng 5 thẻ tiếng có vần, làm đúng 3 phép trừ trong 10, viết đúng 3 chữ mẹ đọc; xong mỗi phần mẹ vẽ 1 ngôi sao vào thẻ. Đủ 3 sao, con nhận bằng lái và được lái xe đồ chơi một vòng quanh nhà."
+      },
+      "reviewItems": [
+        { "id": "t07b5-tv", "subject": "tieng-viet", "text": "Rút 5 thẻ bất kì trong 9 vần đã học, đánh vần và đọc trơn; đọc câu “Bố lái xe tải.”" },
+        { "id": "t07b5-toan", "subject": "toan", "text": "Tính 5 phép trừ: 6 − 2, 7 − 4, 8 − 3, 9 − 5, 10 − 4" },
+        { "id": "t07b5-viet", "subject": "viet", "text": "Viết mỗi chữ i, u, ư, t, n, m 1 lần, không nhìn mẫu" }
+      ]
+    }
+  ]
+}

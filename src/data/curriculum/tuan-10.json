@@ -1,0 +1,388 @@
+{
+  "week": 10,
+  "title": "Vần kết thúc bằng t, c, nh, ng · Cộng trừ trong 20",
+  "focus": {
+    "tiengViet": "Vần at, ot, ăt, ât, ac, oc, ăc, âc, anh, inh, ênh, ang, ong, ông, ung",
+    "toan": "Cộng trừ trong 20 không nhớ (10 + 3, 14 + 2, 17 − 3)",
+    "viet": "Chữ p, v, r, s"
+  },
+  "sessions": [
+    {
+      "id": "t10b1",
+      "week": 10,
+      "session": 1,
+      "title": "Vần at, ot, ăt, ât · Phép cộng 10 + 3 · Chữ p",
+      "minutes": 36,
+      "goals": [
+        "Đọc đúng vần at, ot, ăt, ât và tiếng, câu ngắn có các vần đó",
+        "Biết cộng 10 với một số: 10 + 3 = 13",
+        "Viết được chữ p cỡ nhỡ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần at, ot, ăt, ât",
+          "steps": [
+            "Mẹ lần lượt đưa 4 thẻ vần, đánh vần mẫu “a – tờ – at”, “o – tờ – ot”, “á – tờ – ăt”, “ớ – tờ – ât”, con đọc theo.",
+            "Con đánh vần: “hờ – at – hat – sắc – hát”, “ngờ – ot – ngot – nặng – ngọt”, “mờ – ăt – măt – sắc – mắt”, “đờ – ât – đât – sắc – đất”.",
+            "Con đọc trơn các thẻ: ca hát, hạt cát, kẹo ngọt, chim hót, rửa mặt, cất xe.",
+            "Con đọc câu: “Xe chở cát.” và “Bé cất xe vào tủ.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "10 cộng với một số (10 + 3)",
+          "steps": [
+            "Con xếp 1 bó chục và 3 que rời, mẹ hỏi: “1 chục và 3 đơn vị là mấy?”",
+            "Mẹ viết 10 + 3 = 13, con đọc: “Mười cộng ba bằng mười ba.”",
+            "Con dùng que tính làm tiếp 10 + 5, 10 + 2, 10 + 7 và nói kết quả.",
+            "Mẹ đố nhanh không dùng que: 10 + 4, 10 + 6, 10 + 8."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ p",
+          "steps": [
+            "Nhắc con tư thế ngồi và cách cầm bút.",
+            "Mẹ viết mẫu chữ p: nét xiên phải, nét sổ thẳng kéo xuống dưới dòng kẻ 2 li, rồi nét móc hai đầu.",
+            "Con tô theo 3 chữ p rồi tự viết 1 dòng ngắn."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần at, ot, ăt, ât và thẻ tiếng",
+        "20 que tính",
+        "Giấy trắng, bút màu",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Vẽ mặt chú hề",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ sẵn một vòng tròn to làm khuôn mặt. Con rút từng thẻ tiếng (hát, hạt, ngọt, hót, mắt, đất); đọc đúng một thẻ thì được vẽ thêm một phần: mắt, mũi, miệng, tai, tóc, mũ."
+      },
+      "reviewItems": [
+        {
+          "id": "t10b1-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần at, ot, ăt, ât và 4 tiếng: hát, ngọt, mắt, đất"
+        },
+        {
+          "id": "t10b1-toan",
+          "subject": "toan",
+          "text": "Tính 10 + 3, 10 + 5, 10 + 8 bằng que tính hoặc tính nhẩm"
+        },
+        {
+          "id": "t10b1-viet",
+          "subject": "viet",
+          "text": "Viết chữ p 3 lần, chú ý nét sổ thẳng kéo xuống 2 li"
+        }
+      ]
+    },
+    {
+      "id": "t10b2",
+      "week": 10,
+      "session": 2,
+      "title": "Vần ac, oc, ăc, âc · Phép cộng 14 + 2 · Chữ v",
+      "minutes": 36,
+      "goals": [
+        "Đọc đúng vần ac, oc, ăc, âc và tiếng, câu ngắn có các vần đó",
+        "Biết cộng không nhớ trong 20: 14 + 2 = 16",
+        "Viết được chữ v cỡ nhỡ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần ac, oc, ăc, âc",
+          "steps": [
+            "Mẹ lần lượt đưa 4 thẻ vần, đánh vần mẫu “a – cờ – ac”, “o – cờ – oc”, “á – cờ – ăc”, “ớ – cờ – âc”, con đọc theo.",
+            "Con đánh vần: “bờ – ac – bac – sắc – bác”, “hờ – oc – hoc – nặng – học”, “mờ – ăc – măc – nặng – mặc”, “gờ – âc – gâc – sắc – gấc”.",
+            "Con đọc trơn các thẻ: bác lái xe, xe rác, con sóc, đi học, mặc áo, quả gấc.",
+            "Con đọc câu: “Bé đọc to.” và “Bác lái xe rác.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Cộng không nhớ trong 20 (14 + 2)",
+          "steps": [
+            "Con xếp 1 bó chục và 4 que rời (14), rồi thêm 2 que rời nữa.",
+            "Mẹ chỉ cho con: bó chục giữ nguyên, chỉ gộp que rời 4 + 2 = 6, vậy 14 + 2 = 16.",
+            "Con làm bằng que tính: 12 + 3, 15 + 4, 11 + 6 và đọc to cả phép tính.",
+            "Mẹ đố: “Bãi có 13 xe, thêm 2 xe nữa. Có tất cả mấy xe?”"
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ v",
+          "steps": [
+            "Ôn nét móc hai đầu: con viết 3 nét trên giấy trắng.",
+            "Mẹ viết mẫu chữ v cao 2 li: nét móc hai đầu, cuối nét có nét thắt nhỏ.",
+            "Con tô theo 3 chữ v rồi tự viết 1 dòng ngắn, mẹ nhắc ngồi thẳng lưng."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ac, oc, ăc, âc và thẻ tiếng",
+        "20 que tính",
+        "Xe ô tô đồ chơi",
+        "1 hộp nhỏ làm thùng rác",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Xe rác nhặt thẻ",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Rải 8 thẻ tiếng trên sàn: bác, rác, sóc, học, đọc, mặc, lắc, gấc. Mẹ đọc một tiếng, con lái “xe rác” đến nhặt đúng thẻ, đọc lại rồi thả vào thùng."
+      },
+      "reviewItems": [
+        {
+          "id": "t10b2-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần ac, oc, ăc, âc và 4 tiếng: bác, học, mặc, gấc"
+        },
+        {
+          "id": "t10b2-toan",
+          "subject": "toan",
+          "text": "Tính 14 + 2, 12 + 3, 15 + 4 bằng que tính"
+        },
+        {
+          "id": "t10b2-viet",
+          "subject": "viet",
+          "text": "Viết chữ v 3 lần, chú ý nét thắt nhỏ ở cuối"
+        }
+      ]
+    },
+    {
+      "id": "t10b3",
+      "week": 10,
+      "session": 3,
+      "title": "Vần anh, inh, ênh · Phép trừ 17 − 3 · Chữ r",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng vần anh, inh, ênh và tiếng, câu ngắn có các vần đó",
+        "Biết trừ không nhớ trong 20: 17 − 3 = 14",
+        "Viết được chữ r cỡ nhỡ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Vần anh, inh, ênh",
+          "steps": [
+            "Mẹ lần lượt đưa 3 thẻ vần, đánh vần mẫu “a – nhờ – anh”, “i – nhờ – inh”, “ê – nhờ – ênh”, con đọc theo.",
+            "Con đánh vần: “xờ – anh – xanh”, “bờ – anh – banh – sắc – bánh”, “ca – inh – kinh – sắc – kính”, “ca – ênh – kênh”.",
+            "Con đọc trơn các thẻ: bánh xe, vẽ tranh, màu xanh, kính xe, gia đình, con kênh.",
+            "Con đọc câu: “Xe có bốn bánh.” và “Bé vẽ tranh xe ô tô.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Trừ không nhớ trong 20 (17 − 3)",
+          "steps": [
+            "Con xếp 1 bó chục và 7 que rời (17), rồi bớt đi 3 que rời.",
+            "Mẹ chỉ cho con: bó chục giữ nguyên, que rời còn 7 − 3 = 4, vậy 17 − 3 = 14.",
+            "Con làm bằng que tính: 16 − 2, 18 − 5, 19 − 4 và đọc to cả phép tính.",
+            "Mẹ đố: “Bãi có 15 xe, 3 xe đi ra. Còn lại mấy xe?”"
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ r",
+          "steps": [
+            "Ôn nét thắt: con viết 3 nét trên giấy trắng.",
+            "Mẹ viết mẫu chữ r: nét xiên phải, nét thắt nhỏ ở trên, rồi nét móc ngược.",
+            "Con tô theo 3 chữ r rồi tự viết 1 dòng ngắn, mẹ nhắc cầm bút bằng 3 ngón."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần anh, inh, ênh và thẻ từ",
+        "20 que tính",
+        "Giấy trắng, bút màu",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Tô màu theo đáp số",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ một chiếc ô tô chia 5 mảng, mỗi mảng ghi một phép trừ: 17 − 3, 16 − 2, 18 − 4, 15 − 3, 19 − 7. Mẹ ghi bảng màu: 14 tô màu “xanh”, 12 tô màu “cam”. Con tính, đọc tên màu rồi tô đúng màu cho từng mảng."
+      },
+      "reviewItems": [
+        {
+          "id": "t10b3-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần anh, inh, ênh và 4 từ: bánh xe, vẽ tranh, kính xe, con kênh"
+        },
+        {
+          "id": "t10b3-toan",
+          "subject": "toan",
+          "text": "Tính 17 − 3, 16 − 2, 18 − 5 bằng que tính"
+        },
+        {
+          "id": "t10b3-viet",
+          "subject": "viet",
+          "text": "Viết chữ r 3 lần, chú ý nét thắt nhỏ ở trên"
+        }
+      ]
+    },
+    {
+      "id": "t10b4",
+      "week": 10,
+      "session": 4,
+      "title": "Vần ang, ong, ông, ung · Luyện cộng trừ trong 20 · Chữ s",
+      "minutes": 36,
+      "goals": [
+        "Đọc đúng vần ang, ong, ông, ung và tiếng, câu ngắn có các vần đó",
+        "Làm được phép cộng, trừ không nhớ trong 20 và bài toán có lời về xe",
+        "Viết được chữ s cỡ nhỡ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Vần ang, ong, ông, ung",
+          "steps": [
+            "Mẹ lần lượt đưa 4 thẻ vần, đánh vần mẫu “a – ngờ – ang”, “o – ngờ – ong”, “ô – ngờ – ông”, “u – ngờ – ung”, con đọc theo.",
+            "Con đánh vần: “vờ – ang – vang – huyền – vàng”, “bờ – ong – bong – sắc – bóng”, “sờ – ông – sông”, “thờ – ung – thung – huyền – thùng”.",
+            "Con đọc trơn các thẻ: màu vàng, cổng làng, quả bóng, vòng tròn, ông bà, thùng xe.",
+            "Con đọc câu: “Ông lái xe màu vàng.” và “Xe đi qua cổng làng.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Luyện cộng trừ trong 20",
+          "steps": [
+            "Con tính bằng que tính: 13 + 4, 18 − 6, 11 + 8, 19 − 5.",
+            "Mẹ dạy thêm 13 − 3 = 10 và 15 − 5 = 10: bớt hết que rời thì còn đúng 1 chục.",
+            "Mẹ đố: “Xe tải chở 12 thùng, xếp thêm 5 thùng. Xe chở tất cả mấy thùng?”",
+            "Con tự nghĩ một bài toán về xe để đố lại mẹ."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ s",
+          "steps": [
+            "Mẹ viết mẫu chữ s: nét xiên phải, nét thắt nhỏ ở trên, rồi nét cong hở trái.",
+            "Con tô theo 3 chữ s rồi tự viết 1 dòng ngắn, mẹ nhắc mắt cách vở một gang tay.",
+            "Con viết chữ r cạnh chữ s và chỉ ra chỗ giống nhau: cùng có nét thắt nhỏ ở trên."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ vần ang, ong, ông, ung và thẻ từ",
+        "20 que tính",
+        "8 nắp chai có dán thẻ tiếng",
+        "Xe tải đồ chơi hoặc hộp giấy",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Xe tải chở bóng",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mỗi nắp chai là một “quả bóng” có dán một tiếng: vàng, làng, bóng, vòng, sông, hồng, thùng, cùng. Con đọc đúng tiếng nào thì xếp nắp đó lên thùng xe; đủ 8 nắp, mẹ đố một phép tính (13 + 2 hoặc 16 − 4), con tính đúng thì xe được “về làng”."
+      },
+      "reviewItems": [
+        {
+          "id": "t10b4-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc vần ang, ong, ông, ung và 4 tiếng: vàng, bóng, sông, thùng"
+        },
+        {
+          "id": "t10b4-toan",
+          "subject": "toan",
+          "text": "Tính 13 + 4, 18 − 6, 15 − 5 bằng que tính hoặc tính nhẩm"
+        },
+        {
+          "id": "t10b4-viet",
+          "subject": "viet",
+          "text": "Viết chữ s 3 lần, chú ý nét thắt và nét cong hở trái"
+        }
+      ]
+    },
+    {
+      "id": "t10b5",
+      "week": 10,
+      "session": 5,
+      "title": "Ôn tập tuần 10 · 15 vần mới · Cộng trừ trong 20 · Chữ p, v, r, s",
+      "minutes": 36,
+      "goals": [
+        "Đọc trơn 15 vần của tuần và từ, câu ngắn có các vần đó",
+        "Làm đúng phép cộng, trừ không nhớ trong 20",
+        "Viết đúng các chữ p, v, r, s"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Ôn 15 vần có âm cuối t, c, nh, ng",
+          "steps": [
+            "Mẹ xáo 15 thẻ vần của tuần, con đọc nhanh từng thẻ; thẻ nào chậm thì để riêng đọc lại.",
+            "Con đọc các từ: ca hát, kẹo ngọt, rửa mặt, cất xe, xe rác, đi học, mặc áo, bánh xe, gia đình, màu vàng, quả bóng, ông bà.",
+            "Kiểm tra vui: con tự đọc 3 câu “Bé hát cho ông bà nghe.”, “Sóc leo lên cành.”, “Xe màu xanh đi rất nhanh.”; mỗi câu đúng được 1 ngôi sao."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn cộng trừ trong 20",
+          "steps": [
+            "Con tính bằng que tính: 10 + 6, 12 + 5, 18 − 4, 16 − 6.",
+            "Mẹ đố: “Có 14 xe, thêm 3 xe là mấy xe?” và “Có 19 xe, 6 xe đi ra, còn mấy xe?”",
+            "Kiểm tra vui: mẹ ghi 5 phép tính 10 + 9, 11 + 4, 13 + 3, 17 − 5, 15 − 2, con tính và nói kết quả."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn chữ p, v, r, s",
+          "steps": [
+            "Con ngồi đúng tư thế, viết mỗi chữ p, v, r, s 2 lần trên vở ô li.",
+            "Kiểm tra vui: mẹ đọc âm “pờ”, “vờ”, “rờ”, “sờ”, con nghe và viết đúng chữ.",
+            "Con tự khoanh chữ đẹp nhất, mẹ con cùng xem chữ nào cần viết lại."
+          ]
+        }
+      ],
+      "materials": [
+        "15 thẻ vần của tuần và thẻ từ",
+        "20 que tính",
+        "Giấy trắng kẻ bảng 9 ô",
+        "Bút màu",
+        "Vở ô li, bút chì",
+        "Ngôi sao giấy hoặc hình dán"
+      ],
+      "game": {
+        "name": "Lô tô tô màu",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ kẻ bảng 9 ô, mỗi ô ghi một tiếng: hát, mắt, đất, học, bác, xanh, kính, vàng, bóng. Mẹ đọc một tiếng, con tìm và tô màu ô đó; đủ 3 ô thẳng hàng thì con hô “Xong!”."
+      },
+      "reviewItems": [
+        {
+          "id": "t10b5-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc 6 từ: ca hát, rửa mặt, đi học, bánh xe, gia đình, quả bóng"
+        },
+        {
+          "id": "t10b5-toan",
+          "subject": "toan",
+          "text": "Tính 12 + 5, 18 − 4, 10 + 9 bằng que tính hoặc tính nhẩm"
+        },
+        {
+          "id": "t10b5-viet",
+          "subject": "viet",
+          "text": "Viết các chữ p, v, r, s mỗi chữ 2 lần"
+        }
+      ]
+    }
+  ]
+}

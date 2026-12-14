@@ -1,0 +1,390 @@
+{
+  "week": 4,
+  "title": "Âm n, h, t, v, r, s, x, k · Tách – gộp · Đủ 13 nét",
+  "focus": {
+    "tiengViet": "Âm n, h, t, v, r, s, x, k; đọc từ và câu ngắn; k chỉ ghép với e, ê, i",
+    "toan": "Tách – gộp trong phạm vi 5 (sơ đồ tách – gộp); bắt đầu tách – gộp 6, 7",
+    "viet": "Nét khuyết trên, nét khuyết dưới, nét thắt; ôn đủ 13 nét cơ bản"
+  },
+  "sessions": [
+    {
+      "id": "t04b1",
+      "week": 4,
+      "session": 1,
+      "title": "Âm n, h · Tách – gộp 3 và 4 · Nét khuyết trên",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm n (“nờ”), h (“hờ”); ghép và đọc được nơ, na, nụ, hè, hổ, hồ",
+        "Tách và gộp 3, 4; làm quen sơ đồ tách – gộp",
+        "Viết được nét khuyết trên"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Âm n, h",
+          "steps": [
+            "Mẹ giơ thẻ n, đọc mẫu “nờ”; giơ thẻ h, đọc mẫu “hờ”; con đọc theo mỗi âm 3 lần.",
+            "Mẹ đánh vần mẫu “nờ – ơ – nơ” và “hờ – ô – hô – hỏi – hổ”; con nhắc lại rồi đọc trơn.",
+            "Con đánh vần và đọc: “na”, “nụ”, “nở”, “hè”, “hồ”, “ho”; rồi đọc phân biệt “no” với “lo”, “na” với “la”.",
+            "Con đọc từ và câu ngắn: “ca nô”, “bờ hồ”, “lá hẹ”, “bé có nơ đỏ”, “mẹ đi bộ ở bờ hồ”."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 9,
+          "content": "Tách – gộp 3 và 4",
+          "steps": [
+            "Mẹ đưa 3 xe, con tách thành hai nhóm rồi gộp lại, nói “3 gồm 1 và 2; gộp 1 và 2 được 3”.",
+            "Mẹ vẽ sơ đồ tách – gộp: một ô tròn ở trên ghi số 3, hai ô tròn ở dưới nối lên; con đặt thẻ số 1 và 2 vào hai ô dưới.",
+            "Con tách 4 xe theo các cách 1 và 3, 2 và 2, 3 và 1; mỗi cách con đặt thẻ số vào sơ đồ rồi đọc."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 7,
+          "content": "Nét khuyết trên",
+          "steps": [
+            "Mẹ viết mẫu nét khuyết trên: đưa nét xiên lên cao, vòng sang trái ở phía trên rồi kéo thẳng xuống, cao 5 ô li, giống thân chữ l; vừa viết vừa nói “nét khuyết trên”.",
+            "Con dùng ngón tay vẽ nét khuyết trên vào không khí 3 lần rồi tô theo 4 nét chấm mờ.",
+            "Con tự viết 1 dòng ngắn; mẹ nhắc đây là nét cao, cần viết chậm."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ n, h và các thẻ chữ đã học",
+        "Thẻ tiếng: nơ, na, nụ, hè, hổ, hồ",
+        "Thẻ số 0–5",
+        "4 xe ô tô đồ chơi",
+        "Vở ô li, bút chì",
+        "Bút màu, giấy trắng"
+      ],
+      "game": {
+        "name": "Hồ cá chia đôi",
+        "theme": "ve",
+        "minutes": 6,
+        "how": "Con vẽ một cái hồ to có một đường ngăn đôi. Mẹ nói hồ có 4 con cá, bên này 1 con; con vẽ số cá còn lại ở bên kia rồi nói “4 gồm 1 và 3”; chơi lại với 3 con cá. Cuối cùng mẹ viết “hồ”, “na”, “nơ”, “hổ” quanh hồ, con đọc đúng tiếng nào thì vẽ một cây cỏ cao bằng nét khuyết trên cạnh tiếng đó."
+      },
+      "reviewItems": [
+        {
+          "id": "t04b1-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc âm n (“nờ”), h (“hờ”); đọc “nơ”, “na”, “hổ”, “hồ”, “bờ hồ”"
+        },
+        {
+          "id": "t04b1-toan",
+          "subject": "toan",
+          "text": "Tách 3 và 4 đồ vật thành hai nhóm, nói “… gồm … và …”"
+        },
+        {
+          "id": "t04b1-viet",
+          "subject": "viet",
+          "text": "Viết 4 nét khuyết trên cao 5 ô li"
+        }
+      ]
+    },
+    {
+      "id": "t04b2",
+      "week": 4,
+      "session": 2,
+      "title": "Âm t, v · Tách – gộp 5 · Nét khuyết dưới",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm t (“tờ”), v (“vờ”); đọc được ô tô, tổ, tủ, vở, vẽ, ve",
+        "Tách và gộp 5 theo các cách khác nhau",
+        "Viết được nét khuyết dưới"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Âm t, v",
+          "steps": [
+            "Mẹ giơ thẻ t, đọc mẫu “tờ”; giơ thẻ v, đọc mẫu “vờ”; con đọc theo mỗi âm 3 lần.",
+            "Mẹ đánh vần mẫu “tờ – ô – tô” rồi cho con đọc “ô tô”; đánh vần mẫu “vờ – e – ve – ngã – vẽ”, con nhắc lại.",
+            "Con đánh vần và đọc: “tổ”, “tủ”, “to”, “tí”, “vở”, “ve”, “vé”, “về”.",
+            "Con đọc từ và câu ngắn: “ti vi”, “tổ cò”, “ô tô to”, “bé vẽ ô tô”, “bố có ô tô đỏ”."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 9,
+          "content": "Tách – gộp 5",
+          "steps": [
+            "Mẹ đưa 5 xe và hai cái đĩa làm hai bãi đỗ; con chia xe vào hai bãi rồi nói “5 gồm … và …”.",
+            "Con tìm đủ các cách 1 và 4, 2 và 3, 3 và 2, 4 và 1; mỗi cách mẹ ghi vào một sơ đồ tách – gộp.",
+            "Mẹ che một bãi rồi hỏi “có 5 xe, bãi này 2 xe, bãi kia mấy xe?”; con đoán rồi mở ra kiểm tra."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 7,
+          "content": "Nét khuyết dưới",
+          "steps": [
+            "Mẹ viết mẫu nét khuyết dưới: đặt bút ở trên, kéo thẳng xuống dưới dòng kẻ, vòng sang trái rồi đưa xiên lên, dài 5 ô li, giống nét khuyết trên lộn ngược; vừa viết vừa nói “nét khuyết dưới”.",
+            "Con tô theo 4 nét chấm mờ rồi tự viết 1 dòng ngắn.",
+            "Con viết một nét khuyết trên cạnh một nét khuyết dưới, nói nét nào vòng ở trên, nét nào vòng ở dưới."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ t, v và các thẻ chữ đã học",
+        "Thẻ tiếng: ô tô, tổ, tủ, vở, vẽ, ve, vé",
+        "Thẻ số 0–5",
+        "5 xe ô tô đồ chơi, 2 cái đĩa",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Soát vé lên ô tô",
+        "theme": "o-to",
+        "minutes": 6,
+        "how": "Mẹ làm người soát vé, xếp 5 thẻ tiếng (“ô tô”, “vé”, “tổ”, “vở”, “vẽ”) làm vé. Con rút một vé, đọc đúng thì được nhận một xe; chơi đến khi đủ 5 xe. Sau đó mẹ hô số xe phải rẽ vào bãi (1, 2 hoặc 3 xe), con tách xe ra và nói “5 gồm … và …”; chơi 3 lượt."
+      },
+      "reviewItems": [
+        {
+          "id": "t04b2-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc âm t (“tờ”), v (“vờ”); đọc “ô tô”, “vở”, “vẽ”, “bé vẽ ô tô”"
+        },
+        {
+          "id": "t04b2-toan",
+          "subject": "toan",
+          "text": "Tách 5 đồ vật theo 2 cách khác nhau, nói “5 gồm … và …”"
+        },
+        {
+          "id": "t04b2-viet",
+          "subject": "viet",
+          "text": "Viết 4 nét khuyết dưới dài 5 ô li"
+        }
+      ]
+    },
+    {
+      "id": "t04b3",
+      "week": 4,
+      "session": 3,
+      "title": "Âm r, s · Tách – gộp 6 · Nét thắt",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm r (“rờ”), s (“sờ”); đọc được rổ, rễ, rẽ, số, sò, su su",
+        "Tách và gộp 6 theo các cách khác nhau",
+        "Viết được nét thắt"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 13,
+          "content": "Âm r, s",
+          "steps": [
+            "Mẹ giơ thẻ r, đọc mẫu “rờ”; giơ thẻ s, đọc mẫu “sờ”; con đọc theo mỗi âm 3 lần, uốn nhẹ đầu lưỡi.",
+            "Mẹ đánh vần mẫu “rờ – ô – rô – hỏi – rổ” và “sờ – ô – sô – sắc – số”; con nhắc lại rồi đọc trơn.",
+            "Con đánh vần và đọc: “rá”, “rễ”, “rẽ”, “ra”, “sò”, “sổ”, “sẻ”, “su su”.",
+            "Con đọc từ và câu ngắn: “cá rô”, “sư tử”, “rổ su su”, “ô tô rẽ”, “bà ru bé”."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 9,
+          "content": "Tách – gộp 6",
+          "steps": [
+            "Con đếm 6 que tính, mẹ đặt một cây bút chắn ngang để tách thành 1 và 5; con nói “6 gồm 1 và 5”.",
+            "Con dời cây bút để tìm các cách khác: 2 và 4, 3 và 3, 4 và 2, 5 và 1; mẹ ghi vào sơ đồ tách – gộp.",
+            "Mẹ nắm 6 hạt trong hai tay, xòe một tay cho con xem; con đoán tay kia có mấy hạt."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 7,
+          "content": "Nét thắt",
+          "steps": [
+            "Mẹ viết mẫu nét thắt thật to: đưa bút lên, vòng một nút nhỏ như thắt nơ rồi đưa tiếp sang phải; vừa viết vừa nói “nét thắt”.",
+            "Mẹ viết to chữ b và chữ v viết thường, con tìm và khoanh chỗ có nét thắt.",
+            "Con tô theo 4 nét chấm mờ rồi tự viết 4–5 nét; mẹ không ép vì đây là nét khó."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ r, s và các thẻ chữ đã học",
+        "Thẻ tiếng: rổ, rễ, rẽ, số, sò, sổ, su su",
+        "Thẻ số 0–6",
+        "6 que tính, 6 hạt",
+        "Vở ô li, bút chì",
+        "Bút màu, giấy trắng"
+      ],
+      "game": {
+        "name": "Hai rổ su su",
+        "theme": "ve",
+        "minutes": 6,
+        "how": "Mẹ vẽ hai cái rổ và viết “rổ” lên mỗi cái, viết “su su” ở giữa. Con đọc rồi vẽ tất cả 6 quả su su chia vào hai rổ theo ý mình và nói “6 gồm … và …”. Mẹ vẽ lại hai rổ để con chia theo một cách khác. Cuối cùng con vẽ sợi dây có nét thắt buộc quai rổ và tô màu."
+      },
+      "reviewItems": [
+        {
+          "id": "t04b3-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc âm r (“rờ”), s (“sờ”); đọc “rổ”, “rẽ”, “số”, “su su”, “ô tô rẽ”"
+        },
+        {
+          "id": "t04b3-toan",
+          "subject": "toan",
+          "text": "Tách 6 que tính theo 2 cách, nói “6 gồm … và …”"
+        },
+        {
+          "id": "t04b3-viet",
+          "subject": "viet",
+          "text": "Viết 4 nét thắt; chỉ ra nét thắt trong chữ b mẹ viết"
+        }
+      ]
+    },
+    {
+      "id": "t04b4",
+      "week": 4,
+      "session": 4,
+      "title": "Âm x, k · Tách – gộp 7 · Ôn đủ 13 nét cơ bản",
+      "minutes": 36,
+      "goals": [
+        "Đọc đúng âm x (“xờ”), k (“ca”); đọc được xe, xa, xô, kẻ, kê, kì; nhớ k chỉ ghép với e, ê, i",
+        "Tách và gộp 7 theo các cách khác nhau",
+        "Gọi đúng tên và viết được đủ 13 nét cơ bản"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 14,
+          "content": "Âm x, k",
+          "steps": [
+            "Mẹ giơ thẻ x, đọc mẫu “xờ” (không uốn lưỡi), đánh vần mẫu “xờ – e – xe”; con nhắc lại rồi đọc “xe ô tô”.",
+            "Mẹ giơ thẻ k, đọc mẫu “ca”, đánh vần mẫu “ca – e – ke – hỏi – kẻ”; con nhắc lại rồi đọc trơn.",
+            "Mẹ đặt thẻ c và k cạnh nhau, dặn con: k chỉ ghép với e, ê, i, còn c ghép với a, o, ô, ơ, u, ư; con đọc “kê”, “kì”, “kẻ” và “ca”, “cô”, “cu”.",
+            "Con đọc từ và câu ngắn: “xa”, “xô”, “xe lu”, “xe cộ”, “kẻ vở”, “bà kể”, “bố đi xe ô tô”."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 9,
+          "content": "Tách – gộp 7",
+          "steps": [
+            "Con xếp 7 xe thành một hàng, mẹ đặt que tính chắn để tách thành 1 và 6; con nói “7 gồm 1 và 6”.",
+            "Con dời que tính tìm các cách khác: 2 và 5, 3 và 4, 4 và 3, 5 và 2, 6 và 1; mẹ ghi vào sơ đồ tách – gộp.",
+            "Mẹ che một phần hàng xe rồi hỏi “có 7 xe, con thấy 4 xe, mẹ che mấy xe?”; con trả lời rồi kiểm tra."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 7,
+          "content": "Ôn đủ 13 nét cơ bản",
+          "steps": [
+            "Mẹ chỉ từng nét trên tờ mẫu cho con gọi tên: ngang, sổ thẳng, xiên trái, xiên phải, móc xuôi, móc ngược, móc hai đầu, cong hở phải, cong hở trái, cong kín, khuyết trên, khuyết dưới, thắt.",
+            "Mẹ đọc tên 5 nét bất kì, con viết mỗi nét một lần.",
+            "Nét nào con còn lúng túng, mẹ cho tô lại 3 lần theo nét chấm mờ."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ x, k, c và 9 thẻ nguyên âm",
+        "Thẻ tiếng: xe, xa, xô, kẻ, kê, kì",
+        "Thẻ số 0–7",
+        "7 xe ô tô đồ chơi, 1 que tính",
+        "Tờ mẫu 13 nét cơ bản mẹ viết sẵn",
+        "Vở ô li, bút chì"
+      ],
+      "game": {
+        "name": "Xe c, xe k đón khách",
+        "theme": "o-to",
+        "minutes": 6,
+        "how": "Mẹ dán thẻ c lên một xe, thẻ k lên một xe khác và xếp 7 thẻ a, o, ô, u, e, ê, i làm hành khách. Con chọn đúng xe đến đón từng khách (xe k đón e, ê, i; xe c đón a, o, ô, u) rồi đọc to tiếng ghép được: “ca”, “co”, “cô”, “cu”, “ke”, “kê”, “ki”. Đón đủ 7 khách, con đếm số khách mỗi xe và nói “7 gồm 4 và 3”."
+      },
+      "reviewItems": [
+        {
+          "id": "t04b4-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc âm x (“xờ”), k (“ca”); đọc “xe ô tô”, “kẻ vở”; nói được k chỉ ghép với e, ê, i"
+        },
+        {
+          "id": "t04b4-toan",
+          "subject": "toan",
+          "text": "Tách 7 đồ vật theo 2 cách, nói “7 gồm … và …”"
+        },
+        {
+          "id": "t04b4-viet",
+          "subject": "viet",
+          "text": "Gọi tên 13 nét cơ bản trên tờ mẫu; viết lại 3 nét mẹ chọn"
+        }
+      ]
+    },
+    {
+      "id": "t04b5",
+      "week": 4,
+      "session": 5,
+      "title": "Ôn tập tuần 4 · n, h, t, v, r, s, x, k · Tách – gộp · 13 nét",
+      "minutes": 37,
+      "goals": [
+        "Đọc trơn từ và câu ngắn có n, h, t, v, r, s, x, k",
+        "Tách – gộp các số từ 3 đến 7; điền được sơ đồ tách – gộp",
+        "Viết đúng nét khuyết trên, khuyết dưới, nét thắt; gọi tên đủ 13 nét"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Ôn 8 âm n, h, t, v, r, s, x, k",
+          "steps": [
+            "Con đọc nhanh 8 thẻ chữ n, h, t, v, r, s, x, k khi mẹ xáo trộn.",
+            "Con đọc thẻ từ: “nơ”, “hổ”, “ô tô”, “vở”, “rổ”, “số”, “xe”, “kẻ”.",
+            "Con đọc 4 câu ngắn: “bé vẽ xe ô tô”, “bố đi xe về”, “mẹ kẻ vở”, “xe ô tô rẽ ra bờ hồ”.",
+            "Mẹ hỏi lại k ghép với những âm nào; con trả lời và nêu một tiếng ví dụ."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn tách – gộp từ 3 đến 7",
+          "steps": [
+            "Mẹ đưa 5 xe, con tách theo 2 cách và đọc “5 gồm … và …”.",
+            "Mẹ vẽ 3 sơ đồ tách – gộp còn thiếu một ô (6 gồm 2 và mấy, 7 gồm 3 và mấy, mấy gồm 2 và 2); con dùng que tính tìm số còn thiếu.",
+            "Mẹ nắm 7 hạt trong hai tay, xòe một tay; con đoán tay kia có mấy hạt, chơi 3 lượt."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn nét khuyết trên, khuyết dưới, nét thắt và 13 nét",
+          "steps": [
+            "Con viết mỗi nét 2 lần: khuyết trên, khuyết dưới, thắt.",
+            "Mẹ chỉ lần lượt 13 nét trên tờ mẫu, con gọi tên; nét nào quên mẹ nhắc và cho viết lại.",
+            "Con tự chọn 3 nét mình thích nhất để viết thật đẹp tặng mẹ."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ đã học",
+        "Thẻ từ: nơ, hổ, ô tô, vở, rổ, số, xe, kẻ",
+        "Thẻ số 0–7",
+        "7 que tính, 7 hạt, 5 xe ô tô đồ chơi",
+        "Tờ mẫu 13 nét, vở ô li, bút chì",
+        "Bút màu, giấy trắng"
+      ],
+      "game": {
+        "name": "Bức tranh xe ô tô đỏ",
+        "theme": "ve",
+        "minutes": 7,
+        "how": "Kiểm tra vui: mẹ viết sẵn câu “bé vẽ xe ô tô đỏ” lên đầu tờ giấy. Con đọc to câu đó rồi vẽ đúng như câu nói. Mẹ nói thêm xe có 7 cửa sổ, 3 cửa mở; con vẽ 7 cửa sổ, tô màu 3 cửa rồi nói còn mấy cửa đóng. Cuối cùng con trang trí con đường bằng nét khuyết trên, nét khuyết dưới và nét thắt."
+      },
+      "reviewItems": [
+        {
+          "id": "t04b5-tv",
+          "subject": "tieng-viet",
+          "text": "Đọc 3 câu “bé vẽ xe ô tô”, “mẹ kẻ vở”, “bố đi xe về”"
+        },
+        {
+          "id": "t04b5-toan",
+          "subject": "toan",
+          "text": "Dùng que tính tìm số còn thiếu: 6 gồm 2 và mấy; 7 gồm 3 và mấy"
+        },
+        {
+          "id": "t04b5-viet",
+          "subject": "viet",
+          "text": "Viết mỗi nét 2 lần: khuyết trên, khuyết dưới, thắt"
+        }
+      ]
+    }
+  ]
+}

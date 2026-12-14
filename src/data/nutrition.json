@@ -1,0 +1,37 @@
+{
+  "loiNhac": "Thông tin tham khảo, không thay thế bác sĩ.",
+  "bands": [
+    {
+      "id": "2-5",
+      "label": "2 – 5 tuổi",
+      "minMonths": 24,
+      "maxMonths": 71,
+      "meals": "3 bữa chính + 2 bữa phụ, cách nhau 2–3 giờ. Ăn cùng gia đình, mỗi bữa không quá 30 phút.",
+      "groups": [
+        { "name": "Tinh bột", "examples": "Cơm, cháo, bún, phở, bánh mì, khoai", "note": "Có trong mỗi bữa chính" },
+        { "name": "Chất đạm", "examples": "Thịt, cá, tôm, trứng, đậu phụ, các loại đậu", "note": "Mỗi bữa chính một món; cá ít nhất 2–3 bữa mỗi tuần" },
+        { "name": "Rau và trái cây", "examples": "Rau lá xanh, củ quả nhiều màu, trái cây tươi", "note": "Bữa nào cũng có rau; trái cây cho bữa phụ" },
+        { "name": "Sữa và chế phẩm", "examples": "Sữa, sữa chua, phô mai", "note": "Khoảng 2–3 phần mỗi ngày" },
+        { "name": "Chất béo tốt", "examples": "Dầu ăn, mỡ cá, bơ, lạc, vừng", "note": "Thêm vừa phải khi nấu" }
+      ],
+      "tips": ["Mẹ quyết định ăn gì, khi nào; con quyết định ăn bao nhiêu", "Cho con tự xúc, không ép, không vừa ăn vừa xem màn hình", "Uống nước lọc là chính; hạn chế nước ngọt, bánh kẹo, đồ chiên rán", "Món mới có thể cần mời 8–10 lần con mới chịu thử"],
+      "avoid": ["Hạt cứng nguyên hạt, kẹo cứng, nho nguyên quả (dễ hóc với bé dưới 4 tuổi) – cắt nhỏ, nghiền", "Đồ ăn quá mặn, quá ngọt"]
+    },
+    {
+      "id": "6-10",
+      "label": "6 – 10 tuổi",
+      "minMonths": 72,
+      "maxMonths": 131,
+      "meals": "3 bữa chính + 1–2 bữa phụ. Bữa sáng đầy đủ trước khi đến trường.",
+      "groups": [
+        { "name": "Tinh bột", "examples": "Cơm, bún, phở, bánh mì, khoai, ngô", "note": "Có trong mỗi bữa chính" },
+        { "name": "Chất đạm", "examples": "Thịt, cá, tôm, trứng, đậu phụ, các loại đậu", "note": "Đổi món trong tuần; cá 2–3 bữa mỗi tuần" },
+        { "name": "Rau và trái cây", "examples": "Rau lá xanh, củ quả nhiều màu, trái cây tươi", "note": "Rau trong mỗi bữa chính, trái cây mỗi ngày" },
+        { "name": "Sữa và chế phẩm", "examples": "Sữa, sữa chua, phô mai", "note": "Khoảng 3 phần mỗi ngày" },
+        { "name": "Chất béo tốt", "examples": "Dầu ăn, mỡ cá, các loại hạt", "note": "Vừa phải" }
+      ],
+      "tips": ["Mang bình nước đến trường, uống nước lọc là chính", "Cho con cùng đi chợ, chọn rau, phụ nấu ăn", "Hạn chế nước ngọt, đồ ăn nhanh, ăn vặt sát bữa", "Ăn tối trước giờ ngủ ít nhất 2 giờ"],
+      "avoid": ["Đồ uống có ga, nước tăng lực", "Bỏ bữa sáng"]
+    }
+  ]
+}

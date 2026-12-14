@@ -1,0 +1,328 @@
+{
+  "week": 5,
+  "title": "Âm ghép đầu tiên · Tách – gộp trong 10 · Chữ o, ô, ơ, a",
+  "focus": {
+    "tiengViet": "Âm g, gh, ch, nh, th, kh, ph, qu; ghép tiếng với nguyên âm và dấu thanh đã học",
+    "toan": "Tách – gộp trong 10; phép cộng trong 5 (dấu +, =)",
+    "viet": "Làm quen vở ô li, dòng kẻ; viết chữ o, ô, ơ, a cỡ nhỡ"
+  },
+  "sessions": [
+    {
+      "id": "t05b1",
+      "week": 5,
+      "session": 1,
+      "title": "g, gh · Tách – gộp 8 · Chữ o",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm g “gờ”, gh “gờ kép”; nhớ gh chỉ đi với e, ê, i",
+        "Tách – gộp được số 8 bằng đồ vật và sơ đồ",
+        "Biết ô li, dòng kẻ; viết được chữ o cao 2 ô li"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Âm g, gh",
+          "steps": [
+            "Mẹ giơ thẻ g, đọc mẫu “gờ” 3 lần, con đọc theo; đánh vần “gờ – a – ga – huyền – gà”, “gờ – ô – gô – ngã – gỗ”.",
+            "Mẹ giơ thẻ gh, đọc “gờ kép” và dặn con: gh chỉ đi với e, ê, i; đánh vần “gờ – ê – ghê – sắc – ghế”, “gờ – i – ghi”.",
+            "Con đọc trơn: ga, gà, gỗ, gõ, ghe, ghế, ghi; rồi đọc từ: gà gô, tủ gỗ, ghế gỗ, ghi vở.",
+            "Con đọc câu: “Bà có gà.”, “Bố có ghế gỗ.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Tách – gộp 8 (ôn 6, 7)",
+          "steps": [
+            "Ôn nhanh: mẹ đưa 6 rồi 7 que tính, con tách làm hai phần và nói, ví dụ “7 gồm 5 và 2”.",
+            "Mẹ đưa 8 nắp chai, con tách thành hai nhóm theo nhiều cách: 7 và 1, 6 và 2, 5 và 3, 4 và 4.",
+            "Mẹ vẽ sơ đồ tách – gộp (một ô trên nối hai ô dưới), ghi 8 ở trên và 5 ở dưới, con điền số còn lại.",
+            "Mẹ giấu vài nắp trong tay, cho con xem số nắp còn lại rồi đoán số nắp bị giấu."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Làm quen ô li, dòng kẻ; chữ o",
+          "steps": [
+            "Nhắc con ngồi thẳng lưng, cầm bút bằng 3 ngón, tay trái giữ vở.",
+            "Mẹ chỉ trên vở ô li: dòng kẻ ngang, dòng kẻ dọc, một ô li; con dùng ngón tay đếm 2 ô li từ dòng kẻ đậm lên.",
+            "Mẹ viết mẫu chữ o: một nét cong kín, cao 2 ô li; con tô theo 3 chữ mẫu bằng bút chì.",
+            "Con tự viết 1 dòng ngắn chữ o (khoảng 5 chữ), mẹ khen chữ tròn nhất."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ g, gh và 6 thẻ tiếng: ga, gà, gỗ, ghe, ghế, ghi",
+        "8 nắp chai, 7 que tính",
+        "Vở ô li, bút chì",
+        "1 xe ô tô đồ chơi",
+        "Giấy trắng để vẽ bãi đỗ xe"
+      ],
+      "game": {
+        "name": "Hai bãi đỗ g – gh",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ vẽ hai bãi đỗ xe, một bãi ghi g, một bãi ghi gh. Mẹ đọc lần lượt: gà, ghế, gỗ, ghi, ga, ghe; con lái xe vào đúng bãi và đọc to tiếng đó. Đúng cả 6 lượt thì con được bấm còi mừng chiến thắng."
+      },
+      "reviewItems": [
+        { "id": "t05b1-tv", "subject": "tieng-viet", "text": "Đọc g “gờ”, gh “gờ kép”; đọc trơn: gà, gỗ, ghế, ghi" },
+        { "id": "t05b1-toan", "subject": "toan", "text": "Tách 8 nắp chai thành hai nhóm theo 3 cách và nói “8 gồm … và …”" },
+        { "id": "t05b1-viet", "subject": "viet", "text": "Viết 5 chữ o cao 2 ô li, nét cong kín tròn đều" }
+      ]
+    },
+    {
+      "id": "t05b2",
+      "week": 5,
+      "session": 2,
+      "title": "ch, nh · Tách – gộp 9, 10 · Chữ ô",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm ch “chờ”, nh “nhờ” và tiếng có ch, nh",
+        "Tách – gộp được số 9 và số 10",
+        "Viết được chữ ô: chữ o thêm dấu mũ"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Âm ch, nh",
+          "steps": [
+            "Mẹ giơ thẻ ch, đọc “chờ”, con đọc theo; đánh vần “chờ – u – chu – sắc – chú”, “chờ – ơ – chơ – nặng – chợ”.",
+            "Mẹ giơ thẻ nh, đọc “nhờ”, con đọc theo; đánh vần “nhờ – a – nha – huyền – nhà”, “nhờ – o – nho – hỏi – nhỏ”.",
+            "Con đọc trơn: cha, chú, chó, chè, chị, chợ, nhà, nho, nhỏ, nhớ; rồi đọc từ: nhà ga, chú hề, nho đỏ, chó nhỏ.",
+            "Con đọc câu: “Chú chở bé về nhà.”, “Xe chở gỗ.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Tách – gộp 9, 10",
+          "steps": [
+            "Mẹ xếp 9 hạt thành một hàng, con đặt que tính chắn ngang để tách làm hai phần và nói: “9 gồm 8 và 1”, “9 gồm 5 và 4”.",
+            "Làm tương tự với 10 hạt; mẹ ghi lại các cặp con tìm được: 9 và 1, 8 và 2, 7 và 3, 6 và 4, 5 và 5.",
+            "Mẹ vẽ 3 sơ đồ tách – gộp của 9 và 10 còn thiếu một số, con điền số còn thiếu."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ ô",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ o để khởi động.",
+            "Mẹ viết mẫu chữ ô: viết chữ o trước, rồi thêm dấu mũ là hai nét xiên ngắn chụm đầu ở trên.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ ô; mẹ nhắc dấu mũ nằm ngay giữa đầu chữ."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ ch, nh và thẻ tiếng",
+        "10 hạt (đậu, cúc áo…), 1 que tính",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu đỏ và xanh"
+      ],
+      "game": {
+        "name": "Mái nhà hai màu",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ một ngôi nhà có mái gồm 8 viên ngói, mỗi viên ghi một tiếng: nhà, chó, nho, chè, chú, nhỏ, chợ, nhớ. Con đọc từng tiếng; tiếng có ch thì tô viên ngói màu đỏ, tiếng có nh thì tô màu xanh. Tô xong, con đếm xem mỗi màu có mấy viên."
+      },
+      "reviewItems": [
+        { "id": "t05b2-tv", "subject": "tieng-viet", "text": "Đọc ch “chờ”, nh “nhờ”; đọc trơn: chú, chợ, nhà, nho, chó nhỏ" },
+        { "id": "t05b2-toan", "subject": "toan", "text": "Nói nhanh 3 cặp số gộp lại thành 10 (ví dụ 7 và 3), dùng hạt để kiểm tra" },
+        { "id": "t05b2-viet", "subject": "viet", "text": "Viết 5 chữ ô, dấu mũ đặt ngay giữa đầu chữ o" }
+      ]
+    },
+    {
+      "id": "t05b3",
+      "week": 5,
+      "session": 3,
+      "title": "th, kh · Phép cộng: dấu +, = · Chữ ơ",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm th “thờ”, kh “khờ” và tiếng có th, kh",
+        "Hiểu gộp lại là cộng; đọc và xếp được phép cộng trong phạm vi 4 với dấu +, =",
+        "Viết được chữ ơ: chữ o thêm nét râu"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Âm th, kh",
+          "steps": [
+            "Mẹ giơ thẻ th, đọc “thờ”, con đọc theo; đánh vần “thờ – o – tho – hỏi – thỏ”, “thờ – ư – thư”.",
+            "Mẹ giơ thẻ kh, đọc “khờ”, con đọc theo; đánh vần “khờ – i – khi – hỏi – khỉ”, “khờ – ê – khê – sắc – khế”.",
+            "Con đọc trơn: thỏ, thư, thơ, thợ, thú, khỉ, khế, kho, khô, khó; rồi đọc từ: thợ mỏ, xe thồ, cá khô, chú khỉ.",
+            "Con đọc câu: “Chú thỏ nhỏ.”, “Xe chở khế về kho.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép cộng trong 4: làm quen dấu +, =",
+          "steps": [
+            "Mẹ đặt 2 xe bên trái, 1 xe bên phải rồi đẩy lại gần nhau: “2 xe thêm 1 xe là 3 xe”.",
+            "Mẹ viết 2 + 1 = 3, chỉ từng dấu và đọc: “hai cộng một bằng ba”; con đọc theo 2 lần.",
+            "Con dùng xe hoặc nắp chai làm và nói kết quả: 1 + 1, 1 + 2, 3 + 1, 2 + 2.",
+            "Mẹ đưa thẻ dấu + và =, con xếp thẻ số và thẻ dấu thành phép tính 2 + 2 = 4."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ ơ",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 2 chữ o và 2 chữ ô.",
+            "Mẹ viết mẫu chữ ơ: viết chữ o, rồi thêm nét râu nhỏ bám vào phía trên bên phải.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ ơ; mẹ cùng con khoanh chữ đẹp nhất."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ th, kh và 4 thẻ tiếng: thỏ, thư, khỉ, kho",
+        "4 xe ô tô đồ chơi hoặc nắp chai",
+        "Thẻ số 1–5, thẻ dấu + và =",
+        "Vở ô li, bút chì",
+        "1 hộp giấy làm “kho”"
+      ],
+      "game": {
+        "name": "Xe chở thẻ về kho",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ rải 4 thẻ tiếng thỏ, thư, khỉ, kho dọc một con đường tưởng tượng, đặt hộp giấy làm kho ở cuối đường. Con lái xe tới thẻ nào thì đọc to thẻ đó; đọc đúng được đặt thẻ lên xe chở về kho. Về tới kho, con xếp riêng thẻ có th, thẻ có kh rồi nói phép cộng 2 + 2 = 4."
+      },
+      "reviewItems": [
+        { "id": "t05b3-tv", "subject": "tieng-viet", "text": "Đọc th “thờ”, kh “khờ”; đọc trơn: thỏ, thư, khỉ, khế, cá khô" },
+        { "id": "t05b3-toan", "subject": "toan", "text": "Dùng xe đồ chơi làm và đọc phép cộng: 2 + 1 = 3, 2 + 2 = 4" },
+        { "id": "t05b3-viet", "subject": "viet", "text": "Viết 5 chữ ơ, nét râu nhỏ ở phía trên bên phải chữ o" }
+      ]
+    },
+    {
+      "id": "t05b4",
+      "week": 5,
+      "session": 4,
+      "title": "ph, qu · Phép cộng trong 5 · Chữ a",
+      "minutes": 35,
+      "goals": [
+        "Đọc đúng âm ph “phờ”, qu “quờ” và tiếng có ph, qu",
+        "Làm được các phép cộng trong 5",
+        "Viết được chữ a: nét cong kín và nét móc ngược"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Âm ph, qu",
+          "steps": [
+            "Mẹ giơ thẻ ph, đọc “phờ”, con đọc theo; đánh vần “phờ – ô – phô – sắc – phố”, “phờ – a – pha – huyền – phà”.",
+            "Mẹ giơ thẻ qu, đọc “quờ”, con đọc theo; đánh vần “quờ – a – qua – hỏi – quả”, “quờ – ê – quê”.",
+            "Con đọc trơn: phố, phà, phở, pha, qua, quà, quả, quê; rồi đọc từ: phố cổ, phở bò, quà quê, quả khế.",
+            "Con đọc câu: “Xe ô tô qua phà.”, “Bà cho bé quà quê.”"
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Phép cộng trong 5",
+          "steps": [
+            "Ôn: con dùng xe đồ chơi làm lại 2 + 1 = 3 và 2 + 2 = 4.",
+            "Mẹ giơ 4 ngón tay rồi thêm 1 ngón: “4 thêm 1 là mấy?”; con làm theo và nói 4 + 1 = 5, 3 + 2 = 5, 2 + 3 = 5, 1 + 4 = 5.",
+            "Mẹ viết 4 phép tính: 3 + 1, 2 + 3, 1 + 2, 4 + 1; con tính bằng que tính rồi viết kết quả.",
+            "Mẹ hỏi miệng: “Con có 2 xe, bố cho thêm 3 xe, con có tất cả mấy xe?”; con nói phép tính."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Chữ a",
+          "steps": [
+            "Nhắc tư thế ngồi; con viết lại 3 chữ o.",
+            "Mẹ viết mẫu chữ a: nét cong kín như chữ o, rồi nét móc ngược sát bên phải, cao 2 ô li.",
+            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ a; mẹ nhắc nét móc ngược phải chạm vào nét cong."
+          ]
+        }
+      ],
+      "materials": [
+        "Thẻ chữ ph, qu và thẻ tiếng",
+        "5 que tính, 5 xe đồ chơi hoặc nắp chai",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu"
+      ],
+      "game": {
+        "name": "Phà chở quả",
+        "theme": "ve",
+        "minutes": 5,
+        "how": "Mẹ vẽ một chiếc phà to trên giấy. Mẹ nói: “2 quả nho thêm 1 quả khế”, con vẽ đủ số quả lên phà rồi nói phép cộng 2 + 1 = 3; chơi 3 lượt với các phép cộng trong 5. Cuối trò, mẹ viết cạnh tranh các tiếng phà, quả, phố, quê để con đọc rồi tô màu chiếc phà."
+      },
+      "reviewItems": [
+        { "id": "t05b4-tv", "subject": "tieng-viet", "text": "Đọc ph “phờ”, qu “quờ”; đọc trơn: phố, phà, quả, quê, quà quê" },
+        { "id": "t05b4-toan", "subject": "toan", "text": "Tính bằng ngón tay: 4 + 1, 3 + 2, 2 + 3 rồi đọc cả phép tính" },
+        { "id": "t05b4-viet", "subject": "viet", "text": "Viết 5 chữ a, nét móc ngược chạm sát nét cong kín" }
+      ]
+    },
+    {
+      "id": "t05b5",
+      "week": 5,
+      "session": 5,
+      "title": "Ôn tập tuần 5: g, gh, ch, nh, th, kh, ph, qu · Tách – gộp, cộng trong 5 · Chữ o, ô, ơ, a",
+      "minutes": 35,
+      "goals": [
+        "Đọc trôi chảy 8 âm g, gh, ch, nh, th, kh, ph, qu và tiếng, từ, câu ngắn",
+        "Tách – gộp nhanh trong 10; cộng đúng trong 5",
+        "Viết đúng 4 chữ o, ô, ơ, a trên vở ô li"
+      ],
+      "parts": [
+        {
+          "subject": "tieng-viet",
+          "minutes": 12,
+          "content": "Ôn g, gh, ch, nh, th, kh, ph, qu",
+          "steps": [
+            "Mẹ xáo 8 thẻ âm g, gh, ch, nh, th, kh, ph, qu; con rút từng thẻ và đọc đúng âm.",
+            "Con đọc trơn 10 tiếng mẹ chỉ bất kì: gà, ghế, chú, nhà, thỏ, khỉ, phố, quả, chợ, ghi.",
+            "Con đọc 2 câu: “Chú chở bé qua phố.”, “Nhà bà có gà, có khế.”",
+            "Mẹ hỏi: “Khi nào viết gh?”; con trả lời: khi đi với e, ê, i."
+          ]
+        },
+        {
+          "subject": "toan",
+          "minutes": 10,
+          "content": "Ôn tách – gộp trong 10, cộng trong 5",
+          "steps": [
+            "Mẹ nói một số từ 6 đến 10, con tách bằng nắp chai theo 2 cách và nói “… gồm … và …”.",
+            "Mẹ vẽ 3 sơ đồ tách – gộp của 8, 9, 10 còn thiếu một số, con điền số còn thiếu.",
+            "Kiểm tra vui: con làm 5 phép cộng 1 + 3, 2 + 2, 3 + 2, 4 + 1, 1 + 1; mỗi phép đúng mẹ vẽ một ngôi sao."
+          ]
+        },
+        {
+          "subject": "viet",
+          "minutes": 8,
+          "content": "Ôn chữ o, ô, ơ, a",
+          "steps": [
+            "Nhắc tư thế ngồi, cách cầm bút; con chỉ lại dòng kẻ và đếm 2 ô li.",
+            "Con viết mỗi chữ o, ô, ơ, a 3 lần trên vở ô li.",
+            "Mẹ và con cùng khoanh chữ đẹp nhất ở mỗi dòng; chữ nào chưa tròn con viết lại 2 lần."
+          ]
+        }
+      ],
+      "materials": [
+        "8 thẻ âm ghép và 10 thẻ tiếng",
+        "10 nắp chai",
+        "Vở ô li, bút chì",
+        "1 xe ô tô đồ chơi",
+        "Giấy trắng, bút màu để vẽ đường đua"
+      ],
+      "game": {
+        "name": "Giải đua lấy cúp",
+        "theme": "o-to",
+        "minutes": 5,
+        "how": "Mẹ vẽ một đường đua có 3 trạm: trạm đọc (đọc 3 thẻ tiếng), trạm tính (1 phép cộng trong 5 và 1 câu tách – gộp), trạm viết (viết 1 chữ mẹ đọc: o, ô, ơ hoặc a). Con lái xe qua từng trạm, làm đúng thì đi tiếp, chưa đúng thì mẹ gợi ý rồi làm lại. Xe về đích, mẹ vẽ tặng con một chiếc cúp."
+      },
+      "reviewItems": [
+        { "id": "t05b5-tv", "subject": "tieng-viet", "text": "Rút 5 thẻ bất kì trong 8 thẻ g, gh, ch, nh, th, kh, ph, qu và đọc đúng âm" },
+        { "id": "t05b5-toan", "subject": "toan", "text": "Nói các cặp số gộp lại thành 10; tính 3 + 2 và 4 + 1" },
+        { "id": "t05b5-viet", "subject": "viet", "text": "Viết mỗi chữ o, ô, ơ, a 2 lần, đúng độ cao 2 ô li" }
+      ]
+    }
+  ]
+}
