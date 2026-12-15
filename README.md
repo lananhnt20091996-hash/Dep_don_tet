@@ -90,31 +90,43 @@ Mở `src/data/curriculum/tuan-XX.json`. Mỗi buổi có dạng:
 
 ```json
 {
-  "id": "t01b1",
+  "id": "t01b2",
   "week": 1,
-  "session": 1,
-  "title": "Âm a · Đếm 1–3 · Tư thế ngồi và cầm bút",
+  "session": 2,
+  "title": "Rà phụ âm b–m · Số liền trước, liền sau · Nét móc ngược",
   "minutes": 35,
-  "goals": ["Nhận ra và đọc đúng âm a"],
+  "goals": ["Đọc đúng âm của 9 phụ âm"],
   "parts": [
-    { "subject": "tieng-viet", "minutes": 12, "content": "Âm a", "steps": ["Bước 1…", "Bước 2…"] },
-    { "subject": "toan", "minutes": 10, "content": "Đếm 1–3", "steps": ["…", "…"] },
-    { "subject": "viet", "minutes": 8, "content": "Cầm bút", "steps": ["…", "…"] }
+    { "subject": "tieng-viet", "minutes": 10, "content": "Rà nhanh 9 phụ âm",
+      "skipIf": "Con đọc đúng âm cả 9 thẻ, mỗi thẻ dưới 3 giây.",
+      "steps": ["Bước 1…", "Bước 2…"],
+      "passWhen": "Đọc đúng ít nhất 8/9 thẻ.",
+      "watch": "Con đọc tên chữ “bê, xê” → mẹ nói lại theo âm “bờ, cờ”." },
+    { "subject": "toan", "minutes": 8, "content": "…", "skipIf": "…", "steps": ["…", "…"], "passWhen": "…" },
+    { "subject": "viet", "minutes": 12, "content": "Nét móc ngược", "skipIf": "…", "steps": ["…", "…"], "passWhen": "…", "watch": "…" }
   ],
-  "materials": ["Thẻ chữ a", "3 xe ô tô đồ chơi"],
-  "game": { "name": "Bãi đỗ xe số", "theme": "o-to", "minutes": 5, "how": "Cách chơi…" },
+  "materials": ["Thẻ chữ", "Xe ô tô đồ chơi", "Vở ô li, bút chì"],
+  "game": { "name": "Tên trò", "theme": "o-to", "minutes": 5, "how": "Cách chơi…" },
   "reviewItems": [
-    { "id": "t01b1-tv", "subject": "tieng-viet", "text": "Việc ôn 2–3 phút" },
-    { "id": "t01b1-toan", "subject": "toan", "text": "…" },
-    { "id": "t01b1-viet", "subject": "viet", "text": "…" }
+    { "id": "t01b2-tv", "subject": "tieng-viet", "text": "Việc ôn 2–3 phút" },
+    { "id": "t01b2-toan", "subject": "toan", "text": "…" },
+    { "id": "t01b2-viet", "subject": "viet", "text": "…" }
   ]
 }
 ```
 
+Bộ giáo án hiện tại soạn cho bé **đã thuộc mặt chữ, nhận biết số, đếm được, ghép được vài từ nhưng chưa viết được chữ viết thường** (toàn viết chữ in hoa): tuần 1 rà nhanh tìm chỗ hổng, sau đó học dấu thanh, âm ghép, vần, đọc câu; Toán đi từ so sánh, tách – gộp tới cộng trừ; **Tập viết là phần dài nhất mỗi buổi** (13 nét cơ bản → chữ thường theo nhóm nét → nối chữ, dấu thanh → tiếng, từ, tên con, câu).
+
+Ba trường giúp mẹ theo sát và bỏ bước thừa:
+- `skipIf` – phép **thử nhanh** khoảng 1 phút trước khi dạy. Con làm được ngay thì mẹ bấm “bỏ qua phần này” (app ẩn các bước và chấm “Tốt” cho môn đó). Buổi 5 (ôn tập) không có.
+- `passWhen` – dấu hiệu **“Đạt khi”** để mẹ chấm Tốt / Cần ôn.
+- `watch` – lỗi hay gặp và cách sửa (**“Mẹ để ý”**), luôn có ở phần Viết.
+
 Quy tắc cần giữ (chạy `npm test` sẽ báo nếu sai):
 - **Không đổi `id`** của buổi và của `reviewItems` (app dùng để nhớ buổi đã học, mục cần ôn).
 - `minutes` = tổng phút của 3 phần + trò chơi, nằm trong 30–40.
-- `parts` đủ 3 môn theo thứ tự `tieng-viet`, `toan`, `viet`; mỗi phần ít nhất 2 bước.
+- `parts` đủ 3 môn theo thứ tự `tieng-viet`, `toan`, `viet`; mỗi phần ít nhất 2 bước, có `passWhen`; buổi 1–4 có thêm `skipIf` (phần Viết có thêm `watch`).
+- Tiếng/từ cho con đọc, viết chỉ dùng âm, dấu, vần đã dạy tới buổi đó.
 - `game.theme` là `"o-to"` hoặc `"ve"`; mỗi tuần có cả hai.
 - `reviewItems[].text` là việc sẽ hiện ở buổi sau khi mẹ chấm môn đó “Cần ôn”.
 

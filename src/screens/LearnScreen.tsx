@@ -55,7 +55,7 @@ function Roadmap({ child }: { child: Child }) {
           {progress.needReview > 0 && <span className="chip warn">{progress.needReview} mục cần ôn</span>}
         </div>
         <div className="progress mt" role="progressbar" aria-valuenow={progress.percent} aria-valuemin={0} aria-valuemax={100}><div style={{ width: `${progress.percent}%` }} /></div>
-        <p className="muted small mt">Mỗi tuần 5 buổi, mỗi buổi 30–40 phút: Tiếng Việt, Toán, Viết. Dạy chữ theo âm (“bờ”, “cờ”). Con chưa thuộc thì cứ học chậm lại – không cần đúng tiến độ.</p>
+        <p className="muted small mt">Soạn theo sức của con hiện giờ: đã thuộc mặt chữ, số, biết đếm → học đánh vần, tính và <b>tập viết chữ thường</b> (trọng tâm). Mỗi tuần 5 buổi, 30–40 phút. Phần nào con làm được ngay ở “Thử nhanh” thì mẹ bỏ qua; chưa thuộc thì học chậm lại.</p>
       </div>
 
       {next ? (

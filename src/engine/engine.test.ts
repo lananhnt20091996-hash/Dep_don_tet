@@ -289,8 +289,17 @@ describe('lộ trình học và chọn bài ôn', () => {
       expect(['o-to', 've'], s.id).toContain(s.game.theme);
       expect(s.goals.length, s.id).toBeGreaterThan(0);
       expect(s.materials.length, s.id).toBeGreaterThan(0);
-      for (const p of s.parts) expect(p.steps.length, s.id).toBeGreaterThanOrEqual(2);
+      for (const p of s.parts) {
+        expect(p.steps.length, s.id).toBeGreaterThanOrEqual(2);
+        // Mẹ theo sát: phần nào cũng có dấu hiệu “đạt”; buổi dạy mới có phép thử nhanh để bỏ qua nếu con đã biết.
+        expect(p.passWhen?.trim(), `${s.id} ${p.subject} thiếu passWhen`).toBeTruthy();
+        if (s.session < 5) expect(p.skipIf?.trim(), `${s.id} ${p.subject} thiếu skipIf`).toBeTruthy();
+      }
+      if (s.session < 5) expect(s.parts[2].watch?.trim(), `${s.id} phần viết thiếu watch`).toBeTruthy();
+      // Tập viết là trọng tâm: không ngắn hơn hai phần kia.
+      expect(s.parts[2].minutes, s.id).toBeGreaterThanOrEqual(Math.max(s.parts[0].minutes, s.parts[1].minutes));
     }
+    expect(new Set(sessions.map((s) => s.game.name)).size, 'tên trò chơi không trùng nhau').toBe(60);
     for (let w = 1; w <= 12; w++) {
       const themes = new Set(sessions.filter((s) => s.week === w).map((s) => s.game.theme));
       expect(themes.size, `tuần ${w} cần cả trò ô tô và trò vẽ`).toBe(2);

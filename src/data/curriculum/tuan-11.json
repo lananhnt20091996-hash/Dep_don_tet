@@ -1,84 +1,92 @@
 {
   "week": 11,
-  "title": "Đọc từ, đọc câu · Đo độ dài · Viết số và tiếng ngắn",
+  "title": "Đọc câu, đoạn · Bài toán có lời · Viết câu",
   "focus": {
-    "tiengViet": "Đọc trơn từ 2 tiếng, câu 3–6 tiếng, 2 câu liền và trả lời câu hỏi",
-    "toan": "Dài hơn – ngắn hơn; đo bằng gang tay, que tính; làm quen xăng-ti-mét",
-    "viet": "Viết số 0–9; viết tiếng ba, cá, bé, mẹ"
+    "tiengViet": "Đọc trơn câu 5–6 tiếng, 2 câu liền, đoạn 3 câu về xe và gia đình; nhận ra dấu chấm, chữ hoa đầu câu",
+    "toan": "Bài toán có lời “thêm”, “bớt”; con tự đặt đề toán; quy luật dãy hình, dãy số",
+    "viet": "Chép câu 6 tiếng, viết lời đề dưới tranh, chép 2 câu liền, viết thiệp “Con yêu mẹ.”"
   },
   "sessions": [
     {
       "id": "t11b1",
       "week": 11,
       "session": 1,
-      "title": "Đọc từ 2 tiếng · Dài hơn, ngắn hơn · Viết số 0–4",
+      "title": "Đọc câu 5–6 tiếng · Bài toán “thêm” · Chép câu 6 tiếng",
       "minutes": 36,
       "goals": [
-        "Đọc trơn, đọc liền mạch các từ 2 tiếng về xe, gia đình, vẽ tranh",
-        "So sánh trực tiếp 2 vật: dài hơn, ngắn hơn",
-        "Viết được các số 0, 1, 2, 3, 4"
+        "Đọc trơn được câu 5–6 tiếng, không ngắt rời từng tiếng.",
+        "Nghe bài toán “thêm”, chọn đúng phép cộng và nêu kết quả.",
+        "Chép đúng câu “Bố lái xe chở cả nhà.”"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Đọc từ 2 tiếng",
+          "minutes": 10,
+          "content": "Đọc câu 5–6 tiếng",
+          "skipIf": "Mẹ viết 2 câu: “Trí vẽ xe tải màu đỏ.”, “Xe đua chạy nhanh trên đường.”; con đọc trơn cả 2 câu, mỗi câu một hơi, sai không quá 1 tiếng.",
           "steps": [
-            "Mẹ đưa thẻ “bánh xe”, che tiếng sau cho con đọc tiếng đầu, mở ra đọc tiếng sau, rồi đọc liền cả từ.",
-            "Con đọc nhóm từ về xe: xe tải, ô tô, lái xe, kính xe, thùng xe, rửa xe.",
-            "Con đọc nhóm từ về gia đình: gia đình, ông bà, bố mẹ, anh em, cả nhà.",
-            "Con đọc nhóm từ về vẽ: vẽ tranh, tô màu, màu xanh, màu vàng, hình tròn."
-          ]
+            "Mẹ viết to câu “Bố lái xe chở cả nhà.”; con chỉ tay đọc từng tiếng, tiếng nào vướng thì đánh vần, rồi đọc lại liền một hơi cả câu.",
+            "Làm tương tự với 3 câu: “Trí vẽ xe tải màu đỏ.”, “Mẹ mua cho con bút màu.”, “Em trai cười khi mẹ về.”",
+            "Mẹ che câu, hỏi lại: Ai lái xe? Trí vẽ gì? Mẹ mua gì? Con trả lời rồi mở câu ra tự kiểm tra.",
+            "Con chọn câu thích nhất, đọc to cho cả nhà nghe như người đọc tin trên ti vi; rồi thử thêm câu “Xe đua chạy nhanh trên đường.”"
+          ],
+          "passWhen": "Đọc trơn đúng ít nhất 3/5 câu, mỗi câu sai không quá 1 tiếng, trả lời được 2 câu hỏi.",
+          "watch": "Con đọc rời từng tiếng như đếm → mẹ đọc mẫu, lướt ngón tay dưới cả câu, cho con đọc đuổi theo ngón tay mẹ."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Dài hơn – ngắn hơn",
+          "minutes": 8,
+          "content": "Bài toán “thêm”: chọn phép tính",
+          "skipIf": "Mẹ đọc: bãi xe có 5 ô tô, thêm 3 ô tô chạy vào, hỏi có tất cả mấy ô tô; con nói ngay phép tính 5 + 3 = 8, không cần xếp xe.",
           "steps": [
-            "Mẹ đặt 2 bút chì sát nhau, một đầu bằng nhau, con chỉ bút nào dài hơn, bút nào ngắn hơn.",
-            "Con so 2 xe đồ chơi rồi nói đủ câu: “Xe tải dài hơn xe con.”",
-            "Con xếp 3 đồ vật theo thứ tự từ ngắn đến dài, chỉ vật dài nhất và vật ngắn nhất."
-          ]
+            "Mẹ xếp 4 xe vào bãi và kể: bãi xe có 4 ô tô, thêm 2 ô tô chạy vào. Con đẩy thêm 2 xe, đếm tất cả rồi nói: thêm là cộng, 4 + 2 = 6.",
+            "Mẹ đọc 2 bài toán khác (3 xe thêm 4 xe; 6 bút màu, mẹ cho thêm 2 bút); con nhắc lại đề bằng lời của con, viết phép tính và kết quả.",
+            "Mẹ hỏi lại câu hỏi của đề: có tất cả mấy ô tô? Con tập trả lời đủ ý “Có tất cả 7 ô tô”, không chỉ nói một con số."
+          ],
+          "passWhen": "Nêu đúng phép cộng và kết quả cho ít nhất 2/3 bài toán, trả lời thành câu đủ ý."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Viết số 0, 1, 2, 3, 4",
+          "minutes": 13,
+          "content": "Chép câu 6 tiếng “Bố lái xe chở cả nhà.”",
+          "skipIf": "Mẹ viết mẫu “Bố lái xe chở cả nhà.” (B chấm mờ sẵn trong vở), con chép 1 lần: đủ 6 tiếng tách rời, đủ 5 dấu thanh, có dấu chấm cuối câu.",
           "steps": [
-            "Mẹ viết mẫu từng số 0, 1, 2, 3, 4 trên vở ô li, vừa viết vừa nói hướng đi của bút.",
-            "Con tô theo mẫu mỗi số 2 lần.",
-            "Con tự viết mỗi số 3 lần, mẹ nhắc ngồi thẳng lưng."
-          ]
+            "Khởi động 1 phút: con viết lại l, h, ơ, a mỗi chữ một lần; nhắc l, h cao 5 ô li có nét khuyết trên, ơ, a cao 2 ô li.",
+            "Mẹ viết câu mẫu cỡ to; con đọc, đếm 6 tiếng, tô ngón tay theo từng tiếng và nói dấu của tiếng đó (sắc, sắc, không dấu, hỏi, hỏi, huyền).",
+            "Mẹ viết nét chấm mờ 3 tiếng đầu “Bố lái xe”; con tô rồi tự viết tiếp “chở cả nhà.” ngay sau đó, các tiếng cách nhau một chữ o.",
+            "Con tự chép cả câu 1 dòng (B tô theo nét chấm mờ); nếu hết dòng thì xuống dòng, không viết tràn ra lề. Con khoanh tiếng đẹp nhất."
+          ],
+          "passWhen": "Chép đủ 6 tiếng, sai không quá 1 lỗi (sót dấu hoặc sót chữ), các tiếng tách rời, có dấu chấm.",
+          "watch": "Con chép sót tiếng ở giữa câu → mẹ cho con đặt ngón tay trái dưới tiếng đang chép trên mẫu, chép xong tiếng nào mới dời ngón tay."
         }
       ],
       "materials": [
-        "Thẻ từ 2 tiếng",
-        "10 thẻ tiếng rời để ghép từ",
-        "2 bút chì dài ngắn khác nhau",
-        "3 xe ô tô đồ chơi dài ngắn khác nhau",
+        "5 băng giấy viết sẵn 5 câu",
+        "6–8 xe đồ chơi",
+        "6 mảnh giấy nhỏ để viết 6 tiếng của một câu",
         "Vở ô li, bút chì"
       ],
       "game": {
-        "name": "Nối toa thành từ",
+        "name": "Đoàn xe xếp câu",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Mỗi thẻ tiếng là một toa xe: bánh, xe, gia, đình, vẽ, tranh, tô, màu, ông, bà. Con nối 2 toa thành một từ đúng rồi đọc to; ghép xong, con xếp các toa thành 2 đoàn xe và nói đoàn nào dài hơn, đoàn nào ngắn hơn."
+        "how": "Mẹ viết 6 tiếng của câu “Bố lái xe chở cả nhà.” lên 6 mảnh giấy, gài mỗi mảnh lên một xe đồ chơi rồi xáo lên. Con xếp đoàn xe đúng thứ tự thành câu và đọc to; chơi lại với câu “Trí vẽ xe tải màu đỏ.”"
       },
       "reviewItems": [
         {
           "id": "t11b1-tv",
           "subject": "tieng-viet",
-          "text": "Đọc 6 từ: bánh xe, lái xe, gia đình, ông bà, vẽ tranh, tô màu"
+          "text": "Con đọc trơn 3 câu: “Bố lái xe chở cả nhà.”, “Trí vẽ xe tải màu đỏ.”, “Mẹ mua cho con bút màu.”, mỗi câu đọc liền một hơi."
         },
         {
           "id": "t11b1-toan",
           "subject": "toan",
-          "text": "So 2 đồ vật, nói vật nào dài hơn, vật nào ngắn hơn"
+          "text": "Mẹ đọc 1 bài toán có thêm (ví dụ: bãi có 5 xe, thêm 2 xe chạy vào); con nói phép tính, kết quả và trả lời thành câu đủ ý."
         },
         {
           "id": "t11b1-viet",
           "subject": "viet",
-          "text": "Viết các số 0, 1, 2, 3, 4 mỗi số 2 lần"
+          "text": "Con chép lại câu “Bố lái xe chở cả nhà.” 1 dòng (B tô theo nét chấm mờ), đủ 6 tiếng và 5 dấu thanh."
         }
       ]
     },
@@ -86,74 +94,82 @@
       "id": "t11b2",
       "week": 11,
       "session": 2,
-      "title": "Đọc câu 3–4 tiếng · Đo bằng gang tay · Viết số 5–9",
+      "title": "Đọc 2 câu liền · Bài toán “bớt” · Viết lời đề “Xe của con.”",
       "minutes": 36,
       "goals": [
-        "Đọc trơn câu 3–4 tiếng và trả lời được câu hỏi về câu vừa đọc",
-        "Biết đo độ dài bằng gang tay",
-        "Viết được các số 5, 6, 7, 8, 9"
+        "Đọc trơn 2 câu liền, biết nghỉ hơi ở dấu chấm và trả lời 1 câu hỏi.",
+        "Nghe bài toán “bớt”, chọn đúng phép trừ và nêu kết quả.",
+        "Viết được lời đề “Xe của con.” dưới tranh con vẽ."
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Đọc câu 3–4 tiếng",
+          "minutes": 10,
+          "content": "Đọc 2 câu liền, trả lời 1 câu hỏi",
+          "skipIf": "Mẹ viết: “Bố mua cho Trí xe ô tô mới. Xe màu đỏ, có bốn bánh.”; con đọc trơn cả 2 câu, nghỉ hơi ở dấu chấm và trả lời đúng xe màu gì.",
           "steps": [
-            "Mẹ chỉ từng tiếng trong câu “Bé lái xe.”, con đọc chậm từng tiếng rồi đọc liền cả câu.",
-            "Con đọc các câu 3 tiếng: “Bố rửa xe.”, “Mẹ vẽ tranh.”, “Ông đọc báo.”",
-            "Con đọc các câu 4 tiếng: “Xe đi qua cầu.”, “Bé tô màu xanh.”, “Cả nhà đi chơi.”",
-            "Mẹ hỏi: “Ai rửa xe?”, “Bé tô màu gì?”, con trả lời theo câu vừa đọc."
-          ]
+            "Con đọc: “Bố mua cho Trí xe ô tô mới. Xe màu đỏ, có bốn bánh.” Mẹ chỉ dấu chấm: đến đây nghỉ một hơi rồi đọc tiếp. Mẹ hỏi: Xe của Trí màu gì?",
+            "Con đọc: “Mẹ đi chợ mua cá. Em trai ở nhà chơi với bố.” Mẹ hỏi: Ai đi chợ? Em trai chơi với ai?",
+            "Con đọc: “Trí vẽ tranh tặng bà. Bà khen tranh có nhiều màu.” Mẹ hỏi: Trí tặng tranh cho ai? Con chỉ vào câu có lời đáp.",
+            "Đổi vai: con chọn 1 trong 3 cặp câu, tự nghĩ 1 câu hỏi để hỏi mẹ; mẹ cố ý trả lời sai một lần cho con sửa."
+          ],
+          "passWhen": "Đọc trơn ít nhất 2/3 cặp câu, có nghỉ hơi ở dấu chấm và trả lời đúng câu hỏi của 2 cặp.",
+          "watch": "Con đọc đúng nhưng không nhớ nội dung → mẹ cho đọc lại từng câu, hết mỗi câu hỏi ngay câu đó nói về ai rồi mới đọc tiếp."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Đo bằng gang tay",
+          "minutes": 8,
+          "content": "Bài toán “bớt”: chọn phép tính",
+          "skipIf": "Mẹ đọc: bến có 8 xe, 3 xe chạy đi, hỏi còn lại mấy xe; con nói ngay phép tính 8 − 3 = 5, không cần xếp xe.",
           "steps": [
-            "Mẹ làm mẫu đo cạnh bàn: căng gang tay, đặt các gang nối tiếp nhau và đếm.",
-            "Con tự đo cạnh bàn, cạnh ghế bằng gang tay của con và nói đủ câu, ví dụ: “Bàn dài 6 gang tay.”",
-            "Mẹ đo lại cạnh bàn bằng gang tay mẹ, cùng con nhận ra gang tay mẹ dài hơn nên đếm được ít gang hơn."
-          ]
+            "Mẹ xếp 7 xe ở bến và kể: bến có 7 xe, 2 xe chạy đi. Con đẩy 2 xe ra, đếm số xe còn lại rồi nói: bớt là trừ, 7 − 2 = 5.",
+            "Mẹ đọc 2 bài toán khác (9 xe, 4 xe chạy đi; con có 6 bút màu, cho em trai 1 bút); con nhắc lại đề, viết phép tính và kết quả.",
+            "Mẹ đọc xen 1 bài thêm, 1 bài bớt; con xếp hai ngón tay thành dấu cộng hoặc giơ một ngón nằm ngang làm dấu trừ trước khi tính, rồi trả lời thành câu."
+          ],
+          "passWhen": "Nêu đúng phép trừ và kết quả cho ít nhất 2/3 bài toán bớt, phân biệt được bài thêm với bài bớt."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Viết số 5, 6, 7, 8, 9",
+          "minutes": 13,
+          "content": "Viết lời đề dưới tranh con vẽ: “Xe của con.”",
+          "skipIf": "Mẹ chấm mờ sẵn chữ X dưới một tranh con đã vẽ; con tự viết “Xe của con.” không nhìn mẫu: đủ 3 tiếng, dấu hỏi đặt trên u, có dấu chấm.",
           "steps": [
-            "Mẹ viết mẫu từng số 5, 6, 7, 8, 9 trên vở ô li, vừa viết vừa nói hướng đi của bút.",
-            "Con ngồi thẳng lưng, tô theo mẫu mỗi số 2 lần rồi tự viết mỗi số 3 lần.",
-            "Con viết lại dãy số từ 0 đến 9 một lần và đọc to."
-          ]
+            "Khởi động 1 phút: con viết lại c, u, a, o, n mỗi chữ một lần cao 2 ô li; nhắc c là nét cong hở phải, a là nét cong kín và nét móc ngược.",
+            "Con vẽ nhanh một chiếc xe (3 phút) hoặc lấy tranh xe đã vẽ. Mẹ kẻ 2 dòng ô li dưới tranh (hoặc dán một mảnh vở ô li) và chấm mờ chữ X.",
+            "Mẹ viết mẫu “Xe của con.” ra giấy; con đọc, tô ngón tay theo từng tiếng và nói: dấu hỏi nằm trên u, cuối câu có dấu chấm.",
+            "Con tô X rồi viết tiếp lời đề vào dòng dưới tranh; viết thêm 1 lần vào vở và khoanh tiếng đẹp nhất. Mẹ treo tranh lên tường."
+          ],
+          "passWhen": "Viết đủ 3 tiếng “Xe của con.” dưới tranh, chữ thường đúng nét, dấu hỏi trên u, có dấu chấm.",
+          "watch": "Con viết lời đề bằng chữ in hoa cho giống biển hiệu → mẹ nhắc lời đề viết chữ thường, chỉ X là chữ hoa, cho con tô lại mẫu 1 lần."
         }
       ],
       "materials": [
-        "Thẻ câu 3–4 tiếng",
-        "3 tranh nhỏ mẹ vẽ đơn giản",
-        "Bút màu",
-        "Bàn, ghế để đo",
+        "3 băng giấy viết sẵn 3 cặp câu",
+        "9–10 xe đồ chơi, vài cây bút màu",
+        "Giấy vẽ, bút màu, băng dính",
         "Vở ô li, bút chì"
       ],
       "game": {
-        "name": "Tranh nào câu nấy",
+        "name": "Phòng tranh xe có lời đề",
         "theme": "ve",
         "minutes": 5,
-        "how": "Mẹ vẽ nhanh 3 tranh: bé lái xe, xe qua cầu, mẹ vẽ tranh. Con đọc 3 thẻ câu “Bé lái xe.”, “Xe đi qua cầu.”, “Mẹ vẽ tranh.”, đặt mỗi thẻ dưới đúng tranh rồi tô màu tranh con thích nhất."
+        "how": "Con vẽ thêm 2 chiếc xe vào 2 mảnh giấy nhỏ. Dưới mỗi tranh, con viết một lời đề ngắn do con chọn: “Xe tải.”, “Xe đua.” hoặc “Xe của bố.” (chữ hoa mẹ chấm mờ). Xếp các tranh thành phòng tranh, con làm người giới thiệu, đọc lời đề cho mẹ nghe."
       },
       "reviewItems": [
         {
           "id": "t11b2-tv",
           "subject": "tieng-viet",
-          "text": "Đọc 4 câu: “Bé lái xe. Bố rửa xe. Xe đi qua cầu. Cả nhà đi chơi.”"
+          "text": "Con đọc 2 câu liền: “Mẹ đi chợ mua cá. Em trai ở nhà chơi với bố.” rồi trả lời: Ai đi chợ? Em trai chơi với ai?"
         },
         {
           "id": "t11b2-toan",
           "subject": "toan",
-          "text": "Đo cạnh bàn bằng gang tay và nói bàn dài mấy gang tay"
+          "text": "Mẹ đọc 1 bài toán có bớt (ví dụ: bến có 9 xe, 3 xe chạy đi); con nói phép tính, kết quả và trả lời thành câu đủ ý."
         },
         {
           "id": "t11b2-viet",
           "subject": "viet",
-          "text": "Viết các số 5, 6, 7, 8, 9 mỗi số 2 lần"
+          "text": "Con viết lời đề “Xe của con.” 2 lần vào vở ô li (X tô theo nét chấm mờ), dấu hỏi đặt trên u, có dấu chấm cuối câu."
         }
       ]
     },
@@ -161,74 +177,83 @@
       "id": "t11b3",
       "week": 11,
       "session": 3,
-      "title": "Đọc câu 5–6 tiếng · Đo bằng que tính · Viết tiếng ba, cá",
+      "title": "Đọc đoạn 3 câu về xe · Tự đặt đề toán · Chép 2 câu liền",
       "minutes": 36,
       "goals": [
-        "Đọc trơn câu 5–6 tiếng, biết đọc theo cụm rồi đọc liền cả câu",
-        "Biết đo độ dài bằng que tính: đặt nối tiếp, không hở, không chồng",
-        "Viết được tiếng ba, cá"
+        "Đọc trơn đoạn 3 câu về xe tải và trả lời câu hỏi.",
+        "Tự đặt được đề toán đủ ý từ xe đồ chơi hoặc tranh.",
+        "Chép đúng 2 câu liền “Bé vẽ xe. Xe màu đỏ.”"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Đọc câu 5–6 tiếng",
+          "minutes": 10,
+          "content": "Đọc đoạn 3 câu chủ đề xe",
+          "skipIf": "Mẹ đưa đoạn 3 câu về xe tải chở cát (ở bước 1), con tự đọc trơn cả đoạn, sai không quá 2 tiếng và trả lời đúng: xe chở gì, xe đổ cát ở đâu.",
           "steps": [
-            "Khởi động: con đọc lại 2 câu ngắn “Bé lái xe.”, “Bé tô màu xanh.”",
-            "Mẹ đưa câu “Bố lái xe chở cả nhà.”, con đọc từng cụm “Bố lái xe” – “chở cả nhà” rồi đọc liền cả câu.",
-            "Con đọc tiếp: “Bé vẽ xe tải màu đỏ.”, “Xe màu xanh đi qua cầu.”, “Bà mua kem cho bé.”",
-            "Mẹ hỏi: “Ai lái xe?”, “Xe tải màu gì?”, con trả lời tròn câu."
-          ]
+            "Mẹ viết sẵn đoạn: “Xe tải màu vàng chở cát. Xe chạy qua cầu, đi trên đường lớn. Đến nơi, xe đổ cát xuống sân.” Con đọc thầm bằng mắt một lượt.",
+            "Con chỉ tay đọc to từng câu; tiếng nào vướng thì đánh vần (ví dụ “xờ – uông – xuông – sắc – xuống”). Đọc lại cả đoạn, nghỉ hơi ở 3 dấu chấm.",
+            "Mẹ hỏi: Xe tải màu gì? Xe chở gì? Xe đi qua đâu? Con trả lời rồi lấy xe đồ chơi diễn lại đường đi của xe tải.",
+            "Mẹ và con đọc nối tiếp: mẹ một câu, con một câu, rồi đổi lượt. Lần cuối con tự đọc cả đoạn."
+          ],
+          "passWhen": "Đọc trơn cả đoạn 3 câu, sai không quá 2 tiếng, trả lời đúng ít nhất 2/3 câu hỏi.",
+          "watch": "Con đoán tiếng theo chữ đầu (đọc “cầu” thành “cát”) → mẹ che các tiếng khác, chỉ để lộ tiếng đó cho con đánh vần lại rồi đọc cả câu."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Đo bằng que tính",
+          "minutes": 8,
+          "content": "Con tự đặt đề toán từ tranh, xe đồ chơi",
+          "skipIf": "Mẹ xếp 3 xe đỏ và 4 xe xanh; con tự nói được một đề toán đủ 3 ý (có mấy, thêm hoặc bớt mấy, hỏi gì) và nêu đúng phép tính.",
           "steps": [
-            "Mẹ làm mẫu đo quyển vở: đặt các que tính nối tiếp nhau thẳng hàng, không hở, không chồng lên nhau.",
-            "Con đo quyển vở, cạnh bàn bằng que tính và nói đủ câu, ví dụ: “Quyển vở dài 2 que tính.”",
-            "Con đo thêm hộp bút và chiếc khăn, rồi nói vật nào dài hơn."
-          ]
+            "Mẹ làm mẫu với xe đồ chơi: có 3 xe đỏ, thêm 4 xe xanh, hỏi có tất cả mấy xe. Mẹ chỉ rõ 3 ý của đề: có mấy – thêm (hoặc bớt) mấy – hỏi gì.",
+            "Mẹ xếp 5 xe rồi đẩy thêm 2 xe; con nhìn và tự đặt đề toán cho mẹ giải. Tiếp theo mẹ lấy bớt 3 xe, con đặt một đề toán có bớt.",
+            "Con tự xếp xe (hoặc vẽ tranh) ra 1 đề toán của riêng con; mẹ viết lại đề, con viết phép tính và kết quả bên dưới."
+          ],
+          "passWhen": "Tự đặt được ít nhất 2 đề toán đủ 3 ý (1 đề thêm, 1 đề bớt) và nêu đúng phép tính của mỗi đề.",
+          "watch": "Con chỉ nói các số mà quên câu hỏi → mẹ nhắc đề toán phải có câu hỏi ở cuối, gợi ý con bắt đầu câu đó bằng chữ “Hỏi…”."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Viết tiếng ba, cá",
+          "minutes": 13,
+          "content": "Chép 2 câu liền: “Bé vẽ xe. Xe màu đỏ.”",
+          "skipIf": "Mẹ viết mẫu “Bé vẽ xe. Xe màu đỏ.” (B, X chấm mờ sẵn trong vở), con chép 1 lần: đủ 6 tiếng, đủ 2 dấu chấm, câu sau viết cách câu trước một khoảng.",
           "steps": [
-            "Mẹ viết mẫu tiếng “ba”: viết chữ b rồi nối liền sang chữ a.",
-            "Con ngồi đúng tư thế, tô theo mẫu 2 lần rồi tự viết tiếng “ba” 3 lần.",
-            "Mẹ viết mẫu tiếng “cá”, nhắc dấu sắc đặt trên chữ a; con viết 3 lần."
-          ]
+            "Khởi động 1 phút: con viết lại m, a, u, đ, o mỗi chữ một lần; nhắc m có 3 nét móc, đ cao 4 ô li và có nét ngang ngắn.",
+            "Mẹ viết 2 câu mẫu cỡ to; con đọc, khoanh 2 dấu chấm, gạch chân 2 chữ hoa B, X và nói: hết một câu có dấu chấm, câu mới bắt đầu bằng chữ hoa.",
+            "Mẹ viết nét chấm mờ cả 2 câu trên 1 dòng (hoặc 2 dòng nếu chữ con to); con tô, sau dấu chấm thứ nhất cách ra một chữ o rồi tô tiếp chữ X.",
+            "Con tự chép 2 câu vào vở (B, X tô theo nét chấm mờ), chép xong câu nào đọc lại câu đó; khoanh câu con viết đẹp hơn."
+          ],
+          "passWhen": "Chép đủ 6 tiếng của 2 câu, có 2 dấu chấm, câu sau tách khỏi câu trước, sai không quá 1 lỗi dấu thanh.",
+          "watch": "Con quên dấu chấm giữa hai câu, viết liền thành một câu → mẹ cho con đọc lại, vỗ tay một cái ở chỗ hết câu rồi chấm vào đó."
         }
       ],
       "materials": [
-        "Thẻ câu 5–6 tiếng",
-        "10 que tính",
-        "Xe ô tô đồ chơi",
-        "Quyển vở, hộp bút, chiếc khăn để đo",
-        "Vở ô li, bút chì"
+        "Tờ giấy viết sẵn đoạn 3 câu, 3 băng giấy mỗi băng 1 câu",
+        "7–8 xe đồ chơi (có xe tải), vài nắp chai",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu"
       ],
       "game": {
-        "name": "Đường đua que tính",
+        "name": "Xe tải chở cát qua 3 trạm câu",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Con xếp 6 que tính nối nhau làm đường đua, cứ 2 que đặt một thẻ câu: “Ông cho bé xe ô tô.”, “Xe tải chở cát về làng.”, “Bé rửa xe cùng bố.”. Con lái xe đến thẻ nào đọc câu đó; về đích, con nói đường đua dài mấy que tính."
+        "how": "Mẹ viết 3 câu của đoạn xe tải chở cát lên 3 băng giấy, đặt thành 3 trạm trên sàn. Con cho xe tải chở vài nắp chai làm cát, đến trạm nào đọc trơn câu ở trạm đó mới được đi tiếp; đến trạm cuối thì đổ cát xuống và xếp lại 3 băng giấy đúng thứ tự."
       },
       "reviewItems": [
         {
           "id": "t11b3-tv",
           "subject": "tieng-viet",
-          "text": "Đọc 3 câu: “Bố lái xe chở cả nhà. Bé vẽ xe tải màu đỏ. Xe màu xanh đi qua cầu.”"
+          "text": "Con đọc lại đoạn: “Xe tải màu vàng chở cát. Xe chạy qua cầu, đi trên đường lớn. Đến nơi, xe đổ cát xuống sân.” rồi nói xe chở gì, đổ cát ở đâu."
         },
         {
           "id": "t11b3-toan",
           "subject": "toan",
-          "text": "Đo quyển vở bằng que tính và nói dài mấy que tính"
+          "text": "Mẹ xếp 6 xe đồ chơi rồi lấy đi 2 xe; con tự đặt một đề toán đủ 3 ý (có mấy, bớt mấy, hỏi gì) và nêu phép tính."
         },
         {
           "id": "t11b3-viet",
           "subject": "viet",
-          "text": "Viết tiếng ba, cá mỗi tiếng 3 lần"
+          "text": "Con chép 2 câu “Bé vẽ xe. Xe màu đỏ.” 1 lần (B, X tô theo nét chấm mờ), đủ 2 dấu chấm, câu sau cách câu trước một chữ o."
         }
       ]
     },
@@ -236,75 +261,82 @@
       "id": "t11b4",
       "week": 11,
       "session": 4,
-      "title": "Đọc 2 câu liền, trả lời câu hỏi · Làm quen xăng-ti-mét · Viết tiếng bé, mẹ",
-      "minutes": 37,
+      "title": "Đọc đoạn 3 câu về gia đình · Quy luật dãy hình, dãy số · Viết thiệp “Con yêu mẹ.”",
+      "minutes": 36,
       "goals": [
-        "Đọc liền 2 câu, biết ngắt hơi ở dấu chấm và trả lời 1 câu hỏi",
-        "Làm quen thước kẻ và đơn vị xăng-ti-mét, đo được vật ngắn",
-        "Viết được tiếng bé, mẹ"
+        "Đọc trơn đoạn 3 câu về gia đình; chỉ đúng dấu chấm và chữ hoa đầu câu.",
+        "Tìm ra quy luật và xếp tiếp dãy hình, dãy số đếm cách 2.",
+        "Viết được câu “Con yêu mẹ.” vào thiệp tặng mẹ."
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 14,
-          "content": "Đọc 2 câu liền, trả lời 1 câu hỏi",
+          "minutes": 10,
+          "content": "Đọc đoạn 3 câu chủ đề gia đình; nhận ra dấu chấm, chữ hoa đầu câu",
+          "skipIf": "Mẹ đưa đoạn 3 câu về nhà Trí (ở bước 1), con tự đọc trơn cả đoạn, sai không quá 2 tiếng, chỉ đúng 3 dấu chấm và 3 chữ hoa đầu câu.",
           "steps": [
-            "Mẹ nhắc con: gặp dấu chấm thì ngắt hơi rồi mới đọc câu sau.",
-            "Con đọc: “Bố lái xe ô tô. Cả nhà về quê thăm bà.” Mẹ hỏi: “Cả nhà đi đâu?”",
-            "Con đọc: “Bé Trí vẽ xe tải. Xe có thùng to màu xanh.” Mẹ hỏi: “Thùng xe màu gì?”",
-            "Con đọc: “Mẹ mua cho bé xe ô tô. Bé cảm ơn mẹ.” Mẹ hỏi: “Mẹ mua gì cho bé?”"
-          ]
+            "Mẹ viết sẵn đoạn: “Nhà Trí có bốn người. Bố chơi xe với Trí, mẹ nấu ăn ngon. Trí yêu bố mẹ và em trai.” Con chỉ tay đọc từng câu, rồi đọc liền cả đoạn.",
+            "Con lấy bút đỏ khoanh các dấu chấm, bút xanh gạch chân chữ hoa đầu mỗi câu, rồi đếm xem đoạn có mấy câu (3 câu).",
+            "Mẹ hỏi: Nhà Trí có mấy người? Ai nấu ăn ngon? Trí yêu ai? Con trả lời rồi kể thêm một điều có thật về nhà mình.",
+            "Con đọc lại cả đoạn cho bố hoặc em trai nghe, đến mỗi dấu chấm thì nghỉ một hơi."
+          ],
+          "passWhen": "Đọc trơn cả đoạn sai không quá 2 tiếng, chỉ đúng 3 dấu chấm và 3 chữ hoa đầu câu.",
+          "watch": "Con đọc tuột qua dấu chấm không nghỉ → mẹ cho con gõ nhẹ bút xuống bàn một cái ở mỗi dấu chấm rồi mới đọc câu sau."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Làm quen xăng-ti-mét",
+          "minutes": 8,
+          "content": "Quy luật dãy hình, dãy số (đếm cách 2)",
+          "skipIf": "Mẹ xếp nắp chai đỏ – xanh – đỏ – xanh – đỏ và viết dãy 2, 4, 6, …; con xếp đúng 2 nắp tiếp theo và nói đúng 2 số tiếp theo là 8, 10.",
           "steps": [
-            "Mẹ cho con xem thước kẻ, chỉ vạch số 0 rồi các vạch số 1, 2, 3.",
-            "Mẹ nói: “Từ vạch 0 đến vạch 1 dài 1 xăng-ti-mét”, con chỉ 1, 2, 5 xăng-ti-mét trên thước.",
-            "Con đặt vạch 0 trùng một đầu bút chì, đọc số ở đầu kia và nói, ví dụ: “Bút chì dài 12 xăng-ti-mét.”",
-            "Con đo tiếp xe đồ chơi và cục tẩy, mẹ ghi lại kết quả."
-          ]
+            "Mẹ xếp xe (hoặc nắp chai) theo quy luật đỏ – xanh – đỏ – xanh; con đọc to dãy màu rồi xếp tiếp 3 cái. Làm thêm dãy 2 đỏ – 1 xanh – 2 đỏ – 1 xanh.",
+            "Mẹ vẽ dãy hình tròn – vuông – tam giác – tròn – vuông – …; con vẽ tiếp 2 hình và nói vì sao con chọn hình đó.",
+            "Xếp 10 xe thành hàng, con chạm xe thứ 2, thứ 4… (bỏ cách một xe) và đếm: 2, 4, 6, 8, 10. Mẹ viết 1, 3, 5, …, con viết tiếp 7, 9."
+          ],
+          "passWhen": "Xếp tiếp đúng 2 dãy màu hoặc hình và viết đúng 2 số tiếp theo của dãy 2, 4, 6, …"
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Viết tiếng bé, mẹ",
+          "minutes": 13,
+          "content": "Viết thiệp: “Con yêu mẹ.”",
+          "skipIf": "Mẹ chấm mờ sẵn chữ C trên mảnh giấy ô li; con tự viết “Con yêu mẹ.” không nhìn mẫu: đủ 3 tiếng tách rời, y kéo đủ nét khuyết dưới, dấu nặng dưới e, có dấu chấm.",
           "steps": [
-            "Con ngồi đúng tư thế; mẹ viết mẫu tiếng “bé”, nhắc dấu sắc đặt trên chữ e, con tô 2 lần rồi viết 3 lần.",
-            "Mẹ viết mẫu tiếng “mẹ”, nhắc dấu nặng đặt dưới chữ e; con tô 2 lần rồi viết 3 lần.",
-            "Con đọc lại 4 tiếng đã viết trong tuần: ba, cá, bé, mẹ."
-          ]
+            "Khởi động 1 phút: con viết lại y, ê, u, m, e mỗi chữ một lần; nhắc y có nét khuyết dưới kéo xuống 3 ô li dưới đường kẻ đậm.",
+            "Mẹ viết mẫu “Con yêu mẹ.” cỡ to; con tô ngón tay theo từng tiếng. Tiếng “yêu” viết liền y, e, u rồi mới đặt dấu mũ lên e.",
+            "Con viết thử câu 1 dòng vào vở (C tô theo nét chấm mờ): các tiếng cách nhau một chữ o, dấu nặng dưới e, dấu chấm cuối câu.",
+            "Gấp đôi tờ giấy làm thiệp, dán mảnh vở ô li vào trong; mẹ chấm mờ C và T, con viết “Con yêu mẹ.” rồi ký tên “Trí” ở góc dưới."
+          ],
+          "passWhen": "Viết được “Con yêu mẹ.” vào thiệp: đủ 3 tiếng, đúng dấu mũ và dấu nặng, chữ thường đúng nét, có dấu chấm.",
+          "watch": "Chữ y viết ngắn, nét khuyết dưới không xuống đủ 3 ô li → mẹ chấm một điểm ở ô li thứ ba dưới đường kẻ đậm cho con kéo bút tới đó."
         }
       ],
       "materials": [
-        "Thẻ đoạn 2 câu mẹ viết sẵn",
-        "Thước kẻ có vạch xăng-ti-mét",
-        "Xe ô tô đồ chơi, cục tẩy",
-        "Giấy trắng, bút màu",
-        "Vở ô li, bút chì"
+        "Tờ giấy viết sẵn đoạn 3 câu, bút đỏ, bút xanh",
+        "10 xe đồ chơi hoặc nắp chai hai màu",
+        "Giấy bìa màu làm thiệp, mảnh vở ô li, hồ dán",
+        "Vở ô li, bút chì, bút màu"
       ],
       "game": {
-        "name": "Họa sĩ thước kẻ",
+        "name": "Viền thiệp tim – sao tặng mẹ",
         "theme": "ve",
         "minutes": 5,
-        "how": "Con đọc thẻ “Bé vẽ xe tải. Xe có thùng to.” rồi vẽ đúng như câu vừa đọc. Mẹ ra yêu cầu: thùng xe dài 5 xăng-ti-mét, con đường dài 10 xăng-ti-mét; con dùng thước kẻ đo, vẽ rồi tô màu."
+        "how": "Con trang trí viền thiệp theo quy luật do con chọn, ví dụ tim – sao – tim – sao hoặc đỏ – vàng – đỏ – vàng, vẽ ít nhất 8 hình. Con vẽ thêm một chiếc xe chở hoa ở mặt ngoài, rồi đọc to “Con yêu mẹ.” và tặng thiệp cho mẹ."
       },
       "reviewItems": [
         {
           "id": "t11b4-tv",
           "subject": "tieng-viet",
-          "text": "Đọc “Bố lái xe ô tô. Cả nhà về quê thăm bà.” rồi trả lời: Cả nhà đi đâu?"
+          "text": "Con đọc lại đoạn: “Nhà Trí có bốn người. Bố chơi xe với Trí, mẹ nấu ăn ngon. Trí yêu bố mẹ và em trai.” rồi chỉ 3 dấu chấm, 3 chữ hoa đầu câu."
         },
         {
           "id": "t11b4-toan",
           "subject": "toan",
-          "text": "Dùng thước kẻ đo bút chì, nói bút dài mấy xăng-ti-mét"
+          "text": "Mẹ xếp nắp chai theo dãy đỏ – xanh – xanh – đỏ – xanh – xanh cho con xếp tiếp 3 cái; rồi con đếm cách 2 từ 2 đến 10."
         },
         {
           "id": "t11b4-viet",
           "subject": "viet",
-          "text": "Viết tiếng bé, mẹ mỗi tiếng 3 lần"
+          "text": "Con viết câu “Con yêu mẹ.” 2 lần vào vở ô li (C tô theo nét chấm mờ), chú ý nét khuyết dưới của y và dấu nặng dưới e."
         }
       ]
     },
@@ -312,74 +344,76 @@
       "id": "t11b5",
       "week": 11,
       "session": 5,
-      "title": "Ôn tập tuần 11 · Đọc từ và câu · Đo độ dài · Viết số, viết tiếng",
-      "minutes": 36,
+      "title": "Ôn tập tuần 11: Đọc câu, đoạn · Bài toán có lời, quy luật · Viết câu",
+      "minutes": 35,
       "goals": [
-        "Đọc trơn từ 2 tiếng, câu ngắn và 2 câu liền, trả lời được câu hỏi",
-        "So sánh dài – ngắn; đo bằng gang tay, que tính, thước kẻ",
-        "Viết đúng các số 0–9 và tiếng ba, cá, bé, mẹ"
+        "Đọc trơn lại 1 câu, 2 câu liền và 1 đoạn 3 câu đã học.",
+        "Giải bài toán thêm, bớt, tự đặt đề toán và xếp tiếp dãy theo quy luật.",
+        "Chép, tự viết và nghe–viết lại 3 câu ngắn đã tập trong tuần."
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Ôn đọc từ, đọc câu",
+          "minutes": 10,
+          "content": "Kiểm tra vui: đọc 1 câu, 2 câu liền, 1 đoạn 3 câu",
           "steps": [
-            "Con đọc nhanh 8 thẻ từ: xe tải, bánh xe, kính xe, gia đình, ông bà, anh em, vẽ tranh, tô màu.",
-            "Con đọc 3 câu: “Bé lái xe.”, “Cả nhà đi chơi.”, “Bố lái xe chở cả nhà.”",
-            "Kiểm tra vui: con tự đọc “Ông bà đến thăm bé. Bé vẽ tranh cho ông bà xem.” rồi trả lời “Bé vẽ tranh cho ai xem?”; đọc tốt được 2 ngôi sao."
-          ]
+            "Mẹ gấp 3 lá thăm ghi số 1, 2, 3 (câu – 2 câu liền – đoạn); con rút thăm để chọn thứ tự đọc, đọc xong lá nào được dán một ngôi sao giấy.",
+            "Lá 1: “Xe đua chạy nhanh trên đường.” Lá 2: “Trí vẽ tranh tặng bà. Bà khen tranh có nhiều màu.” Mẹ hỏi: Bà khen gì?",
+            "Lá 3: “Nhà Trí có bốn người. Bố chơi xe với Trí, mẹ nấu ăn ngon. Trí yêu bố mẹ và em trai.” Con chỉ 3 dấu chấm và 3 chữ hoa đầu câu."
+          ],
+          "passWhen": "Đọc trơn cả 3 lá thăm, tổng cộng sai không quá 3 tiếng, trả lời đúng câu hỏi.",
+          "watch": "Con sai tiếng nào, mẹ ghi vần của tiếng đó vào ô Ghi chú để ôn sau, không bắt con đọc lại cả đoạn."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Ôn đo độ dài",
+          "minutes": 8,
+          "content": "Kiểm tra vui: bài toán “thêm”, “bớt”, quy luật",
           "steps": [
-            "Con so 2 xe đồ chơi, nói xe nào dài hơn, xe nào ngắn hơn.",
-            "Con đo cạnh bàn bằng gang tay, đo quyển vở bằng que tính và nói kết quả.",
-            "Kiểm tra vui: con dùng thước kẻ đo 1 bút màu và 1 xe đồ chơi, nói mỗi vật dài mấy xăng-ti-mét."
-          ]
+            "Mẹ đọc 2 bài toán với xe đồ chơi: có 6 xe, thêm 3 xe chạy vào; có 10 xe, 4 xe chạy đi. Con nói phép tính, kết quả và trả lời thành câu.",
+            "Con tự đặt 1 đề toán từ số xe đang có trên bàn cho mẹ giải, rồi kiểm tra mẹ làm đúng chưa.",
+            "Mẹ xếp dãy đỏ – đỏ – xanh – đỏ – đỏ – xanh cho con xếp tiếp 3 cái; con viết tiếp dãy 2, 4, 6, … đến 10."
+          ],
+          "passWhen": "Giải đúng ít nhất 1/2 bài toán, tự đặt được 1 đề toán đủ ý và xếp tiếp đúng dãy theo quy luật."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Ôn viết số 0–9 và tiếng ba, cá, bé, mẹ",
+          "minutes": 12,
+          "content": "Kiểm tra vui: chép 1 câu, viết lời đề, viết câu thiệp",
           "steps": [
-            "Con ngồi đúng tư thế, viết dãy số từ 0 đến 9 một lần.",
-            "Con viết 4 tiếng ba, cá, bé, mẹ, mỗi tiếng 2 lần.",
-            "Kiểm tra vui: mẹ đọc 3 số và 2 tiếng đã học, con nghe rồi viết."
-          ]
+            "Khởi động 1 phút: con viết lại h, y, đ mỗi chữ một lần. Mẹ chấm mờ sẵn B, X, C ở đầu 3 dòng trong vở.",
+            "Dòng 1: con nhìn mẫu chép “Bố lái xe chở cả nhà.” Dòng 2: con tự viết lời đề “Xe của con.” không nhìn mẫu.",
+            "Dòng 3: mẹ đọc “Con yêu mẹ.”, con nghe và viết. Con tự dò 3 dòng với mẫu, sửa chỗ sai rồi khoanh dòng con thấy đẹp nhất."
+          ],
+          "passWhen": "Viết đủ 3 câu, tổng cộng sai không quá 3 lỗi (dấu, khoảng cách, sót chữ), câu nào cũng có dấu chấm."
         }
       ],
       "materials": [
-        "Thẻ từ và thẻ câu của tuần",
-        "4 lá thư ngắn mẹ viết sẵn",
-        "Xe ô tô đồ chơi",
-        "Thước kẻ, que tính",
+        "3 lá thăm, tờ giấy viết sẵn câu và đoạn, vài ngôi sao giấy",
+        "10 xe đồ chơi hoặc nắp chai hai màu",
         "Vở ô li, bút chì",
-        "Ngôi sao giấy hoặc hình dán"
+        "4 mảnh giấy gấp làm thư"
       ],
       "game": {
-        "name": "Xe thư gia đình",
+        "name": "Lái xe đưa thư cho cả nhà",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Mẹ đặt 4 “nhà” của ông, bà, bố, mẹ quanh phòng. Con lái xe chở từng lá thư đến đúng nhà rồi đọc to: “Ông ơi, ông kể về xe đi.”, “Bà ơi, bé rất quý bà.”, “Bố ơi, bé rửa xe cùng bố nhé.”, “Mẹ ơi, bé vẽ tranh cho mẹ.”"
+        "how": "Mẹ viết 4 câu đã học lên 4 mảnh giấy gấp làm thư: “Con yêu mẹ.”, “Xe của con.”, “Bố lái xe chở cả nhà.”, “Trí yêu bố mẹ và em trai.” Con lái xe đưa từng lá thư đến mẹ, bố hoặc em trai, mở ra và đọc to cho người nhận nghe."
       },
       "reviewItems": [
         {
           "id": "t11b5-tv",
           "subject": "tieng-viet",
-          "text": "Đọc “Ông bà đến thăm bé. Bé vẽ tranh cho ông bà xem.” rồi trả lời: Bé vẽ tranh cho ai xem?"
+          "text": "Con đọc trơn 1 câu và 2 câu liền: “Xe đua chạy nhanh trên đường.”, “Trí vẽ tranh tặng bà. Bà khen tranh có nhiều màu.”"
         },
         {
           "id": "t11b5-toan",
           "subject": "toan",
-          "text": "Đo 1 đồ vật bằng gang tay, que tính hoặc thước kẻ và nói kết quả"
+          "text": "Mẹ đọc 2 bài toán với xe đồ chơi (1 bài thêm, 1 bài bớt, số trong 10); con nêu phép tính, kết quả và trả lời thành câu."
         },
         {
           "id": "t11b5-viet",
           "subject": "viet",
-          "text": "Viết dãy số 0–9 và 4 tiếng ba, cá, bé, mẹ"
+          "text": "Con chép câu “Bố lái xe chở cả nhà.” và viết lời đề “Xe của con.”, mỗi câu 1 dòng (chữ hoa tô theo nét chấm mờ)."
         }
       ]
     }
