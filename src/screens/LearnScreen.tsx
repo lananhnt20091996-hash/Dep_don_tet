@@ -1,9 +1,10 @@
 // Học tập: lộ trình tiền tiểu học của anh, tiếng Anh ở trung tâm, học qua chơi của em.
 import { useState } from 'react';
-import type { Child, EnglishClass, EnglishHomework } from '../types';
+import type { Child, CurriculumPart, EnglishClass, EnglishHomework, LessonRecord, Session } from '../types';
 import { newId, useStore } from '../state/store';
 import { curriculumWeeks, playActivities, sessions } from '../data';
-import { curriculumProgress, nextSession, reviewStatus } from '../engine/review';
+import { RESULT_LABEL, SUBJECTS, curriculumProgress, logsOf, partId, partStatus, todayPlan, type Pace } from '../engine/review';
+import { SUBJECT_LABEL } from './SessionScreen';
 import { hashSeed } from '../engine/suggestions';
 import { formatShort, formatVN, todayISO, WEEKDAY_NAMES } from '../lib/date';
 import { Field, Seg, Sheet, TopBar, confirmDialog, toast } from '../components/ui';
@@ -36,70 +37,132 @@ export function LearnScreen({ tab }: { tab?: string }) {
   );
 }
 
+const PACE_LABEL: Record<Pace, { text: string; cls: string }> = {
+  nhanh: { text: 'con đang đi nhanh', cls: 'ok' },
+  vua: { text: 'đúng nhịp', cls: '' },
+  cham: { text: 'cần chậm lại', cls: 'warn' },
+};
+const RESULT_ICON = { tot: '✅', 'can-on': '🔁', 'hoc-lai': '⏳' } as const;
+
 function Roadmap({ child }: { child: Child }) {
   const { data } = useStore();
-  const records = data.lessons.filter((l) => l.childId === child.id);
+  const records = data.lessons.filter((l) => l.childId === child.id && !l.deleted);
   const progress = curriculumProgress(sessions, records);
-  const next = nextSession(sessions, records);
-  const status = reviewStatus(sessions, records);
-  const doneIds = new Map(records.map((r) => [r.sessionId, r]));
+  const plan = todayPlan(sessions, records);
+  const status = partStatus(sessions, records);
+  const byId = new Map(sessions.map((s) => [s.id, s]));
+  const items = new Map(sessions.flatMap((s) => s.parts.map((p) => [partId(s.id, p.subject), p] as const)));
+  const diary = [...records].sort((a, b) => b.date.localeCompare(a.date) || b.updatedAt - a.updatedAt);
+  const minutes = plan.reduce((sum, p) => sum + p.item.part.minutes, 0) + 5;
 
   return (
     <>
       <div className="card">
         <div className="row">
           <div className="grow">
-            <div className="muted small bold">LỘ TRÌNH TIỀN TIỂU HỌC · 12 TUẦN</div>
-            <div className="bignum">{progress.done}/{progress.total} buổi</div>
+            <div className="muted small bold">LỘ TRÌNH LINH ĐỘNG THEO SỨC CỦA CON</div>
+            <div className="bignum">{progress.done}/{progress.total} nhiệm vụ</div>
           </div>
           {progress.needReview > 0 && <span className="chip warn">{progress.needReview} mục cần ôn</span>}
         </div>
-        <div className="progress mt" role="progressbar" aria-valuenow={progress.percent} aria-valuemin={0} aria-valuemax={100}><div style={{ width: `${progress.percent}%` }} /></div>
-        <p className="muted small mt">Soạn theo sức của con hiện giờ: đã thuộc mặt chữ, số, biết đếm → học đánh vần, tính và <b>tập viết chữ thường</b> (trọng tâm). Mỗi tuần 5 buổi, 30–40 phút. Phần nào con làm được ngay ở “Thử nhanh” thì mẹ bỏ qua; chưa thuộc thì học chậm lại.</p>
+        {SUBJECTS.map((s) => {
+          const sp = progress.bySubject[s];
+          return (
+            <div key={s} className="mt">
+              <div className="row small">
+                <span className="grow"><b>{SUBJECT_LABEL[s]}</b> · {sp.done}/{sp.total}</span>
+                {sp.done + (sp.current ? 0 : 1) > 0 && <span className={`chip ${PACE_LABEL[sp.pace].cls}`}>{PACE_LABEL[sp.pace].text}</span>}
+              </div>
+              <div className="progress" role="progressbar" aria-label={SUBJECT_LABEL[s]} aria-valuenow={sp.done} aria-valuemin={0} aria-valuemax={sp.total}><div style={{ width: `${(sp.done / Math.max(sp.total, 1)) * 100}%` }} /></div>
+            </div>
+          );
+        })}
+        <p className="muted small mt">Ba môn đi theo nhịp riêng. Mỗi nhiệm vụ mẹ chấm <b>Tốt · Cần ôn · Chưa được</b> và ghi chú; bài hôm sau app soạn theo đó: chưa được thì học lại, làm được ngay thì cho thử phần kế tiếp.</p>
       </div>
 
-      {next ? (
+      {plan.length > 0 ? (
         <div className="card" style={{ border: '2px solid var(--primary)' }}>
-          <div className="muted small bold">BUỔI TIẾP THEO · TUẦN {next.week} · BUỔI {next.session}</div>
-          <h2 className="mt">{next.title}</h2>
-          <p className="muted">{next.minutes} phút · Trò chơi: {next.game.name}</p>
-          <button className="btn block mt" onClick={() => go(`/hoc/buoi/${next.id}`)}>Mở giáo án buổi này</button>
+          <div className="muted small bold">BÀI HÔM NAY · KHOẢNG {minutes} PHÚT</div>
+          <ul className="list">
+            {plan.map((p) => (
+              <li key={p.item.partId}>
+                <b>{SUBJECT_LABEL[p.item.subject]}:</b> {p.item.part.content}
+                {p.repeat && <span className="chip warn" style={{ marginLeft: 6 }}>học lại</span>}
+                {p.last?.note && <div className="muted small">Mẹ ghi {formatShort(p.last.date)}: “{p.last.note}”</div>}
+              </li>
+            ))}
+          </ul>
+          <button className="btn block mt" onClick={() => go('/hoc/hom-nay')}>Mở bài hôm nay</button>
         </div>
       ) : (
-        <div className="note ok mb">🎉 {child.nickname} đã học xong cả 60 buổi. Sẵn sàng vào lớp 1!</div>
+        <div className="note ok mb">🎉 {child.nickname} đã đi hết cả ba môn. Sẵn sàng vào lớp 1!</div>
       )}
 
+      <div className="card">
+        <h2>Nhật ký dạy</h2>
+        {diary.length === 0 && <p className="muted">Chưa có lần học nào. Sau mỗi bài, đánh giá và ghi chú của mẹ hiện ở đây để mẹ xem lại hướng dạy.</p>}
+        <ul className="list">
+          {diary.slice(0, 6).map((r) => <DiaryRow key={r.id} r={r} byId={byId} items={items} />)}
+        </ul>
+        {diary.length > 6 && (
+          <details>
+            <summary><span>Xem {diary.length - 6} lần học cũ hơn</span></summary>
+            <ul className="list">{diary.slice(6).map((r) => <DiaryRow key={r.id} r={r} byId={byId} items={items} />)}</ul>
+          </details>
+        )}
+      </div>
+
+      <div className="section-title">Kho giáo án 12 tuần (mẹ xem trước hoặc dạy thẳng một buổi)</div>
       {curriculumWeeks.map((w) => {
-        const done = w.sessions.filter((s) => doneIds.has(s.id)).length;
+        const all = w.sessions.flatMap((s) => s.parts.map((p) => status.get(partId(s.id, p.subject))));
+        const done = all.filter((st) => st && st.result !== 'hoc-lai').length;
         return (
-          <details key={w.week} className="card" open={next?.week === w.week}>
+          <details key={w.week} className="card">
             <summary>
               <span>Tuần {w.week}: {w.title}</span>
-              <span className={`chip ${done === w.sessions.length ? 'ok' : ''}`}>{done}/{w.sessions.length}</span>
+              <span className={`chip ${done === all.length ? 'ok' : ''}`}>{done}/{all.length}</span>
             </summary>
             <p className="muted small">Tiếng Việt: {w.focus.tiengViet}. Toán: {w.focus.toan}. Viết: {w.focus.viet}.</p>
             <ul className="list">
-              {w.sessions.map((s) => {
-                const rec = doneIds.get(s.id);
-                const needs = s.reviewItems.filter((i) => status.get(i.id)?.rating === 'can-on').length;
-                return (
-                  <li key={s.id}>
-                    <button className="row" style={{ border: 0, background: 'none', width: '100%', textAlign: 'left', padding: 0, minHeight: 44 }} onClick={() => go(`/hoc/buoi/${s.id}`)}>
-                      <span style={{ width: 28 }} aria-hidden>{rec ? '✅' : next?.id === s.id ? '▶️' : '○'}</span>
-                      <span className="grow">
-                        Buổi {s.session}: {s.title}
-                        {rec && <span className="muted small"> · {formatShort(rec.date)}</span>}
-                      </span>
-                      {needs > 0 && <span className="chip warn">cần ôn</span>}
-                    </button>
-                  </li>
-                );
-              })}
+              {w.sessions.map((s) => (
+                <li key={s.id}>
+                  <button className="row" style={{ border: 0, background: 'none', width: '100%', textAlign: 'left', padding: 0, minHeight: 44 }} onClick={() => go(`/hoc/buoi/${s.id}`)}>
+                    <span className="grow">Buổi {s.session}: {s.title}</span>
+                    <span className="dots3" aria-label="Kết quả Tiếng Việt, Toán, Tập viết">
+                      {s.parts.map((p) => {
+                        const st = status.get(partId(s.id, p.subject));
+                        return <span key={p.subject}>{st ? RESULT_ICON[st.result] : '○'}</span>;
+                      })}
+                    </span>
+                  </button>
+                </li>
+              ))}
             </ul>
           </details>
         );
       })}
     </>
+  );
+}
+
+function DiaryRow({ r, byId, items }: { r: LessonRecord; byId: Map<string, Session>; items: Map<string, CurriculumPart> }) {
+  const logs = logsOf(r, byId);
+  return (
+    <li>
+      <button className="row" style={{ border: 0, background: 'none', width: '100%', textAlign: 'left', padding: 0, alignItems: 'flex-start' }} onClick={() => go(`/hoc/nhat-ky/${r.id}`)}>
+        <span className="grow">
+          <b>{formatVN(r.date)}</b>
+          {logs.map((l) => (
+            <span key={l.partId} className="small" style={{ display: 'block' }}>
+              {RESULT_ICON[l.result]} {SUBJECT_LABEL[l.subject]}: {items.get(l.partId)?.content ?? l.partId} – {l.skipped ? 'đã biết, bỏ qua' : RESULT_LABEL[l.result]}
+              {l.note && <span className="muted"> · “{l.note}”</span>}
+            </span>
+          ))}
+          {r.note && <span className="muted small" style={{ display: 'block' }}>Ghi chú chung: {r.note}</span>}
+        </span>
+        <span className="chip">Sửa ›</span>
+      </button>
+    </li>
   );
 }
 

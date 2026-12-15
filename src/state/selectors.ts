@@ -8,7 +8,7 @@ import { calcAge } from '../engine/age';
 import { assessGrowth, type GrowthAssessment } from '../engine/who';
 import { bandForAge, buildDaySchedule, defaultBlocks, defaultSchoolBlocks, isSchoolDay, type ScheduleBand } from '../engine/schedule';
 import { generateSuggestions, hashSeed } from '../engine/suggestions';
-import { nextSession } from '../engine/review';
+import { todayPlan, type PlanItem } from '../engine/review';
 import { lifePathNumber, pickCheer } from '../engine/numerology';
 import { addDays, weekday } from '../lib/date';
 
@@ -67,12 +67,20 @@ export function notYetMilestones(data: AppData, child: Child, date: string) {
   return milestones.filter((m) => m.band === band.id && !done.has(m.id));
 }
 
+const SHORT_SUBJECT = { 'tieng-viet': 'Tiếng Việt', toan: 'Toán', viet: 'Viết' } as const;
+function lessonLabel(plan: PlanItem[]): string {
+  const minutes = plan.reduce((sum, p) => sum + p.item.part.minutes, 0) + 5;
+  const parts = plan.map((p) => `${SHORT_SUBJECT[p.item.subject]} – ${p.item.part.content}${p.repeat ? ' (học lại)' : ''}`);
+  return `Học bài hôm nay (khoảng ${minutes} phút): ${parts.join(' · ')}`;
+}
+
 export function suggestionsFor(data: AppData, child: Child, date: string): DaySuggestion[] {
   const age = calcAge(child.birthDate, date).totalMonths;
   const growth = growthOf(data, child);
   const preschool = child.concernTags.includes('vao-lop-1');
   const lessonRecords = data.lessons.filter((l) => l.childId === child.id);
-  const next = preschool && !hasEnglishOn(data, child, date) ? nextSession(sessions, lessonRecords) : undefined;
+  // Bài hôm nay soạn theo kết quả từng nhiệm vụ của các lần học trước (xem engine/review.ts).
+  const plan = preschool && !hasEnglishOn(data, child, date) ? todayPlan(sessions, lessonRecords) : [];
   const homework = data.englishHomework
     .filter((h) => h.childId === child.id && !h.done)
     .sort((a, b) => (a.due ?? a.date).localeCompare(b.due ?? b.date));
@@ -84,9 +92,7 @@ export function suggestionsFor(data: AppData, child: Child, date: string): DaySu
     pool: suggestionPool,
     milestonesNotYet: notYetMilestones(data, child, date),
     history: data.days.filter((d) => d.childId === child.id),
-    lesson: next
-      ? { id: next.id, label: `Học buổi ${sessions.indexOf(next) + 1}/${sessions.length} (${next.minutes} phút): ${next.title}` }
-      : undefined,
+    lesson: plan.length ? { id: date, label: lessonLabel(plan) } : undefined,
     homework: homework.map((h) => ({ id: h.id, text: h.text })),
     speechGames,
   });

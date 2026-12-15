@@ -139,16 +139,36 @@ export interface SpeechLog extends BaseRecord {
 export type Rating = 'tot' | 'can-on';
 export type Subject = 'tieng-viet' | 'toan' | 'viet';
 
+/** Kết quả mẹ chấm cho một nhiệm vụ: Tốt · Cần ôn (đi tiếp, ôn ngắn ở buổi sau) · Chưa được (buổi sau học lại) */
+export type PartResult = Rating | 'hoc-lai';
+
+/** Một nhiệm vụ đã dạy trong một lần ngồi học */
+export interface PartLog {
+  /** Mã nhiệm vụ trong kho giáo án, ví dụ "t01b2-viet" */
+  partId: string;
+  subject: Subject;
+  result: PartResult;
+  /** Con làm được ngay phép thử nhanh nên mẹ bỏ qua */
+  skipped?: boolean;
+  /** Ghi chú của mẹ để có hướng dạy những ngày sau */
+  note?: string;
+}
+
+/** Một lần ngồi học (một ngày có thể học 1–3 môn, mỗi môn 1 hay nhiều nhiệm vụ) */
 export interface LessonRecord extends BaseRecord {
   childId: string;
-  sessionId: string;
+  /** Buổi gốc trong kho giáo án (bản ghi kiểu cũ hoặc khi mẹ mở thẳng một buổi) */
+  sessionId?: string;
   date: string;
-  ratings: Record<Subject, Rating>;
+  /** Kết quả từng nhiệm vụ */
+  parts?: PartLog[];
+  /** Kiểu cũ: chấm theo cả buổi */
+  ratings?: Record<Subject, Rating>;
   /** Kết quả các mục ôn lại được đưa vào buổi này: reviewItemId → kết quả */
   reviewed: Record<string, Rating>;
   /** Việc đã gợi ý cho em và việc chung trong buổi này */
   siblingActivityIds?: string[];
-  /** Các phần mẹ đã bỏ qua vì con làm được ngay phép thử nhanh */
+  /** Kiểu cũ: các phần đã bỏ qua */
   skipped?: Subject[];
   note?: string;
 }

@@ -100,7 +100,7 @@ export function generateSuggestions(input: SuggestionInput): DaySuggestion[] {
 
   // 1. Việc gắn với vấn đề đang theo dõi, có nội dung cụ thể trong ngày.
   if (input.lesson) {
-    add({ id: `bai-hoc:${input.lesson.id}`, text: input.lesson.label, source: 'bai-hoc', done: false, link: `#/hoc/buoi/${input.lesson.id}` });
+    add({ id: `bai-hoc:${input.lesson.id}`, text: input.lesson.label, source: 'bai-hoc', done: false, link: '#/hoc/hom-nay' });
   }
   if (input.homework?.length) {
     const hw = input.homework[0];

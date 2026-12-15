@@ -2,7 +2,7 @@
 import type { DayLog, HealthEntry, LessonRecord, Session } from '../types';
 import { addDays } from '../lib/date';
 import type { ScheduleBand } from './schedule';
-import { reviewStatus } from './review';
+import { RESULT_LABEL, logsOf, partStatus } from './review';
 
 export interface WeeklyReportInput {
   childId: string;
@@ -22,7 +22,11 @@ export interface WeeklyReport {
   weekEnd: string;
   daysLogged: number;
   tasks: { done: number; total: number; doneList: string[] };
-  lessons: { count: number; titles: string[]; needReview: string[] };
+  /**
+   * count: số lần ngồi học trong tuần; titles: từng nhiệm vụ đã dạy kèm kết quả;
+   * needReview: việc cần ôn; relearn: phần con chưa được, đang học lại; notes: ghi chú của mẹ theo từng nhiệm vụ.
+   */
+  lessons: { count: number; titles: string[]; needReview: string[]; relearn: string[]; notes: string[] };
   sleep: { avgHours: number | null; days: number; target: [number, number] };
   active: { avgMinutes: number | null; days: number; target: number };
   screen: { avgMinutes: number | null; days: number; max: number };
@@ -49,12 +53,27 @@ export function buildWeeklyReport(input: WeeklyReportInput): WeeklyReport {
 
   const weekLessons = input.lessons.filter((r) => !r.deleted && r.childId === childId && inWeek(r.date));
   const byId = new Map(input.sessions.map((s) => [s.id, s]));
-  const status = reviewStatus(input.sessions, input.lessons.filter((r) => r.childId === childId));
+  const SUBJECT = { 'tieng-viet': 'Tiếng Việt', toan: 'Toán', viet: 'Tập viết' } as const;
+  const partContent = new Map(input.sessions.flatMap((s) => s.reviewItems.map((item) => [item.id, s.parts.find((p) => p.subject === item.subject)?.content ?? item.text] as const)));
+  const status = partStatus(input.sessions, input.lessons.filter((r) => r.childId === childId));
   const needReview: string[] = [];
+  const relearn: string[] = [];
   for (const s of input.sessions) {
     for (const item of s.reviewItems) {
-      if (status.get(item.id)?.rating === 'can-on') needReview.push(item.text);
+      const st = status.get(item.id);
+      if (st?.result === 'can-on') needReview.push(item.text);
+      if (st?.result === 'hoc-lai') relearn.push(`${SUBJECT[item.subject]}: ${partContent.get(item.id)}`);
     }
+  }
+  const lessonTitles: string[] = [];
+  const lessonNotes: string[] = [];
+  for (const r of [...weekLessons].sort((a, b) => a.date.localeCompare(b.date))) {
+    for (const log of logsOf(r, byId)) {
+      const name = `${SUBJECT[log.subject]}: ${partContent.get(log.partId) ?? log.partId}`;
+      lessonTitles.push(`${name} – ${log.skipped ? 'đã biết, bỏ qua' : RESULT_LABEL[log.result]}`);
+      if (log.note) lessonNotes.push(`${name} – ${log.note}`);
+    }
+    if (r.note) lessonNotes.push(`Ghi chú chung: ${r.note}`);
   }
 
   const sleepVals = logs.map((l) => l.note.sleepHours).filter((v): v is number => typeof v === 'number');
@@ -101,11 +120,7 @@ export function buildWeeklyReport(input: WeeklyReportInput): WeeklyReport {
     weekEnd,
     daysLogged: logs.length,
     tasks: { done: all.filter((s) => s.done).length, total: all.length, doneList },
-    lessons: {
-      count: weekLessons.length,
-      titles: weekLessons.map((r) => byId.get(r.sessionId)?.title ?? r.sessionId),
-      needReview,
-    },
+    lessons: { count: weekLessons.length, titles: lessonTitles, needReview, relearn, notes: lessonNotes },
     sleep: { avgHours: sleepAvg, days: sleepVals.length, target: band.sleepHours },
     active: { avgMinutes: activeAvg, days: activeVals.length, target: band.activityMinutes },
     screen: { avgMinutes: screenAvg, days: screenVals.length, max: band.screenMaxMinutes },

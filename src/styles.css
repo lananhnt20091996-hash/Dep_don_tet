@@ -108,7 +108,18 @@ a { color: var(--primary-ink); }
 .field input, .field select, .field textarea { border: 1.5px solid var(--line); border-radius: 12px; min-height: 48px; padding: 10px 12px; background: #fff; width: 100%; }
 .field textarea { min-height: 90px; resize: vertical; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--primary); border-color: var(--primary); }
-.field .hint { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
+.field .lastnote { font-size: 0.9rem; margin-top: 8px; background: var(--info-soft); color: #25607f; border-radius: 10px; padding: 8px 10px; }
+.evaluate { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); display: grid; gap: 6px; }
+.rate3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.rate3 button { border: 1.5px solid var(--line); background: #fff; border-radius: 12px; min-height: 46px; padding: 4px 2px; font-weight: 700; font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+.rate3 button.on.tot { background: var(--primary); border-color: var(--primary); color: #fff; }
+.rate3 button.on.can-on { background: #c97a12; border-color: #c97a12; color: #fff; }
+.rate3 button.on.hoc-lai { background: var(--danger); border-color: var(--danger); color: #fff; }
+.partnote { width: 100%; border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 10px; background: #fff; min-height: 56px; resize: vertical; font-size: 0.95rem; }
+.partnote:focus { outline: 2px solid var(--primary); border-color: var(--primary); }
+.subject + .subject { border-top: 0; margin-top: 18px; }
+.dots3 { display: inline-flex; gap: 2px; font-size: 0.8rem; flex: none; }
+.hint { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
 
@@ -148,6 +159,17 @@ a { color: var(--primary-ink); }
 .subject.viet { border-color: #3d8fb3; }
 .quick { background: var(--warn-soft); border-radius: 12px; padding: 10px 12px; margin-top: 8px; font-size: 0.93rem; }
 .quick .chipbtn { width: 100%; text-align: center; }
+.lastnote { font-size: 0.9rem; margin-top: 8px; background: var(--info-soft); color: #25607f; border-radius: 10px; padding: 8px 10px; }
+.evaluate { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); display: grid; gap: 6px; }
+.rate3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.rate3 button { border: 1.5px solid var(--line); background: #fff; border-radius: 12px; min-height: 46px; padding: 4px 2px; font-weight: 700; font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+.rate3 button.on.tot { background: var(--primary); border-color: var(--primary); color: #fff; }
+.rate3 button.on.can-on { background: #c97a12; border-color: #c97a12; color: #fff; }
+.rate3 button.on.hoc-lai { background: var(--danger); border-color: var(--danger); color: #fff; }
+.partnote { width: 100%; border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 10px; background: #fff; min-height: 56px; resize: vertical; font-size: 0.95rem; }
+.partnote:focus { outline: 2px solid var(--primary); border-color: var(--primary); }
+.subject + .subject { border-top: 0; margin-top: 18px; }
+.dots3 { display: inline-flex; gap: 2px; font-size: 0.8rem; flex: none; }
 .hint { font-size: 0.9rem; margin-top: 6px; color: var(--ink, inherit); background: #f6f3ec; border-radius: 10px; padding: 8px 10px; }
 details > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 700; min-height: 44px; }
 details > summary::-webkit-details-marker { display: none; }

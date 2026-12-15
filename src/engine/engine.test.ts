@@ -7,14 +7,14 @@ import {
   SCHEDULE_TEMPLATE_VERSION, scheduleTotals,
   type ScheduleBand,
 } from './schedule';
-import { curriculumProgress, nextSession, pickReviewItems } from './review';
+import { curriculumProgress, paceOf, partStatus, pickReviewItems, todayPlan } from './review';
 import { pickSiblingActivities } from './sibling';
 import { assessSpeech } from './speech';
 import { checkDanger, type DangerConfig } from './danger';
 import { checkupStatus } from './health';
 import { generateSuggestions, isEligible, MAX_SUGGESTIONS, MIN_SUGGESTIONS } from './suggestions';
 import { buildWeeklyReport } from './report';
-import type { Child, DayLog, EnglishClass, HealthEntry, LessonRecord, Measurement, Milestone, PlayActivity, Session, SiblingActivity, SpeechGame, SpeechLog, SuggestionTemplate, Schedule } from '../types';
+import type { Child, DayLog, EnglishClass, HealthEntry, LessonRecord, Measurement, PartLog, Rating, Subject, Milestone, PlayActivity, Session, SiblingActivity, SpeechGame, SpeechLog, SuggestionTemplate, Schedule } from '../types';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -40,10 +40,18 @@ const sessions: Session[] = readdirSync(join(dataDir, 'curriculum'))
   .sort()
   .flatMap((f) => json<{ sessions: Session[] }>(`curriculum/${f}`).sessions);
 
-const rec = (sessionId: string, date: string, ratings: Partial<LessonRecord['ratings']> = {}, reviewed: LessonRecord['reviewed'] = {}): LessonRecord => ({
+const rec = (sessionId: string, date: string, ratings: Partial<Record<Subject, Rating>> = {}, reviewed: LessonRecord['reviewed'] = {}): LessonRecord => ({
   id: sessionId, updatedAt: 0, childId: 'quoc-tri', sessionId, date,
   ratings: { 'tieng-viet': 'tot', toan: 'tot', viet: 'tot', ...ratings }, reviewed,
 });
+/** Một lần ngồi học kiểu mới: chấm và ghi chú từng nhiệm vụ. */
+const sit = (date: string, parts: PartLog[], reviewed: LessonRecord['reviewed'] = {}): LessonRecord => ({
+  id: `bh_${date}`, updatedAt: 0, childId: 'quoc-tri', date, parts, reviewed,
+});
+const log = (partId: string, result: PartLog['result'], extra: Partial<PartLog> = {}): PartLog => ({
+  partId, subject: partId.endsWith('-tv') ? 'tieng-viet' : partId.endsWith('-toan') ? 'toan' : 'viet', result, ...extra,
+});
+const planIds = (records: LessonRecord[]) => todayPlan(sessions, records).map((p) => p.item.partId);
 const meas = (date: string, heightCm?: number, weightKg?: number): Measurement => ({ id: date, updatedAt: 0, childId: 'x', date, heightCm, weightKg });
 
 describe('tính tuổi', () => {
@@ -305,9 +313,49 @@ describe('lộ trình học và chọn bài ôn', () => {
       expect(themes.size, `tuần ${w} cần cả trò ô tô và trò vẽ`).toBe(2);
     }
   });
-  it('buổi kế tiếp là buổi đầu tiên chưa học', () => {
-    expect(nextSession(sessions, [])?.id).toBe('t01b1');
-    expect(nextSession(sessions, [rec('t01b1', '2026-12-14'), rec('t01b2', '2026-12-15')])?.id).toBe('t01b3');
+  it('bài hôm nay: mỗi môn lấy phần đầu tiên chưa qua', () => {
+    expect(planIds([])).toEqual(['t01b1-tv', 't01b1-toan', 't01b1-viet']);
+    // bản ghi kiểu cũ (chấm theo cả buổi) vẫn được hiểu
+    expect(planIds([rec('t01b1', '2026-12-14'), rec('t01b2', '2026-12-15')])).toEqual(['t01b3-tv', 't01b3-toan', 't01b3-viet']);
+  });
+  it('linh động: phần chưa được thì hôm sau học lại, các môn khác vẫn đi tiếp', () => {
+    const d1 = sit('2026-12-14', [log('t01b1-tv', 'tot'), log('t01b1-toan', 'can-on'), log('t01b1-viet', 'hoc-lai', { note: 'Con cầm bút sát ngòi' })]);
+    const plan = todayPlan(sessions, [d1]);
+    expect(plan.map((p) => p.item.partId)).toEqual(['t01b2-tv', 't01b2-toan', 't01b1-viet']);
+    const viet = plan[2];
+    expect(viet.repeat).toBe(true);
+    expect(viet.attempts).toBe(1);
+    expect(viet.last).toMatchObject({ result: 'hoc-lai', note: 'Con cầm bút sát ngòi', samePart: true });
+    // học lại xong chấm Tốt thì môn Viết mới sang phần kế
+    const d2 = sit('2026-12-16', [log('t01b1-viet', 'tot')]);
+    expect(planIds([d1, d2])).toEqual(['t01b2-tv', 't01b2-toan', 't01b2-viet']);
+    expect(partStatus(sessions, [d1, d2]).get('t01b1-viet')).toMatchObject({ result: 'tot', attempts: 2 });
+  });
+  it('linh động: chỉ học một môn thì hai môn kia đứng yên', () => {
+    const d1 = sit('2026-12-14', [log('t01b1-viet', 'tot')]);
+    expect(planIds([d1])).toEqual(['t01b1-tv', 't01b1-toan', 't01b2-viet']);
+  });
+  it('ghi chú của phần trước đi theo sang bài sau để mẹ có hướng dạy', () => {
+    const d1 = sit('2026-12-14', [log('t01b1-tv', 'tot', { note: 'Còn lẫn ô với ơ' })]);
+    const tv = todayPlan(sessions, [d1])[0];
+    expect(tv.item.partId).toBe('t01b2-tv');
+    expect(tv.repeat).toBe(false);
+    expect(tv.last).toMatchObject({ result: 'tot', note: 'Còn lẫn ô với ơ', samePart: false });
+  });
+  it('linh động: con hay làm được ngay (bỏ qua) thì môn đó đi nhanh, bài sau đưa sẵn 2 phần', () => {
+    const d1 = sit('2026-12-14', [log('t01b1-toan', 'tot', { skipped: true }), log('t01b2-toan', 'tot', { skipped: true }), log('t01b1-viet', 'tot')]);
+    expect(paceOf(sessions, [d1], 'toan')).toBe('nhanh');
+    expect(paceOf(sessions, [d1], 'viet')).toBe('vua');
+    expect(planIds([d1])).toEqual(['t01b1-tv', 't01b3-toan', 't01b4-toan', 't01b2-viet']);
+  });
+  it('linh động: chưa được 2 lần gần đây thì báo cần chậm lại', () => {
+    const recs = [sit('2026-12-14', [log('t01b2-viet', 'hoc-lai')]), sit('2026-12-15', [log('t01b2-viet', 'hoc-lai')])];
+    expect(paceOf(sessions, recs, 'viet')).toBe('cham');
+    expect(curriculumProgress(sessions, recs).relearn).toBe(1);
+  });
+  it('dạy thẳng một phần ở xa trong kho thì lộ trình tự bỏ qua phần đó khi tới nơi', () => {
+    const recs = [sit('2026-12-14', [log('t01b2-tv', 'tot')]), sit('2026-12-15', [log('t01b1-tv', 'tot')])];
+    expect(planIds(recs)[0]).toBe('t01b3-tv');
   });
   it('nội dung chấm "cần ôn" được đưa vào buổi sau', () => {
     const picks = pickReviewItems(sessions, [rec('t01b1', '2026-12-14', { toan: 'can-on' })]);
@@ -339,7 +387,12 @@ describe('lộ trình học và chọn bài ôn', () => {
   });
   it('tính tiến độ', () => {
     const p = curriculumProgress(sessions, [rec('t01b1', '2026-12-14', { toan: 'can-on' })]);
-    expect(p).toMatchObject({ done: 1, total: 60, percent: 2, currentWeek: 1, needReview: 1 });
+    expect(p).toMatchObject({ done: 3, total: 180, percent: 2, currentWeek: 1, needReview: 1, relearn: 0, sittings: 1 });
+    expect(p.bySubject.viet).toMatchObject({ done: 1, total: 60, pace: 'vua' });
+    expect(p.bySubject.viet.current?.partId).toBe('t01b2-viet');
+    const q = curriculumProgress(sessions, [sit('2026-12-14', [log('t01b1-tv', 'tot'), log('t01b1-viet', 'hoc-lai')])]);
+    expect(q).toMatchObject({ done: 1, relearn: 1 });
+    expect(q.bySubject.viet.current?.partId).toBe('t01b1-viet');
   });
 });
 
@@ -505,7 +558,9 @@ describe('báo cáo tuần', () => {
     expect(r.daysLogged).toBe(2);
     expect(r.tasks).toMatchObject({ done: 2, total: 4, doneList: ['Việc A'] });
     expect(r.lessons.count).toBe(1);
+    expect(r.lessons.titles.length).toBe(3);
     expect(r.lessons.needReview.length).toBe(1);
+    expect(r.lessons.relearn).toEqual([]);
     expect(r.sleep.avgHours).toBe(9.3);
     expect(r.active.avgMinutes).toBe(45);
     expect(r.notes).toEqual([{ date: '2026-12-15', memo: 'Tự đạp xe' }]);

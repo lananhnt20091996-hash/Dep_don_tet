@@ -8,7 +8,7 @@ import { ScheduleScreen } from './screens/ScheduleScreen';
 import { More } from './screens/More';
 import { HealthScreen } from './screens/HealthScreen';
 import { LearnScreen } from './screens/LearnScreen';
-import { SessionScreen } from './screens/SessionScreen';
+import { LessonScreen } from './screens/SessionScreen';
 import { DevelopScreen } from './screens/DevelopScreen';
 import { ReportScreen } from './screens/ReportScreen';
 import { BackupScreen, NumerologyScreen, RemindersScreen, SettingsScreen } from './screens/Extras';
@@ -60,7 +60,12 @@ function screenFor(route: string[]): ReactNode {
   if (!a) return <Today />;
   if (a === 'suc-khoe') return <HealthScreen tab={b} />;
   if (a === 'phat-trien') return <DevelopScreen tab={b} initialChild={c} />;
-  if (a === 'hoc') return b === 'buoi' && c ? <SessionScreen key={c} id={c} /> : <LearnScreen tab={b} />;
+  if (a === 'hoc') {
+    if (b === 'hom-nay') return <LessonScreen key="hom-nay" mode={{ kind: 'hom-nay' }} />;
+    if (b === 'buoi' && c) return <LessonScreen key={c} mode={{ kind: 'buoi', id: c }} />;
+    if (b === 'nhat-ky' && c) return <LessonScreen key={c} mode={{ kind: 'sua', id: c }} />;
+    return <LearnScreen tab={b} />;
+  }
   if (a === 'them') {
     if (b === 'lich') return <ScheduleScreen />;
     if (b === 'bao-cao') return <ReportScreen />;

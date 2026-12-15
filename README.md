@@ -9,7 +9,7 @@
 | **Hôm nay** | Mỗi bé một thẻ: tuổi (tự tính), việc đang diễn ra + lịch cả ngày, 3–5 gợi ý việc nên làm (tick được), ghi chú cuối ngày. Có nút xem trước ngày mai. |
 | **Sức khỏe** | Nhập chiều cao, cân nặng; biểu đồ chuẩn WHO bé trai (chiều cao, cân nặng, BMI theo tuổi) với vùng −2SD…+2SD và đường trung vị; diễn giải bằng lời. Nhật ký ốm/sốt, thuốc, đi khám; nhắc khám định kỳ 6 tháng. Dinh dưỡng theo tuổi. *Không có mục tiêm chủng.* |
 | **Phát triển** | Mốc phát triển theo tuổi (5 lĩnh vực), theo dõi ngôn ngữ của Minh Trí kèm trò chơi luyện nói, gợi ý ứng xử với cảm xúc. |
-| **Học tập** | Lộ trình tiền tiểu học 12 tuần × 5 buổi cho Quốc Trí (Tiếng Việt, Toán, Viết), lịch + bài tập tiếng Anh ở trung tâm, học qua chơi cho Minh Trí. |
+| **Học tập** | Lộ trình tiền tiểu học **linh động** cho Quốc Trí (Tiếng Việt, Toán, Tập viết – mỗi môn 60 nhiệm vụ, đi theo nhịp riêng), lịch + bài tập tiếng Anh ở trung tâm, học qua chơi cho Minh Trí. |
 | **Thêm** | Lịch hằng ngày (ngày đi học / ngày ở nhà, chỉnh giờ), báo cáo tuần (xuất PDF), nhắc việc, góc thần số học, sao lưu/khôi phục, đổi mã PIN. |
 
 An toàn: mọi lời khuyên sức khỏe kèm câu *“Thông tin tham khảo, không thay thế bác sĩ.”*; app không đưa liều thuốc; khi mẹ nhập dấu hiệu nguy hiểm (co giật, khó thở, sốt cao kéo dài…) app hiện **“Đưa bé đi khám ngay”**. Thần số học chỉ dùng để chọn lời khen và chủ đề trò chơi.
@@ -84,6 +84,19 @@ Toàn bộ nội dung nằm trong `src/data/`, là file JSON – sửa chữ tro
 | `numerology.json` | Mô tả các số chủ đạo |
 | `who/*.json` | Bảng LMS của WHO cho bé trai (không nên sửa) |
 
+### Bài học linh động theo sức của con
+
+Kho giáo án (12 tuần × 5 buổi × 3 môn) chỉ là **nguồn nội dung**. Bài mỗi ngày do app soạn ở **Học tập → Mở bài hôm nay**:
+
+- Mỗi **nhiệm vụ** (một phần Tiếng Việt, Toán hoặc Tập viết) có phép thử nhanh, các bước, và ngay bên dưới là chỗ mẹ **đánh giá** (👍 Tốt · 🔁 Cần ôn · ⏳ Chưa được) cùng **ô ghi chú riêng**.
+- **Tốt** → bài sau sang phần kế tiếp của môn đó. **Cần ôn** → sang phần kế tiếp và ôn lại 2–3 phút. **Chưa được** → bài sau **học lại đúng phần đó**, kèm ghi chú lần trước của mẹ và gợi ý dạy lại.
+- Con làm được ngay phép thử nhanh → mẹ bấm bỏ qua, app đưa luôn **phần kế tiếp** của môn đó ra (tối đa 4 phần một môn mỗi lần). Môn nào con hay làm được ngay thì bài sau đưa sẵn 2 phần.
+- Ba môn **đi theo nhịp riêng**; hôm nào chỉ học 1–2 phần cũng được, phần chưa chấm coi như chưa học.
+- **Nhật ký dạy** giữ mọi đánh giá và ghi chú, bấm vào để sửa. Báo cáo tuần liệt kê từng nhiệm vụ, phần đang học lại và ghi chú của mẹ.
+- Mẹ vẫn có thể mở thẳng một buổi trong kho giáo án để xem trước hoặc dạy và chấm tại đó.
+
+Quy tắc chọn bài nằm ở `src/engine/review.ts` (có unit test trong `src/engine/engine.test.ts`).
+
 ### Sửa giáo án
 
 Mở `src/data/curriculum/tuan-XX.json`. Mỗi buổi có dạng:
@@ -118,12 +131,12 @@ Mở `src/data/curriculum/tuan-XX.json`. Mỗi buổi có dạng:
 Bộ giáo án hiện tại soạn cho bé **đã thuộc mặt chữ, nhận biết số, đếm được, ghép được vài từ nhưng chưa viết được chữ viết thường** (toàn viết chữ in hoa): tuần 1 rà nhanh tìm chỗ hổng, sau đó học dấu thanh, âm ghép, vần, đọc câu; Toán đi từ so sánh, tách – gộp tới cộng trừ; **Tập viết là phần dài nhất mỗi buổi** (13 nét cơ bản → chữ thường theo nhóm nét → nối chữ, dấu thanh → tiếng, từ, tên con, câu).
 
 Ba trường giúp mẹ theo sát và bỏ bước thừa:
-- `skipIf` – phép **thử nhanh** khoảng 1 phút trước khi dạy. Con làm được ngay thì mẹ bấm “bỏ qua phần này” (app ẩn các bước và chấm “Tốt” cho môn đó). Buổi 5 (ôn tập) không có.
+- `skipIf` – phép **thử nhanh** khoảng 1 phút trước khi dạy. Con làm được ngay thì mẹ bấm “bỏ qua phần này” (app ẩn các bước, chấm “Tốt” và đưa phần kế tiếp ra). Buổi 5 (ôn tập) không có.
 - `passWhen` – dấu hiệu **“Đạt khi”** để mẹ chấm Tốt / Cần ôn.
 - `watch` – lỗi hay gặp và cách sửa (**“Mẹ để ý”**), luôn có ở phần Viết.
 
 Quy tắc cần giữ (chạy `npm test` sẽ báo nếu sai):
-- **Không đổi `id`** của buổi và của `reviewItems` (app dùng để nhớ buổi đã học, mục cần ôn).
+- **Không đổi `id`** của buổi và của `reviewItems` (app dùng mã này để nhớ từng nhiệm vụ đã học, kết quả và ghi chú).
 - `minutes` = tổng phút của 3 phần + trò chơi, nằm trong 30–40.
 - `parts` đủ 3 môn theo thứ tự `tieng-viet`, `toan`, `viet`; mỗi phần ít nhất 2 bước, có `passWhen`; buổi 1–4 có thêm `skipIf` (phần Viết có thêm `watch`).
 - Tiếng/từ cho con đọc, viết chỉ dùng âm, dấu, vần đã dạy tới buổi đó.

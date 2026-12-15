@@ -95,8 +95,20 @@ export function ReportScreen() {
         <h3>Tiến độ học</h3>
         {preschool ? (
           <>
-            <p>Tuần này học <b>{report.lessons.count}</b> buổi tiền tiểu học · tổng tiến độ {progress.done}/{progress.total} buổi ({progress.percent}%).</p>
+            <p>Tuần này học <b>{report.lessons.count}</b> lần, dạy {report.lessons.titles.length} nhiệm vụ · tổng tiến độ {progress.done}/{progress.total} nhiệm vụ ({progress.percent}%).</p>
             {report.lessons.titles.length > 0 && <ul>{report.lessons.titles.map((t) => <li key={t}>{t}</li>)}</ul>}
+            {report.lessons.relearn.length > 0 && (
+              <>
+                <p><b>Chưa được, đang học lại:</b></p>
+                <ul>{report.lessons.relearn.map((t) => <li key={t}>{t}</li>)}</ul>
+              </>
+            )}
+            {report.lessons.notes.length > 0 && (
+              <>
+                <p><b>Ghi chú của mẹ khi dạy:</b></p>
+                <ul>{report.lessons.notes.map((t, i) => <li key={i}>{t}</li>)}</ul>
+              </>
+            )}
             {report.lessons.needReview.length > 0 && (
               <>
                 <p><b>Cần ôn lại:</b></p>
