@@ -4,7 +4,7 @@ import type { BlockType, Child, Schedule, ScheduleBlock } from '../types';
 import { newId, useStore } from '../state/store';
 import { bandOf, blocksFor, dayKind, type DayKind } from '../state/selectors';
 import {
-  buildDaySchedule, checkSchedule, DEFAULT_SCHOOL_DAYS, defaultBlocks, defaultSchoolBlocks, scheduleTotals, sortBlocks,
+  buildDaySchedule, checkSchedule, DEFAULT_SCHOOL_DAYS, defaultBlocks, defaultSchoolBlocks, SCHEDULE_TEMPLATE_VERSION, scheduleTotals, sortBlocks,
 } from '../engine/schedule';
 import { scheduleTypes } from '../data';
 import { todayISO, WEEKDAY_NAMES } from '../lib/date';
@@ -43,6 +43,7 @@ export function ScheduleScreen() {
       schoolBlocks: saved?.schoolBlocks ?? defaultSchoolBlocks(band),
       schoolDays,
       schoolOff,
+      templateVersion: saved?.templateVersion ?? SCHEDULE_TEMPLATE_VERSION,
       ...patch,
     });
   const persistBlocks = (next: ScheduleBlock[]) => persist(isSchool ? { schoolBlocks: sortBlocks(next) } : { blocks: sortBlocks(next) });

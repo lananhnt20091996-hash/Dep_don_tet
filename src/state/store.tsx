@@ -10,7 +10,7 @@ import { MemoryAdapter } from '../storage/memory';
 import { ClaudeDbAdapter, type DbCollection, type SyncStatus } from '../storage/claudedb';
 import { IS_ARTIFACT, claudeUse } from '../platform';
 import { scheduleBands, seed } from '../data';
-import { bandForAge, defaultBlocks, defaultSchoolBlocks } from '../engine/schedule';
+import { bandForAge, defaultBlocks, defaultSchoolBlocks, migrateSchedule, SCHEDULE_TEMPLATE_VERSION } from '../engine/schedule';
 import { calcAge } from '../engine/age';
 import { todayISO } from '../lib/date';
 
@@ -120,7 +120,8 @@ export function buildSeed(today: string, now: number): Change[] {
       collection: 'schedules',
       record: {
         id: c.id, childId: c.id, bandId: band.id, blocks: defaultBlocks(band),
-        schoolBlocks: defaultSchoolBlocks(band), schoolDays: seed.school.days, updatedAt: now,
+        schoolBlocks: defaultSchoolBlocks(band), schoolDays: seed.school.days,
+        templateVersion: SCHEDULE_TEMPLATE_VERSION, updatedAt: now,
       } as unknown as StoredRecord,
     });
   }
@@ -186,6 +187,13 @@ function LoadedStore({ opened, children }: { opened: Opened; children: ReactNode
   const reload = useCallback(async () => {
     const existing = await store.getAll('children');
     if (existing.length === 0) await store.putMany(buildSeed(todayISO(), Date.now()));
+    // Nâng lịch đã lưu lên khung giờ mới (chỉ khi dữ liệu đang cầm là bản máy chủ đã xác nhận).
+    if (!(store instanceof ClaudeDbAdapter) || store.confirmed) {
+      for (const s of (await store.getAll('schedules')) as unknown as Schedule[]) {
+        const next = s.deleted ? null : migrateSchedule(s);
+        if (next) await store.put('schedules', { ...next, updatedAt: Date.now() } as unknown as StoredRecord);
+      }
+    }
     const next = {} as Record<Collection, StoredRecord[]>;
     for (const c of COLLECTIONS) next[c] = (await store.getAll(c)).filter((r) => !r.deleted);
     const loaded = next as unknown as AppData;

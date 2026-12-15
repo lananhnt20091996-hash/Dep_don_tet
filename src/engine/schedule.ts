@@ -1,5 +1,5 @@
 // Lịch hằng ngày: chọn khung giờ mặc định theo tuổi, ghép buổi tiếng Anh, tính tổng ngủ/vận động/màn hình.
-import type { BlockType, EnglishClass, ScheduleBlock } from '../types';
+import type { BlockType, EnglishClass, Schedule, ScheduleBlock } from '../types';
 import { minutesToTime, timeToMinutes } from '../lib/date';
 
 export interface ScheduleBand {
@@ -36,6 +36,37 @@ export function defaultBlocks(band: ScheduleBand): ScheduleBlock[] {
 export function defaultSchoolBlocks(band: ScheduleBand): ScheduleBlock[] {
   if (!band.schoolBlocks) return defaultBlocks(band);
   return band.schoolBlocks.map((b, i) => ({ ...b, id: `${band.id}-t${i + 1}` }));
+}
+
+/** Đời hiện tại của khung giờ mặc định. Tăng số này khi sửa khung và cần nâng lịch mẹ đã lưu. */
+export const SCHEDULE_TEMPLATE_VERSION = 2;
+
+const LEAVE_LABEL = 'Ra khỏi nhà đi học (ăn sáng ở trường)';
+
+/**
+ * Nâng lịch đã lưu lên đời khung giờ mới mà không đụng tới những gì mẹ đã tự sửa.
+ * Đời 2: hai bé ăn sáng ở trường và ra khỏi nhà lúc 7:30 → ngày đi học bỏ bữa sáng ở nhà
+ * (chỉ bỏ mục mặc định còn nguyên), thêm mục "Ra khỏi nhà" 7:30, ghi rõ ăn sáng ở trường.
+ * Trả về null nếu lịch không cần đổi.
+ */
+export function migrateSchedule<T extends Pick<Schedule, 'schoolBlocks' | 'templateVersion'>>(schedule: T): T | null {
+  if ((schedule.templateVersion ?? 1) >= SCHEDULE_TEMPLATE_VERSION) return null;
+  let school = schedule.schoolBlocks;
+  if (school) {
+    const firstSchool = Math.min(...school.filter((b) => b.type === 'truong').map((b) => timeToMinutes(b.time)), 24 * 60);
+    school = school
+      .filter((b) => !(b.type === 'an-chinh' && b.label === 'Bữa sáng' && timeToMinutes(b.time) < firstSchool))
+      .map((b) =>
+        b.type === 'truong' && /\(ăn trưa, (ngủ|nghỉ) trưa, học và chơi ở lớp\)$/.test(b.label)
+          ? { ...b, label: b.label.replace('(ăn trưa,', '(ăn sáng, ăn trưa,') }
+          : b,
+      );
+    if (firstSchool < 24 * 60 && !school.some((b) => b.id === 'ra-khoi-nha' || b.label === LEAVE_LABEL)) {
+      school.push({ id: 'ra-khoi-nha', time: '07:30', minutes: 30, type: 'khac', label: LEAVE_LABEL });
+    }
+    school = sortBlocks(school);
+  }
+  return { ...schedule, schoolBlocks: school, templateVersion: SCHEDULE_TEMPLATE_VERSION };
 }
 
 /** Hôm đó bé có đi học không. */

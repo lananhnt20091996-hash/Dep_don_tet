@@ -3,7 +3,8 @@ import { calcAge, daysToBirthday, formatAge } from './age';
 import { lifePathNumber } from './numerology';
 import { assessGrowth, bmiOf, classifyZ, lmsAt, valueAtZ, zScore, type LmsRow, type WhoTables } from './who';
 import {
-  bandForAge, buildDaySchedule, checkSchedule, currentAndNext, defaultBlocks, defaultSchoolBlocks, isSchoolDay, scheduleTotals,
+  bandForAge, buildDaySchedule, checkSchedule, currentAndNext, defaultBlocks, defaultSchoolBlocks, isSchoolDay, migrateSchedule,
+  SCHEDULE_TEMPLATE_VERSION, scheduleTotals,
   type ScheduleBand,
 } from './schedule';
 import { curriculumProgress, nextSession, pickReviewItems } from './review';
@@ -13,10 +14,7 @@ import { checkDanger, type DangerConfig } from './danger';
 import { checkupStatus } from './health';
 import { generateSuggestions, isEligible, MAX_SUGGESTIONS, MIN_SUGGESTIONS } from './suggestions';
 import { buildWeeklyReport } from './report';
-import type {
-  Child, DayLog, EnglishClass, HealthEntry, LessonRecord, Measurement, Milestone, PlayActivity, Session,
-  SiblingActivity, SpeechGame, SpeechLog, SuggestionTemplate,
-} from '../types';
+import type { Child, DayLog, EnglishClass, HealthEntry, LessonRecord, Measurement, Milestone, PlayActivity, Session, SiblingActivity, SpeechGame, SpeechLog, SuggestionTemplate, Schedule } from '../types';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -196,6 +194,48 @@ describe('lịch hằng ngày', () => {
       expect(check.sleep.text).toContain('ước tính');
     }
     expect(scheduleTotals(defaultBlocks(bands[0])).estimated).toBe(false);
+  });
+  it('ngày đi học: không ăn sáng ở nhà, 7:30 ra khỏi nhà, ăn sáng ở trường', () => {
+    for (const band of bands) {
+      const blocks = defaultSchoolBlocks(band);
+      expect(blocks.some((b) => b.type === 'an-chinh' && b.time < '08:00'), band.id).toBe(false);
+      expect(blocks.find((b) => b.time === '07:30')?.label, band.id).toContain('Ra khỏi nhà');
+      expect(blocks.find((b) => b.type === 'truong')?.label, band.id).toContain('ăn sáng');
+      expect(blocks.find((b) => b.type === 'thuc-day')!.time < '07:30', band.id).toBe(true);
+      // Ngày ở nhà vẫn có bữa sáng.
+      expect(defaultBlocks(band).some((b) => b.label === 'Bữa sáng'), band.id).toBe(true);
+    }
+  });
+  it('nâng lịch đã lưu: bỏ bữa sáng mặc định ngày đi học, thêm mục ra khỏi nhà, giữ phần mẹ đã sửa', () => {
+    const old = [
+      { id: '5-t1', time: '06:15', minutes: 30, type: 'thuc-day' as const, label: 'Dậy sớm (mẹ đã sửa)' },
+      { id: '5-t2', time: '07:00', minutes: 30, type: 'an-chinh' as const, label: 'Bữa sáng' },
+      { id: '5-t3', time: '08:00', minutes: 540, type: 'truong' as const, label: 'Ở trường mầm non (ăn trưa, ngủ trưa, học và chơi ở lớp)', napMinutes: 80, activeMinutes: 45 },
+      { id: 'b_x', time: '17:30', minutes: 30, type: 'khac' as const, label: 'Học bơi' },
+      { id: '5-t5', time: '18:15', minutes: 30, type: 'an-chinh' as const, label: 'Bữa tối' },
+      { id: '5-t8', time: '20:45', minutes: 0, type: 'di-ngu' as const, label: 'Đi ngủ' },
+    ];
+    const saved: Pick<Schedule, 'schoolBlocks' | 'schoolDays' | 'templateVersion'> = { schoolBlocks: old, schoolDays: [1, 2, 3, 4, 5] };
+    const next = migrateSchedule(saved)!;
+    expect(next.templateVersion).toBe(SCHEDULE_TEMPLATE_VERSION);
+    expect(next.schoolDays).toEqual([1, 2, 3, 4, 5]);
+    expect(next.schoolBlocks!.map((b) => `${b.time} ${b.label}`)).toEqual([
+      '06:15 Dậy sớm (mẹ đã sửa)',
+      '07:30 Ra khỏi nhà đi học (ăn sáng ở trường)',
+      '08:00 Ở trường mầm non (ăn sáng, ăn trưa, ngủ trưa, học và chơi ở lớp)',
+      '17:30 Học bơi',
+      '18:15 Bữa tối',
+      '20:45 Đi ngủ',
+    ]);
+    expect(next.schoolBlocks!.find((b) => b.type === 'truong')).toMatchObject({ napMinutes: 80, activeMinutes: 45 });
+    // Đã nâng rồi thì không làm lại; lịch mới tạo cũng không cần nâng.
+    expect(migrateSchedule(next)).toBeNull();
+    expect(migrateSchedule({ schoolBlocks: defaultSchoolBlocks(bands[2]), templateVersion: SCHEDULE_TEMPLATE_VERSION })).toBeNull();
+    // Bữa sáng mẹ tự đặt tên khác thì giữ nguyên.
+    const custom = migrateSchedule({ schoolBlocks: [{ ...old[1], label: 'Uống sữa ở nhà' }, old[2]] })!;
+    expect(custom.schoolBlocks!.some((b) => b.label === 'Uống sữa ở nhà')).toBe(true);
+    // Lịch cũ chưa có ngày đi học thì chỉ đánh dấu đời mới.
+    expect(migrateSchedule({})).toEqual({ schoolBlocks: undefined, templateVersion: SCHEDULE_TEMPLATE_VERSION });
   });
   it('đi học thứ 2–thứ 6, nghỉ cuối tuần và khi mẹ bật nghỉ dài ngày', () => {
     expect([0, 1, 2, 3, 4, 5, 6].filter((d) => isSchoolDay(d))).toEqual([1, 2, 3, 4, 5]);

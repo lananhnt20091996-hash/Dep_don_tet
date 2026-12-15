@@ -55,6 +55,8 @@ export interface Schedule extends BaseRecord {
   schoolDays?: number[];
   /** Đang nghỉ học dài ngày (hè, Tết): mọi ngày dùng lịch ở nhà. */
   schoolOff?: boolean;
+  /** Đời khung giờ đã áp vào lịch này (xem migrateSchedule). Không có = đời 1. */
+  templateVersion?: number;
 }
 
 /** Buổi học tiếng Anh cố định hằng tuần ở trung tâm. */

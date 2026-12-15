@@ -24,9 +24,11 @@ App có một bản chạy thẳng trong trang Claude (artifact) – mở link l
 
 ## Lịch đi học và tiếng Anh
 
-- Hai bé học mầm non **8:00–17:00, thứ 2 đến thứ 6**. Mỗi bé có 2 khung giờ: **ngày đi học** (sáng ở nhà → ở trường → chiều tối ở nhà) và **ngày ở nhà** (cuối tuần, nghỉ lễ). Trong **Thêm → Lịch hằng ngày** mẹ đổi được thứ đi học, sửa từng mục, hoặc bật “Đang nghỉ học dài ngày”.
+- Hai bé học mầm non **8:00–17:00, thứ 2 đến thứ 6**. Hai bé **ra khỏi nhà lúc 7:30 và ăn sáng ở trường**, nên ngày đi học không có bữa sáng ở nhà. Mỗi bé có 2 khung giờ: **ngày đi học** (thức dậy → 7:30 ra khỏi nhà → ở trường → chiều tối ở nhà) và **ngày ở nhà** (cuối tuần, nghỉ lễ). Trong **Thêm → Lịch hằng ngày** mẹ đổi được thứ đi học, sửa từng mục, hoặc bật “Đang nghỉ học dài ngày”.
 - Số phút ngủ trưa và vận động ở trường là **ước tính** (sửa được khi chạm vào mục “Ở trường”), dùng để so với mục tiêu ngủ và vận động theo tuổi.
 - Trí Anh học tiếng Anh **thứ 2, 4, 5 lúc 19:45–21:15** (đã nhập sẵn, sửa ở **Học tập → Tiếng Anh**). Những ngày đó app bỏ giờ học ở nhà và giờ đọc truyện trùng giờ, lùi giờ ngủ đến 21:45 (tan học 30 phút). Vì vậy bài tiền tiểu học rơi vào 4 buổi/tuần (thứ 3, 6, 7, Chủ nhật): 60 buổi sẽ đi trong khoảng 15 tuần thay vì 12.
+
+- Khi sửa khung giờ mặc định mà muốn lịch mẹ đã lưu cũng đổi theo: tăng `SCHEDULE_TEMPLATE_VERSION` và thêm bước vào `migrateSchedule` trong `src/engine/schedule.ts` (chỉ sửa mục mặc định còn nguyên, giữ những gì mẹ đã tự chỉnh).
 
 ## Chạy trên máy tính
 
