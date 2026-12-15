@@ -148,6 +148,8 @@ export interface LessonRecord extends BaseRecord {
   reviewed: Record<string, Rating>;
   /** Việc đã gợi ý cho em và việc chung trong buổi này */
   siblingActivityIds?: string[];
+  /** Các phần mẹ đã bỏ qua vì con làm được ngay phép thử nhanh */
+  skipped?: Subject[];
   note?: string;
 }
 
@@ -167,7 +169,13 @@ export interface CurriculumPart {
   subject: Subject;
   minutes: number;
   content: string;
+  /** Phép thử nhanh ~1 phút trước khi dạy: con làm được ngay thì mẹ bỏ qua phần này */
+  skipIf?: string;
   steps: string[];
+  /** Dấu hiệu con đã nắm (để mẹ chấm “Tốt”) */
+  passWhen?: string;
+  /** Lỗi hay gặp và cách sửa */
+  watch?: string;
 }
 
 export interface ReviewItem {

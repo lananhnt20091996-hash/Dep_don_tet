@@ -25,6 +25,7 @@ export function SessionScreen({ id }: { id: string }) {
   const [ratings, setRatings] = useState<Record<Subject, Rating>>(record?.ratings ?? { 'tieng-viet': 'tot', toan: 'tot', viet: 'tot' });
   const [reviewed, setReviewed] = useState<Record<string, Rating>>(record?.reviewed ?? {});
   const [note, setNote] = useState(record?.note ?? '');
+  const [skipped, setSkipped] = useState<Subject[]>(record?.skipped ?? []);
 
   if (!session || !child) return <><TopBar title="Không tìm thấy buổi học" backTo="/hoc" /></>;
   const index = sessions.indexOf(session);
@@ -41,13 +42,21 @@ export function SessionScreen({ id }: { id: string }) {
   const recentSibling = records.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2).flatMap((r) => (r.sessionId === id ? [] : r.siblingActivityIds ?? []));
   const plan = pickSiblingActivities(session, index, playActivities, siblingActivities, recentSibling);
 
+  // Bỏ qua một phần vì con làm được ngay: ẩn các bước, chấm “Tốt” cho môn đó.
+  const toggleSkip = (subject: Subject) => {
+    const on = !skipped.includes(subject);
+    setSkipped(on ? [...skipped, subject] : skipped.filter((x) => x !== subject));
+    if (on) setRatings({ ...ratings, [subject]: 'tot' });
+  };
+
   const submit = async () => {
     const today = todayISO();
     const reviewedFull: Record<string, Rating> = {};
     for (const p of picks) reviewedFull[p.id] = reviewed[p.id] ?? 'tot';
     await save('lessons', {
       id: session.id, childId: child.id, sessionId: session.id, date: record?.date ?? today, ratings, reviewed: reviewedFull,
-      siblingActivityIds: [...plan.forLittle.map((a) => a.id), ...plan.together.map((a) => a.id)], note: note.trim() || undefined,
+      siblingActivityIds: [...plan.forLittle.map((a) => a.id), ...plan.together.map((a) => a.id)],
+      skipped: skipped.length ? skipped : undefined, note: note.trim() || undefined,
     });
     const log = data.days.find((d) => d.childId === child.id && d.date === today);
     if (log?.suggestions.some((s) => s.id === `bai-hoc:${session.id}` && !s.done)) {
@@ -94,13 +103,33 @@ export function SessionScreen({ id }: { id: string }) {
 
       <div className="card">
         <h2>Các bước dạy</h2>
-        {session.parts.map((p) => (
-          <div key={p.subject} className={`subject ${SUBJECT_CLASS[p.subject]}`}>
-            <div className="bold">{SUBJECT_LABEL[p.subject]} · {p.minutes} phút</div>
-            <div className="muted">{p.content}</div>
-            <ol className="steps">{p.steps.map((s) => <li key={s}>{s}</li>)}</ol>
-          </div>
-        ))}
+        {session.parts.some((p) => p.skipIf) && (
+          <p className="muted small mb">Mỗi phần mẹ cho con <b>thử nhanh</b> trước. Con làm được ngay thì bỏ qua, dành thời gian cho phần Tập viết.</p>
+        )}
+        {session.parts.map((p) => {
+          const isSkipped = skipped.includes(p.subject);
+          return (
+            <div key={p.subject} className={`subject ${SUBJECT_CLASS[p.subject]}`}>
+              <div className="bold">{SUBJECT_LABEL[p.subject]} · {p.minutes} phút{isSkipped && <span className="chip ok" style={{ marginLeft: 8 }}>đã bỏ qua</span>}</div>
+              <div className="muted">{p.content}</div>
+              {p.skipIf && (
+                <div className="quick">
+                  <div><b>⚡ Thử nhanh:</b> {p.skipIf}</div>
+                  <button className={`chipbtn mt ${isSkipped ? 'on' : ''}`} aria-pressed={isSkipped} onClick={() => toggleSkip(p.subject)}>
+                    {isSkipped ? '✓ Con làm được – đã bỏ qua (bấm để học lại)' : 'Con làm được → bỏ qua phần này'}
+                  </button>
+                </div>
+              )}
+              {!isSkipped && (
+                <>
+                  <ol className="steps">{p.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+                  {p.watch && <div className="hint"><b>👀 Mẹ để ý:</b> {p.watch}</div>}
+                  {p.passWhen && <div className="hint"><b>✅ Đạt khi:</b> {p.passWhen}</div>}
+                </>
+              )}
+            </div>
+          );
+        })}
       </div>
 
       {little && (
@@ -117,11 +146,11 @@ export function SessionScreen({ id }: { id: string }) {
         <h2>{record ? 'Mức thuộc của con' : 'Học xong – con thuộc đến đâu?'}</h2>
         {SUBJECTS.map((s) => (
           <div key={s} className="row" style={{ padding: '8px 0' }}>
-            <span className="grow bold">{SUBJECT_LABEL[s]}</span>
+            <span className="grow bold">{SUBJECT_LABEL[s]}{skipped.includes(s) && <span className="muted small"> · đã bỏ qua</span>}</span>
             <Toggle2 value={ratings[s]} a={{ value: 'tot', label: 'Tốt' }} b={{ value: 'can-on', label: 'Cần ôn' }} onChange={(v) => setRatings({ ...ratings, [s]: v })} />
           </div>
         ))}
-        <p className="muted small mb">Môn nào chấm “Cần ôn”, app sẽ tự đưa vào phần ôn lại của buổi sau.</p>
+        <p className="muted small mb">Xem dòng “Đạt khi” ở mỗi phần để chấm. Môn nào chấm “Cần ôn”, app sẽ tự đưa vào phần ôn lại của buổi sau.</p>
         <Field label="Ghi chú (không bắt buộc)"><textarea value={note} onChange={(e) => setNote(e.target.value)} placeholder="Con thích phần nào, vướng chỗ nào…" /></Field>
         <button className="btn block" onClick={submit}>{record ? 'Lưu thay đổi' : '✓ Đánh dấu đã học'}</button>
         {record && (
