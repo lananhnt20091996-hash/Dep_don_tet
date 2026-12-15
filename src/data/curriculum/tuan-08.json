@@ -1,325 +1,354 @@
 {
   "week": 8,
-  "title": "Vần có âm cuối n · Cộng trừ trong 10 và bốn hình · Chữ l, b, h, k",
+  "title": "Vần có âm cuối t, c · Làm quen số đến 100 · Chữ số và nối chữ trong vần",
   "focus": {
-    "tiengViet": "Vần an, on, ăn, ân, en, ên, in, un, ôn, ơn; đọc tiếng, từ, câu có vần",
-    "toan": "Luyện cộng trừ trong 10; hình vuông, hình tròn, hình tam giác, hình chữ nhật",
-    "viet": "Viết chữ l, b, h, k cỡ nhỡ (cao 5 ô li)"
+    "tiengViet": "12 vần có âm cuối t, c: at, ăt, ât, ot, ôt, ut, ac, ăc, âc, oc, ôc, uc; đọc tiếng, từ, câu ngắn có vần",
+    "toan": "Đếm theo chục đến 100; đọc số 21–100; so sánh hai số có hai chữ số",
+    "viet": "Chữ số 0–9 cao 4 ô li; nối chữ trong vần ai, oi, an; viết từ 2 tiếng ô tô, xe tải, lái xe"
   },
   "sessions": [
     {
       "id": "t08b1",
       "week": 8,
       "session": 1,
-      "title": "Vần an, on · Cộng trong 10; hình tròn, hình vuông · Chữ l",
+      "title": "Vần at, ăt, ât · Đếm theo chục đến 100 · Viết số 0, 1, 2, 3, 4",
       "minutes": 36,
       "goals": [
-        "Đánh vần, đọc trơn được vần an, on và tiếng có vần an, on",
-        "Cộng thành thạo trong 10; gọi đúng tên hình tròn, hình vuông",
-        "Viết được chữ l cao 5 ô li"
+        "Đánh vần và đọc trơn được tiếng, từ có vần at, ăt, ât",
+        "Đếm được theo chục từ 10 đến 100 và đọc đúng các số tròn chục",
+        "Viết đúng chiều, đúng độ cao các chữ số 0, 1, 2, 3, 4"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Vần an, on",
+          "minutes": 10,
+          "content": "Vần at, ăt, ât",
+          "skipIf": "Mẹ viết 6 tiếng: cát, hát, mắt, dắt, đất, gật; con đọc trơn đúng cả 6 tiếng, mỗi tiếng dưới 3 giây.",
           "steps": [
-            "Mẹ giơ thẻ an, đánh vần “a – nờ – an”; con đánh vần “bờ – an – ban – huyền – bàn”, “thờ – an – than”; rồi đọc trơn: bàn, bạn, than, đàn, nhãn.",
-            "Mẹ giơ thẻ on, đánh vần “o – nờ – on”; con đánh vần “cờ – on – con”, “đờ – on – đon – sắc – đón”; rồi đọc trơn: con, đón, nón, ngon, chọn.",
-            "Con đọc từ: cái bàn, bạn nhỏ, xe con, nón lá.",
-            "Con đọc câu: “Mẹ lái xe đón con.”, “Xe tải chở than về kho.”"
-          ]
+            "Mẹ giơ thẻ at, đánh vần “a – tờ – at”; con đánh vần “cờ – at – cat – sắc – cát”, “hờ – at – hat – sắc – hát”; đọc trơn: cát, hát, bát, mát.",
+            "Làm tương tự với ăt “á – tờ – ăt” và ât “ớ – tờ – ât”: “mờ – ăt – măt – sắc – mắt”, “đờ – ât – đât – sắc – đất”; con đọc trơn: mắt, dắt, mặt, đất, gật, mật.",
+            "Con đọc từ: xe chở cát, dắt xe, mặt đất, bát to; rồi đọc câu: “Xe ben chở đất cát.”, “Bé dắt xe ra ngõ.”"
+          ],
+          "passWhen": "Con tự đánh vần và đọc đúng ít nhất 5/6 tiếng: cát, hát, mắt, dắt, đất, gật.",
+          "watch": "Con đọc thiếu dấu thanh ở tiếng có t đứng cuối → mẹ nhắc: vần có t ở cuối chỉ đi với dấu sắc hoặc dấu nặng, rồi đọc lại “cát, mặt”."
         },
         {
           "subject": "toan",
-          "minutes": 11,
-          "content": "Luyện cộng trong 10; hình tròn, hình vuông",
+          "minutes": 8,
+          "content": "Đếm theo chục: 10, 20… 100",
+          "skipIf": "Con đếm theo chục từ 10 đến 100 rồi đếm ngược từ 100 về 10; đọc đúng cả 4 thẻ số mẹ giơ bất kỳ: 40, 70, 90, 100.",
           "steps": [
-            "Con tính nhanh 5 phép cộng mẹ đọc: 4 + 3, 5 + 5, 6 + 2, 3 + 6, 7 + 1.",
-            "Mẹ cho con xem nắp chai, bánh xe: đây là hình tròn; rồi tờ giấy gấp vuông: đây là hình vuông, có 4 cạnh bằng nhau.",
-            "Con đi tìm quanh nhà 3 đồ vật có hình tròn, 3 đồ vật có hình vuông và gọi tên hình.",
-            "Mẹ vẽ lẫn 4 hình tròn và 3 hình vuông, con đếm từng loại rồi nói phép cộng 4 + 3 = 7."
-          ]
+            "Mẹ chuẩn bị 10 thẻ chục (mỗi thẻ vẽ 10 chấm tròn). Con xếp từng thẻ và đếm: 1 chục là mười, 2 chục là hai mươi, 3 chục là ba mươi… 10 chục là một trăm.",
+            "Mẹ xếp 10 thẻ số 10, 20… 100 thành hàng; con chỉ và đọc xuôi, đọc ngược. Mẹ nhắc: đọc “hai mươi”, không đọc “hai mười”.",
+            "Mẹ úp 2 thẻ số bất kỳ trong hàng, con nói số bị úp. Rồi mẹ hỏi: “5 chục là bao nhiêu?”, “80 là mấy chục?”"
+          ],
+          "passWhen": "Con đếm theo chục đến 100 không sót và đọc đúng ít nhất 4/5 thẻ: 30, 50, 60, 80, 100."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Chữ l",
+          "minutes": 13,
+          "content": "Chữ số 0, 1, 2, 3, 4 (cao 4 ô li)",
+          "skipIf": "Mẹ đọc “không, một, hai, ba, bốn”, con viết 5 chữ số vào vở: cao đúng 4 ô li, không số nào bị ngược, chân số chạm dòng kẻ đậm.",
           "steps": [
-            "Nhắc tư thế ngồi; con viết 3 nét khuyết trên để khởi động.",
-            "Mẹ viết mẫu chữ l: nét khuyết trên cao 5 ô li nối liền nét móc ngược ở dưới; con dùng ngón tay đếm đủ 5 ô li.",
-            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ l."
-          ]
+            "Khởi động 1 phút: con viết 2 nét cong kín và 2 nét sổ thẳng cao 4 ô li, 2 nét ngang. Rồi con dùng ngón tay viết 0, 1, 2, 3, 4 thật to trên mặt bàn theo tay mẹ.",
+            "Mẹ viết mẫu nét chấm mờ, vừa viết vừa nói: số 0 đặt bút ở đỉnh ô li 4, viết nét cong kín; số 1 là nét xiên phải ngắn rồi sổ thẳng xuống dòng kẻ đậm. Con tô mỗi số 3 lần.",
+            "Số 2: cong ở trên, xiên xuống trái rồi nét ngang. Số 3: nét ngang, xiên trái ngắn, nét cong hở trái. Số 4: nét xiên trái, nét ngang, nhấc bút viết nét sổ thẳng. Con tô mỗi số 3 lần.",
+            "Con tự viết vào vở ô li mỗi số 1 dòng ngắn (5 số), mỗi số cách nhau 1 ô. Viết xong, con khoanh tròn 1 chữ số con thấy đẹp nhất."
+          ],
+          "passWhen": "Con tự viết 0, 1, 2, 3, 4 cao 4 ô li, đúng chiều (số 2, 3, 4 không quay ngược), chân số chạm dòng kẻ đậm.",
+          "watch": "Con viết số 2 hoặc số 3 quay ngược → mẹ chấm 1 chấm đỏ ở điểm đặt bút, vẽ mũi tên chỉ hướng đi rồi cho con tô lại 2 lần."
         }
       ],
       "materials": [
-        "Thẻ vần an, on và 8 thẻ tiếng",
-        "Nắp chai, 1 tờ giấy gấp hình vuông",
-        "Vở ô li, bút chì",
-        "Giấy trắng, bút màu"
+        "Thẻ vần at, ăt, ât và 6 thẻ tiếng",
+        "10 thẻ chục (mỗi thẻ vẽ 10 chấm tròn), 10 thẻ số 10, 20… 100",
+        "Vở ô li, bút chì, 1 bút màu đỏ",
+        "Bút màu để tô xe"
       ],
       "game": {
-        "name": "Xe ô tô vuông tròn",
+        "name": "Vẽ biển số xe 0, 1, 2, 3, 4",
         "theme": "ve",
         "minutes": 5,
-        "how": "Con vẽ một chiếc xe ô tô chỉ bằng hình vuông và hình tròn: thân xe, cửa kính là hình vuông; bánh xe, đèn xe là hình tròn. Vẽ xong, con đếm số hình vuông, số hình tròn rồi cộng lại xem đã dùng tất cả mấy hình. Mẹ viết lên thân xe các tiếng con, bạn, đón, bàn để con đọc rồi tô màu xe."
+        "how": "Con vẽ 3 chiếc xe vào vở ô li, mỗi xe có một biển số hình chữ nhật cao 4 ô li. Mẹ đọc cho mỗi xe 3 số trong các số 0, 1, 2, 3, 4 (ví dụ “bốn – không – hai”), con viết vào biển số. Viết đúng chiều cả 3 biển thì con tô màu cho xe."
       },
       "reviewItems": [
-        { "id": "t08b1-tv", "subject": "tieng-viet", "text": "Đánh vần “a – nờ – an”, “o – nờ – on”; đọc trơn: bàn, bạn, con, đón con" },
-        { "id": "t08b1-toan", "subject": "toan", "text": "Tính 6 + 2, 3 + 6, 5 + 5; chỉ 2 đồ vật hình tròn và 2 đồ vật hình vuông trong nhà" },
-        { "id": "t08b1-viet", "subject": "viet", "text": "Viết 5 chữ l, nét khuyết trên cao đủ 5 ô li" }
+        { "id": "t08b1-tv", "subject": "tieng-viet", "text": "Đánh vần “a – tờ – at”, “á – tờ – ăt”, “ớ – tờ – ât”; đọc trơn: xe chở cát, dắt xe, mặt đất" },
+        { "id": "t08b1-toan", "subject": "toan", "text": "Đếm theo chục từ 10 đến 100 và ngược lại; trả lời: 5 chục là bao nhiêu? 80 là mấy chục?" },
+        { "id": "t08b1-viet", "subject": "viet", "text": "Viết chữ số 0, 1, 2, 3, 4 mỗi số 3 lần, cao 4 ô li, đúng chiều" }
       ]
     },
     {
       "id": "t08b2",
       "week": 8,
       "session": 2,
-      "title": "Vần ăn, ân · Trừ trong 10; hình tam giác, hình chữ nhật · Chữ b",
+      "title": "Vần ot, ôt, ut · Đọc số 21–50 · Viết số 5, 6, 7, 8, 9",
       "minutes": 36,
       "goals": [
-        "Đánh vần, đọc trơn được vần ăn, ân và tiếng có vần ăn, ân",
-        "Trừ thành thạo trong 10; gọi đúng tên hình tam giác, hình chữ nhật",
-        "Viết được chữ b cao 5 ô li, có nét thắt"
+        "Đánh vần và đọc trơn được tiếng, từ có vần ot, ôt, ut",
+        "Đọc đúng các số từ 21 đến 50, kể cả “mốt”, “lăm”, “tư”",
+        "Viết đúng chiều, đúng độ cao các chữ số 5, 6, 7, 8, 9"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Vần ăn, ân",
+          "minutes": 10,
+          "content": "Vần ot, ôt, ut",
+          "skipIf": "Mẹ viết 6 tiếng: ngọt, hót, cột, tốt, bút, hút; con đọc trơn đúng cả 6 tiếng, mỗi tiếng dưới 3 giây.",
           "steps": [
-            "Ôn nhanh 4 thẻ: bàn, bạn, con, đón.",
-            "Mẹ giơ thẻ ăn, đánh vần “á – nờ – ăn”; con đánh vần “khờ – ăn – khăn”, “lờ – ăn – lăn”; rồi đọc trơn: ăn, khăn, lăn, chăn, rắn, ngắn.",
-            "Mẹ giơ thẻ ân, đánh vần “ớ – nờ – ân”; con đánh vần “sờ – ân – sân”, “gờ – ân – gân – huyền – gần”; rồi đọc trơn: sân, gần, cân, mận, phấn.",
-            "Con đọc từ và câu: cái khăn, sân nhà, quả mận; “Xe đỗ ở sân nhà.”, “Nhà bé gần chợ.”"
-          ]
+            "Mẹ giơ thẻ ot, đánh vần “o – tờ – ot”; con đánh vần “hờ – ot – hot – sắc – hót”, “ngờ – ot – ngot – nặng – ngọt”; đọc trơn: hót, ngọt, nhót.",
+            "Làm tương tự với ôt “ô – tờ – ôt” và ut “u – tờ – ut”: “cờ – ôt – côt – nặng – cột”, “bờ – ut – but – sắc – bút”; con đọc trơn: cột, tốt, một, bút, hút, út.",
+            "Con đọc từ: cột đèn, số một, bút chì, xe tốt; rồi đọc câu: “Xe đỗ ở cột đèn.”, “Bé có một cái bút chì.”"
+          ],
+          "passWhen": "Con đọc trơn đúng ít nhất 4/5 từ: cột đèn, số một, bút chì, xe tốt, quả ngọt."
         },
         {
           "subject": "toan",
-          "minutes": 11,
-          "content": "Luyện trừ trong 10; hình tam giác, hình chữ nhật",
+          "minutes": 8,
+          "content": "Đọc số 21–50",
+          "skipIf": "Mẹ viết 5 số: 21, 25, 34, 41, 50; con đọc đúng cả 5 (hai mươi mốt, hai mươi lăm, ba mươi tư, bốn mươi mốt, năm mươi).",
           "steps": [
-            "Con tính nhanh 5 phép trừ mẹ đọc: 7 − 2, 9 − 4, 10 − 3, 8 − 6, 6 − 6.",
-            "Mẹ đưa hình tam giác và hình chữ nhật cắt sẵn: hình tam giác có 3 cạnh, hình chữ nhật có 2 cạnh dài và 2 cạnh ngắn; con sờ và đếm cạnh.",
-            "Con tìm quanh nhà đồ vật hình chữ nhật (cánh cửa, quyển vở) và hình tam giác (mái nhà đồ chơi, miếng bánh cắt góc).",
-            "Mẹ xếp 9 hình cắt sẵn, lấy đi 4 hình; con nói phép trừ 9 − 4 = 5 và gọi tên các hình còn lại."
-          ]
+            "Mẹ xếp 2 thẻ chục và 3 nắp chai rời: “2 chục và 3 là hai mươi ba”, viết 23. Con xếp và đọc: 26, 32, 48 (số đứng trước chỉ chục, số đứng sau chỉ phần rời).",
+            "Mẹ dạy 3 cách đọc riêng: số cuối là 1 đọc “mốt” (21, 31, 41), số cuối là 5 đọc “lăm” (25, 35, 45), số cuối là 4 đọc “tư” (24, 34, 44). Con đọc theo từng số.",
+            "Con và mẹ đếm tiếp nối từ 20 đến 50, mỗi người một số. Rồi mẹ viết 6 số bất kỳ: 22, 27, 31, 35, 44, 50; con đọc."
+          ],
+          "passWhen": "Con đọc đúng ít nhất 5/6 số: 22, 27, 31, 35, 44, 50; nói đúng “mốt” ở 31 và “lăm” ở 35.",
+          "watch": "Con đọc 21 là “hai mươi một”, 25 là “hai mươi năm” → mẹ đọc mẫu “mốt, lăm” rồi cho con đọc liền 21, 31, 41 và 25, 35, 45."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Chữ b",
+          "minutes": 13,
+          "content": "Chữ số 5, 6, 7, 8, 9 (cao 4 ô li)",
+          "skipIf": "Mẹ đọc “năm, sáu, bảy, tám, chín”, con viết 5 chữ số vào vở: cao đúng 4 ô li, không số nào bị ngược, chân số chạm dòng kẻ đậm.",
           "steps": [
-            "Nhắc tư thế ngồi; con viết lại 3 chữ l.",
-            "Mẹ viết mẫu chữ b: nét khuyết trên cao 5 ô li nối nét móc ngược, cuối nét lượn vào thành một nét thắt nhỏ.",
-            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ b; mẹ nhắc nét thắt nhỏ ở phía trên bên phải."
-          ]
+            "Khởi động 1 phút: con viết 2 nét ngang, 2 nét cong hở trái, 2 nét cong kín cao 2 ô li. Rồi con dùng ngón tay viết 5, 6, 7, 8, 9 thật to trên mặt bàn theo tay mẹ.",
+            "Mẹ viết mẫu nét chấm mờ, vừa viết vừa nói: số 5 có nét ngang trên cùng, nét sổ thẳng ngắn rồi nét cong hở trái; số 6 cong từ đỉnh ô li 4 xuống rồi cuộn thành vòng kín. Con tô mỗi số 3 lần.",
+            "Số 7: nét ngang, nét xiên trái dài, thêm nét ngang ngắn ở giữa. Số 8: viết liền một nét, vòng trên nhỏ, vòng dưới to. Số 9: nét cong kín ở trên rồi kéo cong xuống. Con tô mỗi số 3 lần.",
+            "Con tự viết vào vở ô li mỗi số 1 dòng ngắn (5 số), mỗi số cách nhau 1 ô. Viết xong, con khoanh tròn 1 chữ số con thấy đẹp nhất."
+          ],
+          "passWhen": "Con tự viết 5, 6, 7, 8, 9 cao 4 ô li, đúng chiều (số 5, 7, 9 không quay ngược), không lẫn số 6 với số 9.",
+          "watch": "Con lẫn 6 với 9 hoặc viết 5, 7 quay ngược → mẹ nói mẹo “số 6 bụng ở dưới, số 9 đầu ở trên”, chấm điểm đặt bút cho con tô lại."
         }
       ],
       "materials": [
-        "Thẻ vần ăn, ân và 8 thẻ tiếng",
-        "9 hình cắt sẵn bằng giấy: tròn, vuông, tam giác, chữ nhật",
+        "Thẻ vần ot, ôt, ut và 6 thẻ tiếng",
+        "5 thẻ chục, 9 nắp chai",
         "Vở ô li, bút chì",
-        "1 xe ô tô đồ chơi"
+        "5 xe ô tô đồ chơi, 10 mảnh giấy nhỏ làm biển số, băng dính"
       ],
       "game": {
-        "name": "Biển báo trên phố",
+        "name": "Gọi xe mang biển số 21 đến 50",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Mẹ lấy 4 hình cắt sẵn (tròn, vuông, tam giác, chữ nhật) làm biển báo, viết lên mỗi biển một tiếng: sân, khăn, gần, ăn, rồi đặt dọc một con phố tưởng tượng. Con lái xe tới biển nào thì dừng lại, nói tên hình của biển và đọc to tiếng trên biển. Đọc đúng cả 4 biển, xe được về đỗ ở sân."
+        "how": "Mẹ dán lên 5 xe đồ chơi 5 mảnh giấy ghi số: 21, 25, 34, 41, 50. Mẹ gọi “xe số ba mươi tư chạy ra!”, con tìm đúng xe và lái đi. Hết 5 xe thì đổi vai: con đọc số, mẹ lái. Cuối cùng con viết các số 5, 6, 7, 8, 9 lên 5 biển số mới."
       },
       "reviewItems": [
-        { "id": "t08b2-tv", "subject": "tieng-viet", "text": "Đánh vần “á – nờ – ăn”, “ớ – nờ – ân”; đọc trơn: khăn, sân nhà, gần, quả mận" },
-        { "id": "t08b2-toan", "subject": "toan", "text": "Tính 9 − 4, 10 − 3, 8 − 6; chỉ 1 đồ vật hình tam giác và 2 đồ vật hình chữ nhật" },
-        { "id": "t08b2-viet", "subject": "viet", "text": "Viết 5 chữ b cao 5 ô li, có nét thắt nhỏ ở cuối chữ" }
+        { "id": "t08b2-tv", "subject": "tieng-viet", "text": "Đánh vần “o – tờ – ot”, “ô – tờ – ôt”, “u – tờ – ut”; đọc trơn: cột đèn, số một, bút chì" },
+        { "id": "t08b2-toan", "subject": "toan", "text": "Đọc 5 số mẹ viết: 21, 25, 34, 41, 50 (nhớ đọc “mốt”, “lăm”, “tư”)" },
+        { "id": "t08b2-viet", "subject": "viet", "text": "Viết chữ số 5, 6, 7, 8, 9 mỗi số 3 lần, cao 4 ô li, đúng chiều" }
       ]
     },
     {
       "id": "t08b3",
       "week": 8,
       "session": 3,
-      "title": "Vần en, ên, in · Cộng trừ xen kẽ trong 10 · Chữ h",
+      "title": "Vần ac, ăc, âc · Đọc số 51–100 · Nối chữ trong vần ai, oi, an",
       "minutes": 36,
       "goals": [
-        "Đánh vần, đọc trơn được vần en, ên, in và tiếng có các vần đó",
-        "Làm đúng phép cộng, trừ xen kẽ trong 10; phân loại được 4 hình",
-        "Viết được chữ h bằng nét khuyết trên và nét móc hai đầu"
+        "Đánh vần và đọc trơn được tiếng, từ có vần ac, ăc, âc",
+        "Đọc đúng các số từ 51 đến 100",
+        "Viết nối liền các chữ trong vần ai, oi, an và tiếng tai, còi, bàn"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Vần en, ên, in",
+          "minutes": 10,
+          "content": "Vần ac, ăc, âc",
+          "skipIf": "Mẹ viết 6 tiếng: bác, rác, mặc, tắc, gấc, bậc; con đọc trơn đúng cả 6 tiếng, mỗi tiếng dưới 3 giây.",
           "steps": [
-            "Mẹ giơ thẻ en, đánh vần “e – nờ – en”; con đánh vần “đờ – en – đen – huyền – đèn”; rồi đọc trơn: đèn, ben, sen, khen, kèn.",
-            "Mẹ giơ thẻ ên, đánh vần “ê – nờ – ên”; con đánh vần “bờ – ên – bên – sắc – bến”; rồi đọc trơn: bến, lên, tên, đến, trên.",
-            "Mẹ giơ thẻ in, đánh vần “i – nờ – in”; con đánh vần “nhờ – in – nhin – huyền – nhìn”; rồi đọc trơn: nhìn, pin, chín, xin, tin.",
-            "Con đọc từ và câu: xe ben, bến xe, đèn pin; “Xe ben đỗ ở bến xe.”, “Bé lên xe về quê.”"
-          ]
+            "Mẹ giơ thẻ ac, đánh vần “a – cờ – ac”; con đánh vần “bờ – ac – bac – sắc – bác”, “rờ – ac – rac – sắc – rác”; đọc trơn: bác, rác, các, nhạc.",
+            "Làm tương tự với ăc “á – cờ – ăc” và âc “ớ – cờ – âc”: “tờ – ăc – tăc – sắc – tắc”, “gờ – âc – gâc – sắc – gấc”; con đọc trơn: tắc, mặc, chắc, gấc, bậc, giấc.",
+            "Con đọc từ: xe chở rác, tắc xe, quả gấc, bác lái xe; rồi đọc câu: “Bác lái xe chở rác.”, “Phố tắc xe, xe đi chậm.”"
+          ],
+          "passWhen": "Con tự đánh vần và đọc đúng ít nhất 5/6 tiếng: bác, rác, mặc, tắc, gấc, bậc.",
+          "watch": "Con đọc lẫn âm cuối c với t → mẹ cho con đọc từng cặp và chỉ vào chữ đứng cuối: các – cát, mắc – mắt, bậc – bật."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Cộng trừ xen kẽ trong 10; phân loại 4 hình",
+          "minutes": 8,
+          "content": "Đọc số 51–100",
+          "skipIf": "Mẹ viết 5 số: 55, 61, 74, 89, 100; con đọc đúng cả 5 (năm mươi lăm, sáu mươi mốt, bảy mươi tư, tám mươi chín, một trăm).",
           "steps": [
-            "Mẹ xếp 6 nắp chai, thêm 3 nắp rồi bớt 4 nắp; con nói từng phép tính: 6 + 3 = 9, 9 − 4 = 5.",
-            "Con tính 6 phép tính mẹ viết xen kẽ: 5 + 4, 8 − 3, 2 + 7, 10 − 6, 3 + 3, 9 − 9; mẹ nhắc con nhìn kĩ dấu + hay − trước khi tính.",
-            "Mẹ trộn các hình cắt sẵn, con xếp thành 4 nhóm: tròn, vuông, tam giác, chữ nhật rồi đếm mỗi nhóm."
-          ]
+            "Mẹ xếp 6 thẻ chục và 3 nắp chai rời: “6 chục và 3 là sáu mươi ba”, viết 63. Con xếp và đọc: 52, 78, 96.",
+            "Con và mẹ đếm tiếp nối từ 50 đến 100, mỗi người một số; tới các số tròn chục (60, 70, 80, 90, 100) con vỗ tay một cái.",
+            "Mẹ viết 6 số bất kỳ: 51, 65, 77, 84, 99, 100; con đọc. Mẹ hỏi thêm: “Sau 99 là số nào?”, “Số 85 có mấy chục và mấy?”"
+          ],
+          "passWhen": "Con đọc đúng ít nhất 5/6 số: 51, 65, 77, 84, 99, 100 và nói được sau 99 là 100."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Chữ h",
+          "minutes": 13,
+          "content": "Nối chữ trong vần ai, oi, an; tiếng tai, còi, bàn",
+          "skipIf": "Mẹ đọc “tai, còi, bàn”, con tự viết: các chữ trong một tiếng nối liền không hở, a, o, i, n cao 2 ô li, dấu huyền đặt trên o và trên a.",
           "steps": [
-            "Nhắc tư thế ngồi; con viết lại 2 chữ l và 2 chữ n.",
-            "Mẹ viết mẫu chữ h: nét khuyết trên cao 5 ô li, rồi nét móc hai đầu cao 2 ô li như ở chữ n.",
-            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ h."
-          ]
+            "Khởi động 1 phút: con viết 2 nét cong kín, 2 nét móc ngược, 2 nét móc xuôi cao 2 ô li. Rồi con viết ai, oi, an thật to trên mặt bàn bằng ngón tay.",
+            "Mẹ viết mẫu nét chấm mờ: ai – từ đuôi móc của a đưa liền sang i; an – từ đuôi móc của a đưa liền lên nét móc xuôi của n; oi – thêm nét nối nhỏ từ đầu chữ o sang i. Con tô mỗi vần 3 lần.",
+            "Con tự viết vào vở ô li mỗi vần ai, oi, an 1 dòng ngắn. Mẹ nhắc: viết xong cả vần rồi mới quay lại đặt dấu chấm của i.",
+            "Con tô rồi tự viết tai, còi, bàn mỗi tiếng 2 lần: viết hết các chữ, sau đó mới gạch ngang chữ t và đặt dấu huyền. Viết xong, con khoanh tròn 1 chữ con thấy đẹp nhất."
+          ],
+          "passWhen": "Con tự viết tai, còi, bàn: các chữ trong tiếng nối liền, không hở; dấu huyền nằm trên o (còi) và trên a (bàn).",
+          "watch": "Con viết từng chữ rời, hở xa nhau → mẹ cho con tô lại riêng nét nối bằng bút màu, nhắc “chưa hết tiếng thì chữ sau phải sát chữ trước”."
         }
       ],
       "materials": [
-        "Thẻ vần en, ên, in và 9 thẻ tiếng",
-        "10 nắp chai",
-        "Các hình cắt sẵn: tròn, vuông, tam giác, chữ nhật",
-        "Vở ô li, bút chì",
-        "Giấy trắng, bút màu đỏ, vàng, xanh"
+        "Thẻ vần ac, ăc, âc và 6 thẻ tiếng",
+        "10 thẻ chục, 9 nắp chai",
+        "Vở ô li, bút chì, 1 bút màu",
+        "Giấy trắng để vẽ"
       ],
       "game": {
-        "name": "Cột đèn ba vần",
+        "name": "Vẽ cái tai, cái còi, cái bàn",
         "theme": "ve",
         "minutes": 5,
-        "how": "Con vẽ một cột đèn giao thông hình chữ nhật có 3 bóng tròn; mẹ ghi vào ba bóng: en, ên, in. Mẹ đọc lần lượt: đèn, bến, pin, khen, lên, chín, sen, tên, nhìn; con chỉ đúng bóng có vần đó và vẽ 1 chấm màu vào bóng (en đỏ, ên vàng, in xanh). Bóng nào đủ 3 chấm thì con tô kín cho đèn “sáng”."
+        "how": "Mẹ viết 3 tiếng tai, còi, bàn lên 3 góc tờ giấy. Con đọc tiếng nào thì vẽ hình đó vào góc giấy (cái tai, cái còi xe, cái bàn) rồi tự viết lại tiếng đó bên dưới, các chữ nối liền nhau. Vẽ xong, con chỉ và đọc to cả ba tiếng."
       },
       "reviewItems": [
-        { "id": "t08b3-tv", "subject": "tieng-viet", "text": "Đánh vần “e – nờ – en”, “ê – nờ – ên”, “i – nờ – in”; đọc trơn: xe ben, bến xe, đèn pin, nhìn" },
-        { "id": "t08b3-toan", "subject": "toan", "text": "Tính xen kẽ: 5 + 4, 8 − 3, 2 + 7, 10 − 6 (nhìn kĩ dấu trước khi tính)" },
-        { "id": "t08b3-viet", "subject": "viet", "text": "Viết 5 chữ h, nét khuyết trên cao 5 ô li, nét móc hai đầu cao 2 ô li" }
+        { "id": "t08b3-tv", "subject": "tieng-viet", "text": "Đánh vần “a – cờ – ac”, “á – cờ – ăc”, “ớ – cờ – âc”; đọc trơn: xe chở rác, tắc xe, quả gấc" },
+        { "id": "t08b3-toan", "subject": "toan", "text": "Đọc 5 số mẹ viết: 55, 61, 74, 89, 100; rồi đếm tiếp từ 95 đến 100" },
+        { "id": "t08b3-viet", "subject": "viet", "text": "Viết vần ai, oi, an mỗi vần 3 lần (nối liền các chữ), rồi viết tiếng tai, còi, bàn" }
       ]
     },
     {
       "id": "t08b4",
       "week": 8,
       "session": 4,
-      "title": "Vần un, ôn, ơn · Cộng trừ trong 10; ghép hình · Chữ k",
+      "title": "Vần oc, ôc, uc · So sánh hai số có hai chữ số · Viết ô tô, xe tải, lái xe",
       "minutes": 36,
       "goals": [
-        "Đánh vần, đọc trơn được vần un, ôn, ơn và tiếng có các vần đó",
-        "Lập được 4 phép tính cộng, trừ từ 3 số; ghép các hình thành xe tải",
-        "Viết được chữ k cao 5 ô li, có vòng thắt ở giữa"
+        "Đánh vần và đọc trơn được tiếng, từ có vần oc, ôc, uc",
+        "So sánh được hai số có hai chữ số: nhìn số chục trước",
+        "Viết được 3 từ 2 tiếng, có khoảng cách giữa hai tiếng"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Vần un, ôn, ơn",
+          "minutes": 10,
+          "content": "Vần oc, ôc, uc",
+          "skipIf": "Mẹ viết 6 tiếng: học, đọc, ốc, gốc, xúc, múc; con đọc trơn đúng cả 6 tiếng, mỗi tiếng dưới 3 giây.",
           "steps": [
-            "Mẹ giơ thẻ un, đánh vần “u – nờ – un”; con đánh vần “cờ – un – cun – sắc – cún”; rồi đọc trơn: cún, bún, phun, giun.",
-            "Mẹ giơ thẻ ôn, đánh vần “ô – nờ – ôn”; con đánh vần “bờ – ôn – bôn – sắc – bốn”; rồi đọc trơn: bốn, thôn, khôn, trốn.",
-            "Mẹ giơ thẻ ơn, đánh vần “ơ – nờ – ơn”; con đánh vần “lờ – ơn – lơn – sắc – lớn”; rồi đọc trơn: lớn, sơn, hơn, cơn mưa.",
-            "Con đọc từ và câu: số bốn, xe lớn, sơn xe; “Xe tải lớn hơn xe con.”, “Cún con lên xe đi chơi.”"
-          ]
+            "Mẹ giơ thẻ oc, đánh vần “o – cờ – oc”; con đánh vần “hờ – oc – hoc – nặng – học”, “đờ – oc – đoc – nặng – đọc”; đọc trơn: học, đọc, cóc, sóc.",
+            "Làm tương tự với ôc “ô – cờ – ôc” và uc “u – cờ – uc”: “gờ – ôc – gôc – sắc – gốc”, “xờ – uc – xuc – sắc – xúc”; con đọc trơn: ốc, gốc, cốc, xúc, múc, cúc.",
+            "Con đọc từ: máy xúc, gốc cây, con ốc, học bài; rồi đọc câu: “Máy xúc xúc đất.”, “Xe đỗ ở gốc cây.”, “Bé học đọc.”"
+          ],
+          "passWhen": "Con đọc trơn đúng ít nhất 4/5 từ: máy xúc, gốc cây, con ốc, học bài, xúc đất."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Cộng trừ trong 10: bốn phép tính từ ba số, tìm số còn thiếu; ghép hình",
+          "minutes": 8,
+          "content": "So sánh hai số có hai chữ số",
+          "skipIf": "Mẹ viết 4 cặp số: 34 và 52, 67 và 61, 45 và 54, 80 và 79; con chỉ đúng số lớn hơn ở cả 4 cặp và nói được vì sao.",
           "steps": [
-            "Mẹ đưa 3 thẻ số 3, 4, 7; con xếp thành 4 phép tính: 3 + 4 = 7, 4 + 3 = 7, 7 − 3 = 4, 7 − 4 = 3.",
-            "Mẹ viết phép tính có chỗ trống: 5 + … = 8, 9 − … = 6, … + 2 = 10; con dùng nắp chai tìm số còn thiếu.",
-            "Con ghép các hình cắt sẵn thành một chiếc xe tải: hình chữ nhật làm thùng xe, hình vuông làm đầu xe, hình tròn làm bánh, hình tam giác làm cờ; rồi đếm số hình đã dùng."
-          ]
+            "Mẹ xếp thẻ chục: 34 (3 chục, 4 rời) và 52 (5 chục, 2 rời). Con thấy bên nào nhiều chục hơn thì số đó lớn hơn: 52 > 34. Mẹ nói: nhìn số chục trước.",
+            "Mẹ viết 67 và 61: số chục bằng nhau thì nhìn số đứng sau, 7 lớn hơn 1 nên 67 > 61. Con so sánh rồi đặt thẻ dấu >, <, = vào giữa: 28 và 82, 45 và 41, 70 và 70.",
+            "Mẹ viết 2 biển số xe và 2 số nhà (ví dụ 36 và 63, 58 và 51); con chỉ số lớn hơn và đọc cả câu: “sáu mươi ba lớn hơn ba mươi sáu”."
+          ],
+          "passWhen": "Con chọn đúng số lớn hơn ở ít nhất 4/5 cặp: 34 và 52, 67 và 61, 45 và 54, 80 và 79, 28 và 82.",
+          "watch": "Con nhìn số đứng sau trước (cho rằng 29 lớn hơn 41) → mẹ lấy tay che số đứng sau, cho con so số chục trước rồi mới mở ra."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Chữ k",
+          "minutes": 13,
+          "content": "Viết từ 2 tiếng: ô tô, xe tải, lái xe",
+          "skipIf": "Mẹ đọc “ô tô, xe tải, lái xe”, con tự viết: hai tiếng cách nhau bằng 1 chữ o, chữ trong mỗi tiếng nối liền, t cao 3 ô li, l cao 5 ô li.",
           "steps": [
-            "Nhắc tư thế ngồi; con viết lại 3 chữ h.",
-            "Mẹ viết mẫu chữ k: nét khuyết trên cao 5 ô li, rồi nét móc hai đầu có vòng thắt nhỏ ở giữa.",
-            "Con tô 3 chữ mẫu rồi tự viết 1 dòng ngắn chữ k; mẹ nhắc lại: k đọc là “ca”, chỉ đi với e, ê, i."
-          ]
+            "Khởi động 1 phút: con viết 2 nét cong kín, 2 nét khuyết trên, 2 nét móc ngược cao 3 ô li. Rồi con viết từ ô tô thật to trên mặt bàn bằng ngón tay.",
+            "Mẹ viết mẫu 3 từ bằng nét chấm mờ, chấm 1 chấm bút màu giữa hai tiếng làm mốc khoảng cách (rộng bằng 1 chữ o). Con tô mỗi từ 1 lần, đọc to từng tiếng khi tô.",
+            "Con tự viết ô tô 2 lần: o cao 2 ô li, t cao 3 ô li, dấu mũ viết sau cùng. Rồi viết xe tải, lái xe mỗi từ 2 lần: l cao 5 ô li, dấu hỏi và dấu sắc đặt trên a.",
+            "Con đặt đầu ngón tay út vào giữa hai tiếng để tự soát khoảng cách. Viết xong, con khoanh tròn 1 từ con thấy đẹp nhất."
+          ],
+          "passWhen": "Con tự viết đúng cả 3 từ, hai tiếng trong từ cách nhau rõ (khoảng 1 chữ o), không dính nhau, không viết chữ in hoa.",
+          "watch": "Con viết hai tiếng dính liền nhau → mẹ cho con đặt 1 hạt đậu (hoặc đầu ngón tay út) sau tiếng thứ nhất rồi mới viết tiếng thứ hai."
         }
       ],
       "materials": [
-        "Thẻ vần un, ôn, ơn và 6 thẻ tiếng: cún, phun, bốn, thôn, lớn, sơn",
-        "Thẻ số 1–10, 10 nắp chai",
-        "Các hình cắt sẵn: tròn, vuông, tam giác, chữ nhật",
-        "Vở ô li, bút chì",
-        "1 xe ô tô đồ chơi"
+        "Thẻ vần oc, ôc, uc và 8 thẻ tiếng",
+        "10 thẻ chục, 9 nắp chai, thẻ dấu >, <, =",
+        "Vở ô li, bút chì, 1 bút màu",
+        "1 xe ô tô đồ chơi (làm máy xúc), mảnh giấy nhỏ"
       ],
       "game": {
-        "name": "Ba bến un – ôn – ơn",
+        "name": "Máy xúc gom vần oc, ôc, uc",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Mẹ đặt 3 tờ giấy làm 3 bến xe, ghi un, ôn, ơn. Mẹ đọc lần lượt: bốn, lớn, cún, sơn, thôn, phun; con lái xe tới đúng bến có vần đó và đọc lại tiếng. Tới mỗi bến, mẹ ra 1 phép cộng hoặc trừ trong 10; tính đúng con được nhận 1 nắp chai làm “thùng hàng” chở lên xe."
+        "how": "Mẹ rải 8 thẻ tiếng trên bàn: học, đọc, cóc, ốc, gốc, cốc, xúc, múc, và đặt 3 thẻ vần oc, ôc, uc làm 3 bãi. Con dùng xe làm máy xúc, đẩy từng thẻ tiếng về đúng bãi, vừa đẩy vừa đọc to. Xong, con viết từ ô tô lên mảnh giấy làm biển cho bãi xe."
       },
       "reviewItems": [
-        { "id": "t08b4-tv", "subject": "tieng-viet", "text": "Đánh vần “u – nờ – un”, “ô – nờ – ôn”, “ơ – nờ – ơn”; đọc trơn: cún, số bốn, xe lớn, sơn xe" },
-        { "id": "t08b4-toan", "subject": "toan", "text": "Từ 3 số 2, 6, 8 nói đủ 4 phép tính cộng, trừ" },
-        { "id": "t08b4-viet", "subject": "viet", "text": "Viết 5 chữ k, nét khuyết trên cao 5 ô li, có vòng thắt nhỏ ở giữa" }
+        { "id": "t08b4-tv", "subject": "tieng-viet", "text": "Đánh vần “o – cờ – oc”, “ô – cờ – ôc”, “u – cờ – uc”; đọc trơn: máy xúc, gốc cây, con ốc, học bài" },
+        { "id": "t08b4-toan", "subject": "toan", "text": "So sánh và nói số nào lớn hơn: 34 và 52, 67 và 61, 45 và 54 (nhìn số chục trước)" },
+        { "id": "t08b4-viet", "subject": "viet", "text": "Viết 3 từ: ô tô, xe tải, lái xe, mỗi từ 1 lần; hai tiếng cách nhau bằng 1 chữ o" }
       ]
     },
     {
       "id": "t08b5",
       "week": 8,
       "session": 5,
-      "title": "Ôn tập tuần 8: vần an, on, ăn, ân, en, ên, in, un, ôn, ơn · Cộng trừ, bốn hình · Chữ l, b, h, k",
-      "minutes": 35,
+      "title": "Ôn tập tuần 8: 12 vần có âm cuối t, c · Số đến 100 · Chữ số và từ 2 tiếng",
+      "minutes": 36,
       "goals": [
-        "Đánh vần, đọc trơn đúng 10 vần có âm cuối n; đọc được đoạn 2 câu ngắn",
-        "Cộng trừ đúng trong 10; gọi đúng tên 4 hình",
-        "Viết đúng 4 chữ l, b, h, k cao 5 ô li"
+        "Đọc lại được 12 vần của tuần và các từ, câu có vần đó",
+        "Đếm theo chục, đọc và so sánh được số có hai chữ số",
+        "Viết đúng chiều 10 chữ số; viết được tiếng có vần và từ 2 tiếng"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Ôn 10 vần: an, on, ăn, ân, en, ên, in, un, ôn, ơn",
+          "minutes": 10,
+          "content": "Kiểm tra vui: đọc 12 vần của tuần 8",
           "steps": [
-            "Mẹ xáo 10 thẻ vần an, on, ăn, ân, en, ên, in, un, ôn, ơn; con rút từng thẻ, đánh vần rồi đọc trơn.",
-            "Con đọc trơn 10 tiếng mẹ chỉ bất kì: bạn, con, khăn, sân, đèn, bến, nhìn, cún, bốn, lớn.",
-            "Con đọc đoạn ngắn: “Xe ben đỗ ở bến. Bé và bạn lên xe về thôn.”",
-            "Mẹ hỏi: “Xe ben đỗ ở đâu?”, “Ai lên xe?”; con trả lời bằng lời của mình."
-          ]
+            "Mẹ xáo 12 thẻ vần: at, ăt, ât, ot, ôt, ut, ac, ăc, âc, oc, ôc, uc. Con lật từng thẻ, đọc to; thẻ đọc đúng con giữ, thẻ chưa chắc mẹ để riêng.",
+            "Con đọc trơn 10 từ: xe chở cát, mặt đất, cột đèn, bút chì, xe chở rác, tắc xe, quả gấc, máy xúc, gốc cây, con ốc.",
+            "Con đọc 3 câu: “Xe ben chở đất cát.”, “Bác lái xe chở rác.”, “Máy xúc xúc đất.” Mẹ ghi các vần con còn vấp vào ô Ghi chú."
+          ],
+          "passWhen": "Con đọc đúng ít nhất 10/12 thẻ vần và 8/10 từ, không cần mẹ nhắc.",
+          "watch": "Con còn lẫn âm cuối t và c → mẹ cho con đọc lại 3 cặp, chỉ vào chữ đứng cuối: cát – các, mắt – mắc, bật – bậc."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Ôn cộng trừ trong 10 và 4 hình",
+          "minutes": 8,
+          "content": "Kiểm tra vui: số đến 100",
           "steps": [
-            "Con tính 6 phép tính xen kẽ: 4 + 5, 10 − 7, 6 + 4, 9 − 3, 2 + 6, 8 − 8.",
-            "Mẹ đọc 2 câu đố: “Bến có 6 xe, thêm 3 xe đến, có tất cả mấy xe?”, “Bến có 10 xe, 4 xe chạy đi, còn mấy xe?”; con nói phép tính.",
-            "Kiểm tra vui: mẹ giơ lần lượt 4 hình cắt sẵn, con gọi tên hình và nói số cạnh của hình vuông, hình tam giác, hình chữ nhật."
-          ]
+            "Con đếm theo chục từ 10 đến 100. Rồi mẹ viết 6 số: 21, 35, 44, 68, 90, 100; con đọc từng số.",
+            "Mẹ viết 4 cặp số: 27 và 72, 56 và 53, 40 và 39, 88 và 88; con đặt thẻ dấu >, <, = vào giữa mỗi cặp và đọc cả câu."
+          ],
+          "passWhen": "Con đọc đúng ít nhất 5/6 số và đặt đúng dấu ở ít nhất 3/4 cặp số."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Ôn chữ l, b, h, k",
+          "minutes": 13,
+          "content": "Kiểm tra vui: chữ số 0–9, tiếng có vần và từ 2 tiếng",
           "steps": [
-            "Nhắc tư thế ngồi, cách cầm bút; con viết 2 nét khuyết trên để khởi động.",
-            "Con viết mỗi chữ l, b, h, k 3 lần trên vở ô li.",
-            "Mẹ và con cùng đếm ô li để kiểm tra chữ nào cũng cao đủ 5 ô li; chữ chưa đủ con viết lại 2 lần."
-          ]
+            "Khởi động 1 phút: con viết 2 nét cong kín, 2 nét sổ thẳng cao 4 ô li. Rồi mẹ đọc lần lượt các số từ 0 đến 9, con viết mỗi số 1 lần vào vở ô li, cao 4 ô li.",
+            "Mẹ đọc 3 tiếng: tai, còi, bàn; rồi 2 từ: ô tô, xe tải. Con tự viết mỗi tiếng, mỗi từ 1 lần; chỗ nào quên, mẹ viết nét chấm mờ cho con tô rồi viết lại.",
+            "Con tự soát: lấy bút màu gạch chân chữ số nào bị ngược hoặc cao chưa đủ, rồi khoanh tròn 1 chữ con thấy đẹp nhất."
+          ],
+          "passWhen": "Con viết đúng chiều ít nhất 9/10 chữ số và viết đúng ít nhất 4/5 tiếng, từ; hai tiếng trong từ không dính nhau."
         }
       ],
       "materials": [
-        "10 thẻ vần và 10 thẻ tiếng",
-        "10 nắp chai",
-        "4 hình cắt sẵn: tròn, vuông, tam giác, chữ nhật",
+        "12 thẻ vần của tuần 8",
+        "Thẻ dấu >, <, = và giấy ghi số",
         "Vở ô li, bút chì",
-        "Giấy vẽ khổ to, bút màu"
+        "Giấy trắng, bút màu"
       ],
       "game": {
-        "name": "Vẽ phố xe từng nét",
+        "name": "Tô màu con đường 12 vần t, c",
         "theme": "ve",
         "minutes": 5,
-        "how": "Mẹ ra 6 câu kiểm tra vui: 2 câu đọc tiếng có vần, 2 phép cộng trừ trong 10, 1 câu gọi tên hình, 1 câu viết chữ. Mỗi câu đúng, con được vẽ thêm một chi tiết vào bức tranh “phố xe”: ngôi nhà hình vuông, mái nhà hình tam giác, xe tải hình chữ nhật, bánh xe hình tròn, cột đèn, con đường. Đủ 6 chi tiết, con tô màu và kể cho mẹ nghe về bức tranh."
+        "how": "Mẹ vẽ một con đường uốn lượn chia 12 ô, mỗi ô ghi một vần của tuần. Con đọc đúng vần nào thì tô màu ô đó và nói 1 tiếng có vần ấy; ô chưa đọc được thì để trắng, mẹ đọc mẫu. Cuối đường, con vẽ 1 chiếc xe và viết biển số gồm 2 chữ số con thích."
       },
       "reviewItems": [
-        { "id": "t08b5-tv", "subject": "tieng-viet", "text": "Rút 5 thẻ bất kì trong 10 vần có âm cuối n, đánh vần và đọc trơn; đọc câu “Xe ben đỗ ở bến.”" },
-        { "id": "t08b5-toan", "subject": "toan", "text": "Tính 4 + 5, 10 − 7, 9 − 3; gọi tên 4 hình: tròn, vuông, tam giác, chữ nhật" },
-        { "id": "t08b5-viet", "subject": "viet", "text": "Viết mỗi chữ l, b, h, k 2 lần, cao đủ 5 ô li" }
+        { "id": "t08b5-tv", "subject": "tieng-viet", "text": "Xáo 12 thẻ vần tuần 8 (at, ăt, ât, ot, ôt, ut, ac, ăc, âc, oc, ôc, uc), đọc lại những thẻ con còn vấp" },
+        { "id": "t08b5-toan", "subject": "toan", "text": "Đọc 4 số: 21, 35, 68, 100; rồi so sánh 27 và 72, 56 và 53" },
+        { "id": "t08b5-viet", "subject": "viet", "text": "Viết các chữ số từ 0 đến 9 mỗi số 1 lần (cao 4 ô li), rồi viết từ ô tô, xe tải" }
       ]
     }
   ]
