@@ -27,7 +27,7 @@ describe('xuất lịch .ics', () => {
     const english: ScheduleBlock = { id: 'ta', time: '19:45', minutes: 90, type: 'tieng-anh', label: 'Học tiếng Anh ở trung tâm' };
     const late: ScheduleBlock = { id: 'c', time: '21:45', minutes: 0, type: 'di-ngu', label: 'Đi ngủ (muộn hơn)' };
     const englishDay = [blocks[1], english, late];
-    // 14/12/2026 là thứ Hai. Tiếng Anh thứ 2, 4, 5.
+    // 14/12/2026 là thứ Hai. Ví dụ: tiếng Anh thứ 2, 4, 5.
     const week = [blocks, englishDay, blocks, englishDay, englishDay, blocks, blocks];
     const ics = buildIcs({ childName: 'Trí; Anh', startDate: '2026-12-15', week, leadMinutes: 10, types: ['hoc', 'di-ngu', 'tieng-anh'] });
     expect(ics.startsWith('BEGIN:VCALENDAR')).toBe(true);
@@ -35,7 +35,7 @@ describe('xuất lịch .ics', () => {
     // Học cùng mẹ: các ngày không có tiếng Anh, bắt đầu thứ Ba 15/12
     expect(ics).toContain('DTSTART:20261215T191500');
     expect(ics).toContain('RRULE:FREQ=WEEKLY;BYDAY=SU,TU,FR,SA');
-    // Tiếng Anh: thứ 2, 4, 5 – ngày gần nhất là thứ Tư 16/12
+    // Tiếng Anh thứ 2, 4, 5 – ngày gần nhất là thứ Tư 16/12
     expect(ics).toContain('DTSTART:20261216T194500');
     expect(ics).toContain('DTEND:20261216T211500');
     expect(ics).toContain('RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH');

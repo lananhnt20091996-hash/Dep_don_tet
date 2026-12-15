@@ -32,7 +32,7 @@
   ],
   "englishClasses": [
     { "childId": "quoc-tri", "weekday": 1, "start": "19:45", "end": "21:15" },
-    { "childId": "quoc-tri", "weekday": 3, "start": "19:45", "end": "21:15" },
+    { "childId": "quoc-tri", "weekday": 2, "start": "19:45", "end": "21:15" },
     { "childId": "quoc-tri", "weekday": 4, "start": "19:45", "end": "21:15" }
   ],
   "school": {

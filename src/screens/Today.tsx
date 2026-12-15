@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import type { Child, DayLog, DayNote, DaySuggestion } from '../types';
 import { useStore } from '../state/store';
-import { cheerFor, dayBlocks, findDayLog, newDayLog, suggestionsFor } from '../state/selectors';
+import { cheerFor, dayBlocks, findDayLog, hasEnglishOn, newDayLog, suggestionsFor } from '../state/selectors';
 import { calcAge, daysToBirthday, formatAge } from '../engine/age';
 import { currentAndNext } from '../engine/schedule';
 import { SOURCE_LABEL } from '../engine/suggestions';
@@ -52,7 +52,12 @@ function ChildCard({ child, date, isToday }: { child: Child; date: string; isTod
   const age = calcAge(child.birthDate, date);
   const blocks = dayBlocks(data, child, date);
   const log = isToday ? findDayLog(data, child.id, date) : undefined;
-  const suggestions: DaySuggestion[] = isToday ? log?.suggestions ?? [] : suggestionsFor(data, child, date);
+  // Gợi ý của hôm nay được chốt từ sáng. Nếu sau đó mẹ thêm buổi tiếng Anh vào đúng hôm nay
+  // thì ẩn gợi ý học bài ở nhà chưa làm (ngày có tiếng Anh không học ở nhà).
+  const englishToday = hasEnglishOn(data, child, date);
+  const suggestions: DaySuggestion[] = isToday
+    ? (log?.suggestions ?? []).filter((s) => s.done || !(englishToday && s.id.startsWith('bai-hoc:')))
+    : suggestionsFor(data, child, date);
   const { current, next } = currentAndNext(blocks, now);
   const bday = daysToBirthday(child.birthDate, date);
   const doneCount = suggestions.filter((s) => s.done).length;
