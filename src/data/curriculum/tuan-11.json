@@ -106,10 +106,10 @@
           "subject": "tieng-viet",
           "minutes": 10,
           "content": "Đọc 2 câu liền, trả lời 1 câu hỏi",
-          "skipIf": "Mẹ viết: “Bố mua cho Trí xe ô tô mới. Xe màu đỏ, có bốn bánh.”; con đọc trơn cả 2 câu, nghỉ hơi ở dấu chấm và trả lời đúng xe màu gì.",
+          "skipIf": "Mẹ viết: “Mẹ mua cho Trí xe ô tô mới. Xe màu đỏ, có bốn bánh.”; con đọc trơn cả 2 câu, nghỉ hơi ở dấu chấm và trả lời đúng xe màu gì.",
           "steps": [
-            "Con đọc: “Bố mua cho Trí xe ô tô mới. Xe màu đỏ, có bốn bánh.” Mẹ chỉ dấu chấm: đến đây nghỉ một hơi rồi đọc tiếp. Mẹ hỏi: Xe của Trí màu gì?",
-            "Con đọc: “Mẹ đi chợ mua cá. Em trai ở nhà chơi với bố.” Mẹ hỏi: Ai đi chợ? Em trai chơi với ai?",
+            "Con đọc: “Mẹ mua cho Trí xe ô tô mới. Xe màu đỏ, có bốn bánh.” Mẹ chỉ dấu chấm: đến đây nghỉ một hơi rồi đọc tiếp. Mẹ hỏi: Xe của Trí màu gì?",
+            "Con đọc: “Mẹ đi chợ mua cá. Em trai ở nhà chơi xe.” Mẹ hỏi: Ai đi chợ? Em trai chơi với ai?",
             "Con đọc: “Trí vẽ tranh tặng bà. Bà khen tranh có nhiều màu.” Mẹ hỏi: Trí tặng tranh cho ai? Con chỉ vào câu có lời đáp.",
             "Đổi vai: con chọn 1 trong 3 cặp câu, tự nghĩ 1 câu hỏi để hỏi mẹ; mẹ cố ý trả lời sai một lần cho con sửa."
           ],
@@ -159,7 +159,7 @@
         {
           "id": "t11b2-tv",
           "subject": "tieng-viet",
-          "text": "Con đọc 2 câu liền: “Mẹ đi chợ mua cá. Em trai ở nhà chơi với bố.” rồi trả lời: Ai đi chợ? Em trai chơi với ai?"
+          "text": "Con đọc 2 câu liền: “Mẹ đi chợ mua cá. Em trai ở nhà chơi xe.” rồi trả lời: Ai đi chợ? Em trai chơi với ai?"
         },
         {
           "id": "t11b2-toan",
@@ -275,10 +275,10 @@
           "content": "Đọc đoạn 3 câu chủ đề gia đình; nhận ra dấu chấm, chữ hoa đầu câu",
           "skipIf": "Mẹ đưa đoạn 3 câu về nhà Trí (ở bước 1), con tự đọc trơn cả đoạn, sai không quá 2 tiếng, chỉ đúng 3 dấu chấm và 3 chữ hoa đầu câu.",
           "steps": [
-            "Mẹ viết sẵn đoạn: “Nhà Trí có bốn người. Bố chơi xe với Trí, mẹ nấu ăn ngon. Trí yêu bố mẹ và em trai.” Con chỉ tay đọc từng câu, rồi đọc liền cả đoạn.",
+            "Mẹ viết sẵn đoạn: “Nhà Trí có hai anh em. Mẹ nấu ăn ngon, em chơi xe với Trí. Trí yêu cả nhà.” Con chỉ tay đọc từng câu, rồi đọc liền cả đoạn.",
             "Con lấy bút đỏ khoanh các dấu chấm, bút xanh gạch chân chữ hoa đầu mỗi câu, rồi đếm xem đoạn có mấy câu (3 câu).",
-            "Mẹ hỏi: Nhà Trí có mấy người? Ai nấu ăn ngon? Trí yêu ai? Con trả lời rồi kể thêm một điều có thật về nhà mình.",
-            "Con đọc lại cả đoạn cho bố hoặc em trai nghe, đến mỗi dấu chấm thì nghỉ một hơi."
+            "Mẹ hỏi: Nhà Trí có mấy anh em? Ai nấu ăn ngon? Trí yêu ai? Con trả lời rồi kể thêm một điều có thật về nhà mình.",
+            "Con đọc lại cả đoạn cho em trai hoặc người nhà nghe, đến mỗi dấu chấm thì nghỉ một hơi."
           ],
           "passWhen": "Đọc trơn cả đoạn sai không quá 2 tiếng, chỉ đúng 3 dấu chấm và 3 chữ hoa đầu câu.",
           "watch": "Con đọc tuột qua dấu chấm không nghỉ → mẹ cho con gõ nhẹ bút xuống bàn một cái ở mỗi dấu chấm rồi mới đọc câu sau."
@@ -326,7 +326,7 @@
         {
           "id": "t11b4-tv",
           "subject": "tieng-viet",
-          "text": "Con đọc lại đoạn: “Nhà Trí có bốn người. Bố chơi xe với Trí, mẹ nấu ăn ngon. Trí yêu bố mẹ và em trai.” rồi chỉ 3 dấu chấm, 3 chữ hoa đầu câu."
+          "text": "Con đọc lại đoạn: “Nhà Trí có hai anh em. Mẹ nấu ăn ngon, em chơi xe với Trí. Trí yêu cả nhà.” rồi chỉ 3 dấu chấm, 3 chữ hoa đầu câu."
         },
         {
           "id": "t11b4-toan",
@@ -359,7 +359,7 @@
           "steps": [
             "Mẹ gấp 3 lá thăm ghi số 1, 2, 3 (câu – 2 câu liền – đoạn); con rút thăm để chọn thứ tự đọc, đọc xong lá nào được dán một ngôi sao giấy.",
             "Lá 1: “Xe đua chạy nhanh trên đường.” Lá 2: “Trí vẽ tranh tặng bà. Bà khen tranh có nhiều màu.” Mẹ hỏi: Bà khen gì?",
-            "Lá 3: “Nhà Trí có bốn người. Bố chơi xe với Trí, mẹ nấu ăn ngon. Trí yêu bố mẹ và em trai.” Con chỉ 3 dấu chấm và 3 chữ hoa đầu câu."
+            "Lá 3: “Nhà Trí có hai anh em. Mẹ nấu ăn ngon, em chơi xe với Trí. Trí yêu cả nhà.” Con chỉ 3 dấu chấm và 3 chữ hoa đầu câu."
           ],
           "passWhen": "Đọc trơn cả 3 lá thăm, tổng cộng sai không quá 3 tiếng, trả lời đúng câu hỏi.",
           "watch": "Con sai tiếng nào, mẹ ghi vần của tiếng đó vào ô Ghi chú để ôn sau, không bắt con đọc lại cả đoạn."
@@ -397,7 +397,7 @@
         "name": "Lái xe đưa thư cho cả nhà",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Mẹ viết 4 câu đã học lên 4 mảnh giấy gấp làm thư: “Con yêu mẹ.”, “Xe của con.”, “Bố lái xe chở cả nhà.”, “Trí yêu bố mẹ và em trai.” Con lái xe đưa từng lá thư đến mẹ, bố hoặc em trai, mở ra và đọc to cho người nhận nghe."
+        "how": "Mẹ viết 4 câu đã học lên 4 mảnh giấy gấp làm thư: “Con yêu mẹ.”, “Xe của con.”, “Bố lái xe chở cả nhà.”, “Trí yêu cả nhà.” Con lái xe đưa từng lá thư đến mẹ, em trai hoặc người nhà, mở ra và đọc to cho người nhận nghe."
       },
       "reviewItems": [
         {

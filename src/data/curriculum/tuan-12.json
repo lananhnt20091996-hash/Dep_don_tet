@@ -1,85 +1,93 @@
 {
   "week": 12,
-  "title": "Đọc đoạn ngắn · Xem giờ đúng · Viết tên Quốc Trí",
+  "title": "Sẵn sàng vào lớp 1",
   "focus": {
-    "tiengViet": "Đọc đoạn 2–3 câu, kể lại; tổng ôn âm, dấu, vần; tự giới thiệu",
-    "toan": "Xem giờ đúng (kim ngắn, kim dài); tổng ôn",
-    "viet": "Viết tên “Quốc Trí”, từ ngắn; tổng ôn"
+    "tiengViet": "Đọc đoạn 4 câu và kể lại, đọc bài vè 4 dòng, tổng ôn âm ghép và vần, tự đọc đoạn mới, tự giới thiệu",
+    "toan": "Tổng ôn: cộng trừ trong 10, số đến 20 và 100, hình, đo, xem giờ, 5 câu thử thách",
+    "viet": "Tổng ôn bảng chữ viết thường a → y, tự viết từ con thích, viết tên và câu “Con là Quốc Trí.”"
   },
   "sessions": [
     {
       "id": "t12b1",
       "week": 12,
       "session": 1,
-      "title": "Đọc đoạn 2–3 câu · Làm quen đồng hồ · Tô tên Quốc Trí",
+      "title": "Đọc đoạn 4 câu rồi kể lại · Ôn cộng trừ trong 10 · Bảng chữ thường a → m",
       "minutes": 37,
       "goals": [
-        "Đọc trơn đoạn 2–3 câu về xe và gia đình, trả lời được câu hỏi",
-        "Nhận biết mặt đồng hồ, kim ngắn chỉ giờ, kim dài chỉ phút",
-        "Tô đúng chiều nét tên “Quốc Trí” theo mẫu"
+        "Đọc trơn đoạn 4 câu và kể lại được 3–4 ý bằng lời của con.",
+        "Nhẩm nhanh cộng trừ trong 10.",
+        "Viết đúng 15 chữ thường từ a đến m, mỗi chữ 1 lần."
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 14,
-          "content": "Đọc đoạn 2–3 câu",
+          "minutes": 10,
+          "content": "Đọc đoạn 4 câu rồi kể lại",
+          "skipIf": "Mẹ đưa đoạn 4 câu về ngày chủ nhật ở công viên (ở bước 1), con tự đọc trơn, sai không quá 2 tiếng rồi kể lại được 3 ý, không cần mẹ gợi ý.",
           "steps": [
-            "Mẹ đọc mẫu chậm một lần đoạn về xe, tay chỉ từng tiếng.",
-            "Con đọc: “Nhà bé có xe ô tô màu đỏ. Bố lái xe rất êm. Cả nhà đi chơi phố.”",
-            "Con tự đọc đoạn về gia đình: “Nhà bé có ông bà, bố mẹ và bé. Ông kể cho bé nghe về xe. Bé rất quý ông bà.”",
-            "Mẹ hỏi: “Xe nhà bé màu gì?”, “Ai kể cho bé nghe về xe?”, con trả lời tròn câu."
-          ]
+            "Mẹ viết sẵn đoạn: “Chủ nhật, cả nhà Trí đi chơi công viên. Em trai đòi lái xe điện. Trí ngồi vẽ hồ cá và hàng cây. Mẹ khen tranh của Trí có nhiều màu.”",
+            "Con đọc thầm một lượt, rồi chỉ tay đọc to từng câu; tiếng nào vướng thì đánh vần. Đọc lại cả đoạn, nghỉ hơi ở 4 dấu chấm.",
+            "Mẹ hỏi theo thứ tự: Cả nhà đi đâu? Em trai đòi làm gì? Trí vẽ gì? Mẹ khen gì? Con trả lời từng câu.",
+            "Mẹ úp tờ giấy lại, con kể lại bằng lời của con (3–4 ý); mẹ khen đúng điều con nhớ được, ví dụ: con nhớ cả chi tiết hồ cá."
+          ],
+          "passWhen": "Đọc trơn đoạn 4 câu sai không quá 3 tiếng và kể lại được ít nhất 3/4 ý.",
+          "watch": "Con cố nhớ từng chữ rồi bí → mẹ gợi ý bằng 4 ngón tay: đi đâu – em làm gì – Trí làm gì – mẹ nói gì, con kể theo từng ngón."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Làm quen đồng hồ: kim ngắn, kim dài",
+          "minutes": 8,
+          "content": "Tổng ôn cộng trừ trong 10",
+          "skipIf": "Mẹ hỏi nhanh 6 phép tính: 4 + 5, 7 + 3, 6 + 2, 9 − 4, 10 − 6, 8 − 8; con nhẩm đúng cả 6, mỗi phép dưới 5 giây, không đếm ngón tay.",
           "steps": [
-            "Mẹ và con làm đồng hồ giấy: đĩa giấy ghi số từ 1 đến 12, gắn 1 kim ngắn và 1 kim dài.",
-            "Con chỉ và nói: kim ngắn chỉ giờ, kim dài chỉ phút.",
-            "Mẹ xoay kim dài chỉ số 12, kim ngắn chỉ số 3 và nói: “Đây là 3 giờ đúng.”",
-            "Mẹ xoay 2 giờ, 5 giờ, 8 giờ, con đọc giờ."
-          ]
+            "Mẹ viết 8 phép tính cộng trừ trong 10 lên 8 mảnh giấy, đặt dưới 8 xe đồ chơi. Con chọn xe, lật giấy, nhẩm và nói kết quả; đúng thì xe được vào bãi.",
+            "Phép nào con chậm, mẹ cho dùng que tính hoặc nhớ lại đôi bạn 10 (ví dụ 7 và 3) rồi làm thêm 1 phép cùng dạng.",
+            "Mẹ viết 3 + 4 = 7, con nói 2 phép trừ đi cùng: 7 − 4 = 3, 7 − 3 = 4. Làm thêm với 6 + 2 = 8."
+          ],
+          "passWhen": "Nhẩm đúng ít nhất 6/8 phép tính và nêu được 2 phép trừ đi cùng một phép cộng."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Tô tên “Quốc Trí” theo mẫu",
+          "minutes": 14,
+          "content": "Viết bảng chữ thường nửa đầu a → m (mỗi chữ 1 lần)",
+          "skipIf": "Mẹ đọc lần lượt 15 chữ a, ă, â, b, c, d, đ, e, ê, g, h, i, k, l, m, không cho nhìn mẫu; con viết đủ 15 chữ thường, đúng độ cao, không chữ nào viết in hoa.",
           "steps": [
-            "Mẹ viết tên “Quốc Trí” bằng nét chấm mờ, cỡ to, chỉ cho con chữ Q và chữ T viết hoa vì là tên riêng.",
-            "Con ngồi thẳng lưng, tô theo mẫu 3 lần, tô chậm, đúng chiều nét.",
-            "Con đọc to tên mình và chỉ dấu sắc ở tiếng “Quốc” và tiếng “Trí”."
-          ]
+            "Khởi động 1 phút: con viết mỗi nét một lần: nét cong kín, nét móc ngược, nét khuyết trên, nét khuyết dưới, nét móc hai đầu.",
+            "Mẹ đọc từng chữ theo âm, con viết trên không rồi viết vào vở, mỗi chữ 1 lần: a, ă, â, c, e, ê, i, m (các chữ cao 2 ô li).",
+            "Viết tiếp các chữ cao: d, đ (4 ô li); b, h, k, l (5 ô li, có nét khuyết trên); g (2 ô li trên, 3 ô li dưới đường kẻ đậm).",
+            "Con dò với bảng chữ mẫu, đánh dấu sao vào 3 chữ đẹp nhất; mẹ khoanh 1–2 chữ cần luyện thêm, con viết lại mỗi chữ đó 3 lần."
+          ],
+          "passWhen": "Viết đúng nét, đúng độ cao ít nhất 13/15 chữ, không có chữ nào viết thành chữ in hoa.",
+          "watch": "Chữ b, h, k, l bị lùn hoặc g không kéo đủ xuống dưới → mẹ chấm sẵn điểm cao nhất, thấp nhất của chữ để con viết chạm tới."
         }
       ],
       "materials": [
-        "Thẻ đoạn đọc mẹ viết sẵn",
-        "Đĩa giấy, 2 kim bìa, 1 đinh ghim để làm đồng hồ",
-        "Giấy trắng, bút màu",
-        "Mẫu tên “Quốc Trí” nét chấm mờ",
-        "Vở ô li, bút chì"
+        "Tờ giấy viết sẵn đoạn 4 câu",
+        "8 xe đồ chơi, 8 mảnh giấy ghi phép tính, que tính",
+        "Bảng chữ viết thường mẫu (mẹ viết hoặc in)",
+        "Vở ô li, bút chì",
+        "Giấy trắng, bút màu"
       ],
       "game": {
-        "name": "Vẽ đồng hồ bánh xe",
+        "name": "Biến chữ a, b, g, m thành tranh",
         "theme": "ve",
         "minutes": 5,
-        "how": "Con vẽ một vòng tròn to như bánh xe, mẹ ghi giúp số 12, 3, 6, 9, con điền các số còn lại. Mẹ hô một giờ đúng, ví dụ 7 giờ, con vẽ kim ngắn và kim dài bằng hai màu khác nhau rồi trang trí thành bánh xe."
+        "how": "Con chọn 4 chữ vừa viết (ví dụ a, b, g, m), viết mỗi chữ thật to bằng bút màu rồi vẽ thêm để biến thành hình: chữ a thành quả táo, chữ m thành dãy núi, chữ g thành con mèo có đuôi dài… Mẹ đoán đó là chữ gì và đọc theo âm; con kiểm tra mẹ đọc đúng chưa."
       },
       "reviewItems": [
         {
           "id": "t12b1-tv",
           "subject": "tieng-viet",
-          "text": "Đọc đoạn: “Nhà bé có xe ô tô màu đỏ. Bố lái xe rất êm. Cả nhà đi chơi phố.”"
+          "text": "Con đọc đoạn: “Chủ nhật, cả nhà Trí đi chơi công viên. Em trai đòi lái xe điện. Trí ngồi vẽ hồ cá và hàng cây. Mẹ khen tranh của Trí có nhiều màu.” rồi kể lại 3 ý."
         },
         {
           "id": "t12b1-toan",
           "subject": "toan",
-          "text": "Chỉ kim ngắn, kim dài trên đồng hồ; đọc 3 giờ, 5 giờ, 8 giờ"
+          "text": "Mẹ hỏi nhanh 6 phép tính trong 10: 5 + 4, 3 + 7, 2 + 6, 9 − 5, 10 − 3, 7 − 7; phép nào chậm con dùng que tính làm lại."
         },
         {
           "id": "t12b1-viet",
           "subject": "viet",
-          "text": "Tô theo mẫu tên “Quốc Trí” 2 lần"
+          "text": "Mẹ đọc 6 chữ con viết chưa đẹp trong nhóm a → m (ví dụ b, d, đ, g, h, k); con viết chữ thường mỗi chữ 2 lần, đúng độ cao."
         }
       ]
     },
@@ -87,76 +95,84 @@
       "id": "t12b2",
       "week": 12,
       "session": 2,
-      "title": "Đọc và kể lại · Đọc giờ đúng · Tự viết tên Quốc Trí",
+      "title": "Đọc bài vè 4 dòng · Ôn số đến 20, đến 100 · Bảng chữ thường n → y",
       "minutes": 37,
       "goals": [
-        "Đọc trơn một đoạn 3 câu rồi kể lại bằng lời của con",
-        "Đọc được giờ đúng và xoay kim đồng hồ theo giờ mẹ nói",
-        "Nhìn mẫu, tự viết được tên “Quốc Trí”"
+        "Đọc trơn, đúng nhịp bài vè 4 dòng về xe.",
+        "Đếm, đọc, so sánh số trong 20 và số tròn chục, số có hai chữ số đến 100.",
+        "Viết đúng 14 chữ thường từ n đến y, mỗi chữ 1 lần."
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 14,
-          "content": "Đọc đoạn ngắn và kể lại",
+          "minutes": 10,
+          "content": "Đọc 4 dòng vè ngắn về xe",
+          "skipIf": "Mẹ đưa bài vè 4 dòng về xe con, xe tải (ở bước 1), con tự đọc trơn cả 4 dòng, sai không quá 1 tiếng, ngắt nhịp 2 – 2 ở mỗi dòng.",
           "steps": [
-            "Con đọc đoạn: “Chủ nhật, bố cho Trí đi rửa xe. Trí cầm vòi, bố lau kính. Xe sáng bóng, Trí rất vui.”",
-            "Mẹ hỏi gợi ý: “Chủ nhật Trí đi đâu?”, “Trí làm gì, bố làm gì?”, “Cuối cùng xe thế nào?”",
-            "Con úp thẻ lại và kể lại đoạn vừa đọc bằng lời của con, 2–3 câu.",
-            "Con đọc thêm: “Trí vẽ tranh cho mẹ. Tranh có nhà, có xe và ông sao. Mẹ khen Trí vẽ khéo.” rồi kể lại cho mẹ nghe."
-          ]
+            "Mẹ viết sẵn 4 dòng, mỗi dòng một hàng: “Xe con, xe tải / Chạy mãi không thôi / Đèn đỏ, xe đợi / Đèn xanh, đi rồi!” Mẹ đọc mẫu, vỗ tay theo nhịp 2 – 2.",
+            "Con chỉ tay đọc từng dòng, tiếng nào vướng thì đánh vần; rồi mẹ đọc một dòng, con đọc dòng tiếp theo, sau đó đổi lượt.",
+            "Con tìm 2 tiếng có vần giống nhau ở cuối dòng 2 và dòng 4 (“thôi” – “rồi”). Mẹ hỏi: đèn đỏ thì xe làm gì, đèn xanh thì xe làm gì?",
+            "Con đọc cả bài, vừa đọc vừa đẩy xe đồ chơi: đến dòng đèn đỏ thì cho xe đợi, đến dòng đèn xanh thì cho xe chạy. Đọc 2 lần là gần thuộc."
+          ],
+          "passWhen": "Đọc trơn cả 4 dòng sai không quá 1 tiếng, đúng nhịp, trả lời được đèn đỏ thì xe làm gì.",
+          "watch": "Con thuộc vẹt, đọc mà không nhìn chữ → mẹ chỉ bất kỳ một tiếng trong bài (ví dụ “đợi”, “xanh”) cho con đọc riêng tiếng đó."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Đọc giờ đúng",
+          "minutes": 8,
+          "content": "Tổng ôn số đến 20, đến 100",
+          "skipIf": "Con đếm từ 9 đến 20, đếm chục từ 10 đến 100; đọc đúng 3 số mẹ viết: 15, 47, 80; nói đúng số lớn hơn trong cặp 36 và 63.",
           "steps": [
-            "Ôn: kim dài chỉ số 12 là giờ đúng, kim ngắn chỉ số nào thì là giờ đó.",
-            "Mẹ xoay đồng hồ giấy 6 giờ, 9 giờ, 12 giờ, 1 giờ, con đọc giờ.",
-            "Mẹ nói giờ, con tự xoay kim: 7 giờ, 11 giờ, 4 giờ.",
-            "Mẹ gắn giờ với việc trong ngày: “7 giờ sáng con ăn sáng, 9 giờ tối con đi ngủ.”"
-          ]
+            "Con đếm xuôi 1–20, đếm ngược 20–10. Mẹ viết 14, 17, 20; con nói mỗi số gồm mấy chục, mấy đơn vị và nêu số liền trước, liền sau của 17.",
+            "Con đếm theo chục 10, 20… 100 bằng 10 bó que tính. Mẹ viết 6 số làm biển số xe: 21, 35, 48, 59, 73, 100; con đọc to từng số.",
+            "Mẹ đưa 3 cặp biển số: 12 và 20, 45 và 54, 78 và 69; con chỉ số lớn hơn và nói vì sao (so số chục trước)."
+          ],
+          "passWhen": "Đếm đúng đến 20 và đếm chục đến 100, đọc đúng ít nhất 5/6 số, so sánh đúng 2/3 cặp số.",
+          "watch": "Con đọc 35 là ba mươi năm, 21 là hai mươi một → mẹ đọc mẫu: ba mươi lăm, hai mươi mốt, cho con nhắc lại với 25 và 31."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Tự viết tên “Quốc Trí”",
+          "minutes": 14,
+          "content": "Viết bảng chữ thường nửa sau n → y (mỗi chữ 1 lần)",
+          "skipIf": "Mẹ đọc lần lượt 14 chữ n, o, ô, ơ, p, q, r, s, t, u, ư, v, x, y, không cho nhìn mẫu; con viết đủ 14 chữ thường, đúng độ cao, không chữ nào viết in hoa.",
           "steps": [
-            "Con tô theo mẫu tên “Quốc Trí” 1 lần để nhớ chiều nét.",
-            "Con ngồi đúng tư thế, nhìn mẫu và tự viết tên mình 3 lần trên vở ô li.",
-            "Mẹ nhắc chữ Q và chữ T viết hoa, cả hai tiếng đều có dấu sắc; con chọn lần viết đẹp nhất."
-          ]
+            "Khởi động 1 phút: con viết mỗi nét một lần: nét móc xuôi, nét móc hai đầu, nét cong kín, nét thắt, nét khuyết dưới.",
+            "Mẹ đọc từng chữ theo âm, con viết vào vở mỗi chữ 1 lần: n, o, ô, ơ, u, ư, v, x (cao 2 ô li); r, s (nhỉnh hơn 2 ô li, có vòng thắt nhỏ ở đầu).",
+            "Viết tiếp: t (3 ô li); p, q (2 ô li trên, 2 ô li dưới đường kẻ đậm); y (2 ô li trên, 3 ô li dưới, có nét khuyết dưới).",
+            "Con dò với bảng chữ mẫu, đánh dấu sao vào 3 chữ đẹp nhất; mẹ khoanh 1–2 chữ cần luyện thêm, con viết lại mỗi chữ đó 3 lần."
+          ],
+          "passWhen": "Viết đúng nét, đúng độ cao ít nhất 12/14 chữ, không có chữ nào viết thành chữ in hoa.",
+          "watch": "Con lẫn p với q → mẹ cho con tô lại mẫu và nói: p có nét sổ thẳng ở bên trái, q có nét cong kín ở bên trái rồi mới đến nét sổ."
         }
       ],
       "materials": [
-        "Thẻ đoạn đọc mẹ viết sẵn",
-        "Đồng hồ giấy",
-        "Thẻ số 1–12",
-        "Xe ô tô đồ chơi",
-        "Mẫu tên “Quốc Trí”",
-        "Vở ô li, bút chì"
+        "Tờ giấy viết sẵn 4 dòng vè, xe đồ chơi",
+        "10 bó que tính (mỗi bó 10 que), 6 mảnh giấy làm biển số",
+        "Bảng chữ viết thường mẫu",
+        "Vở ô li, bút chì",
+        "2 thẻ tròn màu đỏ và màu xanh"
       ],
       "game": {
-        "name": "Chuyến xe đúng giờ",
+        "name": "Ngã tư đèn xanh đèn đỏ đọc vè",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Xếp thẻ số từ 1 đến 12 thành vòng tròn làm các bến xe. Mẹ xoay đồng hồ giấy chỉ một giờ đúng, con đọc giờ rồi lái xe đến bến có số đó; đúng 5 chuyến thì đổi vai, con xoay đồng hồ cho mẹ lái."
+        "how": "Mẹ làm 2 thẻ tròn đỏ và xanh. Con đẩy xe trên đường vẽ sẵn, vừa đi vừa đọc bài vè “Xe con, xe tải”. Mẹ giơ thẻ đỏ: xe đợi, con viết nhanh một chữ mẹ đọc (trong nhóm n → y) lên giấy; mẹ giơ thẻ xanh: xe chạy tiếp và con đọc dòng vè tiếp theo."
       },
       "reviewItems": [
         {
           "id": "t12b2-tv",
           "subject": "tieng-viet",
-          "text": "Đọc rồi kể lại: “Chủ nhật, bố cho Trí đi rửa xe. Trí cầm vòi, bố lau kính. Xe sáng bóng, Trí rất vui.”"
+          "text": "Con đọc lại 4 dòng vè: “Xe con, xe tải / Chạy mãi không thôi / Đèn đỏ, xe đợi / Đèn xanh, đi rồi!”, vỗ tay theo nhịp 2 – 2."
         },
         {
           "id": "t12b2-toan",
           "subject": "toan",
-          "text": "Xoay đồng hồ giấy chỉ 7 giờ, 9 giờ, 12 giờ"
+          "text": "Con đếm chục từ 10 đến 100, đọc 5 số mẹ viết (13, 20, 34, 65, 91) và chỉ số lớn hơn trong cặp 27 và 72."
         },
         {
           "id": "t12b2-viet",
           "subject": "viet",
-          "text": "Nhìn mẫu, tự viết tên “Quốc Trí” 2 lần"
+          "text": "Mẹ đọc 6 chữ con viết chưa đẹp trong nhóm n → y (ví dụ p, q, r, s, t, y); con viết chữ thường mỗi chữ 2 lần, đúng độ cao."
         }
       ]
     },
@@ -164,76 +180,84 @@
       "id": "t12b3",
       "week": 12,
       "session": 3,
-      "title": "Tổng ôn âm, dấu, vần · Tổng ôn số đến 20 · Viết từ ngắn",
-      "minutes": 37,
+      "title": "Tổng ôn âm ghép, vần · Ôn hình, đo, xem giờ · Viết từ con thích và 1 câu",
+      "minutes": 36,
       "goals": [
-        "Đọc đúng 29 chữ cái theo âm, các âm ghép, 5 dấu thanh và các vần đã học",
-        "Đếm, đọc, so sánh, tách – gộp các số trong phạm vi 20",
-        "Viết được từ ngắn: ô tô, bố mẹ"
+        "Đọc lại được 11 âm ghép và các vần con hay quên.",
+        "Gọi đúng tên hình, đo bằng thước kẻ, đọc giờ đúng.",
+        "Tự viết 3 từ con thích và chép câu “Trí yêu cả nhà.”"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 14,
-          "content": "Tổng ôn âm, dấu thanh, vần",
+          "minutes": 10,
+          "content": "Tổng ôn âm ghép, vần bằng trò chơi",
+          "skipIf": "Mẹ xáo 11 thẻ âm ghép và 12 thẻ vần con hay quên; con đọc đúng ít nhất 21/23 thẻ, mỗi thẻ dưới 3 giây.",
           "steps": [
-            "Con đọc theo âm 29 thẻ chữ cái, rồi các âm ghép: ch, nh, th, kh, ph, qu, gh, ng, ngh, tr, gi.",
-            "Con đọc tiếng “ma” với đủ 5 dấu thanh: má, mà, mả, mã, mạ.",
-            "Con đọc lần lượt thẻ vần của tuần 7, 8, 9, 10; thẻ nào quên thì mẹ đọc mẫu và để riêng.",
-            "Với mỗi thẻ để riêng, con tìm một tiếng có vần đó, ví dụ: ui – núi, ôn – bốn, âu – cầu, inh – kính."
-          ]
+            "Trạm 1: mẹ xếp 11 thẻ âm ghép ch, nh, th, kh, ph, qu, gi, tr, ng, ngh, gh thành hàng; con đọc âm và nói một tiếng có âm đó thì xe được đi qua.",
+            "Trạm 2: mẹ úp 12 thẻ vần con hay quên (lấy từ ô Ghi chú của các tuần 5–10); con lật thẻ, đọc vần rồi ghép với một âm đầu thành tiếng.",
+            "Trạm 3: con đọc 6 từ: “nghỉ hè”, “ghế gỗ”, “quả chuối”, “trường học”, “khoe tranh”, “giường ngủ”.",
+            "Mẹ hỏi vì sao “nghỉ”, “ghế” viết bằng ngh, gh (vì đi với i, ê); con tìm thêm 2 tiếng cùng quy tắc, ví dụ “nghe”, “ghi”."
+          ],
+          "passWhen": "Đọc đúng ít nhất 10/11 thẻ âm ghép, 10/12 thẻ vần và 5/6 từ.",
+          "watch": "Con nhầm ng với ngh, g với gh → mẹ nhắc gọn: gặp e, ê, i thì dùng ngh, gh và k; cho con xếp 3 thẻ e, ê, i cạnh thẻ ngh, gh, k."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Tổng ôn số 0–20",
+          "minutes": 8,
+          "content": "Tổng ôn hình, đo độ dài, xem giờ",
+          "skipIf": "Con gọi đúng tên 4 hình mẹ chỉ trong nhà, đo đúng chiều dài bút chì bằng thước theo xăng-ti-mét và đọc đúng 2 giờ mẹ quay trên đồng hồ.",
           "steps": [
-            "Con đếm từ 0 đến 20, rồi đếm ngược từ 10 về 0.",
-            "Mẹ đưa từng cặp thẻ số, con đặt dấu >, <, = vào giữa: 7 và 9, 15 và 12, 20 và 20.",
-            "Con dùng que tính tách – gộp: 8 gồm mấy và mấy, 16 gồm mấy chục và mấy đơn vị.",
-            "Mẹ xoay đồng hồ giấy 2 giờ, 10 giờ, con đọc giờ."
-          ]
+            "Săn hình 2 phút: con tìm trong phòng 1 vật hình vuông, 1 hình tròn, 1 hình tam giác, 1 hình chữ nhật (bánh xe, cửa sổ, quyển vở…) và gọi tên hình.",
+            "Con đo chiếc xe đồ chơi và cây bút chì bằng thước kẻ: đặt vạch 0 sát một đầu, đọc số xăng-ti-mét; nói vật nào dài hơn, vật nào ngắn hơn.",
+            "Mẹ quay đồng hồ giấy 3 giờ đúng cho con đọc; con tự quay giờ đi ngủ, rồi vẽ một đoạn thẳng dài 5 xăng-ti-mét."
+          ],
+          "passWhen": "Gọi đúng tên 4 hình, đo đúng 1 vật bằng thước (đặt đúng vạch 0), đọc đúng ít nhất 2/3 giờ.",
+          "watch": "Con đặt đầu vật ở vạch 1 hoặc ở mép thước → mẹ chỉ vạch 0, cho con đặt lại rồi đo thêm lần nữa."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Viết từ ngắn: ô tô, bố mẹ",
+          "minutes": 13,
+          "content": "Tự viết 3 từ con thích và chép câu “Trí yêu cả nhà.”",
+          "skipIf": "Con tự nghĩ và viết 3 từ con thích (ví dụ “ô tô”, “xe đua”, “bút màu”), rồi chép “Trí yêu cả nhà.” (T chấm mờ): chữ thường đúng nét, đủ dấu, sai không quá 1 lỗi.",
           "steps": [
-            "Mẹ viết mẫu từ “ô tô”, nhắc hai tiếng cách nhau bằng một chữ o; con viết 2 lần.",
-            "Mẹ viết mẫu từ “bố mẹ”, con viết 2 lần, chú ý vị trí dấu sắc và dấu nặng.",
-            "Con viết lại tên “Quốc Trí” 1 lần ở cuối trang, mẹ nhắc ngồi thẳng lưng."
-          ]
+            "Khởi động 1 phút: con viết lại y, ê, u, n, h mỗi chữ một lần; nhắc y có nét khuyết dưới, khi viết nh thì n nối liền sang h không nhấc bút.",
+            "Mẹ hỏi con thích viết từ gì; gợi ý: “ô tô”, “xe đua”, “bút màu”, “em trai”, “vẽ tranh”. Con nói từ, đánh vần miệng từng tiếng rồi viết, mỗi từ 1 lần.",
+            "Nếu con chọn từ có vần chưa học, mẹ viết mẫu cho con nhìn chép, không bắt con tự đánh vần. Con tự dò lại dấu thanh của 3 từ.",
+            "Con chép câu “Trí yêu cả nhà.” 1 dòng (T tô theo nét chấm mờ), các tiếng cách nhau một chữ o, có dấu chấm; khoanh từ con viết đẹp nhất."
+          ],
+          "passWhen": "Tự viết đúng ít nhất 2/3 từ con chọn và chép đủ 4 tiếng của câu, có dấu chấm, sai không quá 1 lỗi.",
+          "watch": "Con chọn từ khó rồi nản → mẹ khen ý tưởng, viết mẫu từ đó cho con chép và mời con chọn thêm một từ ngắn để tự viết."
         }
       ],
       "materials": [
-        "29 thẻ chữ cái và thẻ âm ghép",
-        "Thẻ vần tuần 7–10",
-        "Thẻ số 0–20, thẻ dấu >, <, =",
-        "20 que tính, đồng hồ giấy",
-        "Giấy trắng, bút màu",
-        "Vở ô li, bút chì"
+        "11 thẻ âm ghép, 12 thẻ vần con hay quên, 6 thẻ từ",
+        "Thước kẻ có vạch xăng-ti-mét, đồng hồ giấy",
+        "Xe đồ chơi, bút chì",
+        "Vở ô li",
+        "Giấy trắng, bút màu"
       ],
       "game": {
-        "name": "Cầu vồng vần",
+        "name": "Tranh ba điều con thích",
         "theme": "ve",
         "minutes": 5,
-        "how": "Mẹ vẽ cầu vồng 4 dải, mỗi dải ghi 5 vần của một tuần (tuần 7, 8, 9, 10). Con đọc đúng hết các vần trên dải nào thì tô màu dải đó; tô đủ 4 dải là hoàn thành cầu vồng."
+        "how": "Con gấp tờ giấy làm 3 ô, vẽ vào mỗi ô một thứ ứng với 3 từ con vừa viết, rồi viết lại từ đó dưới hình. Mẹ đoán tranh trước khi nhìn chữ; mẹ đoán sai thì con đọc to từ đó cho mẹ nghe."
       },
       "reviewItems": [
         {
           "id": "t12b3-tv",
           "subject": "tieng-viet",
-          "text": "Đọc 8 vần: ai, ưa, ân, ôn, âm, eo, ăt, anh; tìm một tiếng cho mỗi vần"
+          "text": "Con đọc 11 thẻ âm ghép ch, nh, th, kh, ph, qu, gi, tr, ng, ngh, gh và 6 từ: “nghỉ hè”, “ghế gỗ”, “quả chuối”, “trường học”, “khoe tranh”, “giường ngủ”."
         },
         {
           "id": "t12b3-toan",
           "subject": "toan",
-          "text": "Đếm từ 0 đến 20; so sánh 15 và 12, 7 và 9"
+          "text": "Con tìm trong nhà 1 vật hình tròn, 1 vật hình chữ nhật; đo một cây bút bằng thước kẻ (đặt đúng vạch 0); đọc 2 giờ đúng mẹ quay trên đồng hồ."
         },
         {
           "id": "t12b3-viet",
           "subject": "viet",
-          "text": "Viết từ ô tô, bố mẹ mỗi từ 2 lần"
+          "text": "Con tự viết 2 từ con thích (ví dụ “ô tô”, “bút màu”) và chép câu “Trí yêu cả nhà.” 1 dòng (T tô theo nét chấm mờ)."
         }
       ]
     },
@@ -241,75 +265,83 @@
       "id": "t12b4",
       "week": 12,
       "session": 4,
-      "title": "Sẵn sàng vào lớp 1 · Tổng ôn cộng trừ · Tổng ôn viết",
-      "minutes": 37,
+      "title": "Tự đọc đoạn mới, tự giới thiệu · Thử thách vào lớp 1 · Viết “Con là Quốc Trí.”",
+      "minutes": 36,
       "goals": [
-        "Tự đọc một đoạn 3 câu không cần mẹ chỉ; tự giới thiệu to, rõ, tròn câu",
-        "Làm đúng phép cộng, trừ trong 10 và trong 20 không nhớ; gọi tên 4 hình cơ bản",
-        "Viết được dãy số 0–9, một câu ngắn và tên mình"
+        "Tự đọc một đoạn mới 4 câu; tự giới thiệu tên, tuổi, lớp thành câu.",
+        "Vượt qua 5 câu hỏi trộn về tính, số, giờ và bài toán có lời.",
+        "Viết được tên và câu “Con là Quốc Trí.”"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 14,
-          "content": "Tự đọc một đoạn, tự giới thiệu",
+          "minutes": 10,
+          "content": "Tự đọc 1 đoạn mới; tự giới thiệu tên, tuổi, lớp",
+          "skipIf": "Mẹ đưa đoạn mới 4 câu (ở bước 1) con chưa đọc lần nào; con tự đọc trơn, sai không quá 2 tiếng, rồi nhìn mắt mẹ tự giới thiệu đủ tên, tuổi, lớp.",
           "steps": [
-            "Con tự đọc, không cần mẹ chỉ: “Bé Trí đã lớn. Bé đọc to, vẽ tranh và tô màu rất khéo. Bé sẵn sàng đi học.”",
-            "Mẹ hỏi: “Bé Trí làm được những gì?”, con trả lời tròn câu.",
-            "Mẹ nói mẫu lời tự giới thiệu: “Con tên là Quốc Trí. Năm nay con sáu tuổi. Con thích vẽ và thích xe ô tô.”",
-            "Con đứng thẳng, nhìn mẹ, tự giới thiệu to, rõ 2 lần; lần sau nói thêm một câu về gia đình."
-          ]
+            "Mẹ đưa đoạn mới, không đọc mẫu: “Con là Quốc Trí. Con yêu xe ô tô và mê vẽ tranh. Năm nay, con sẽ vào trường mới. Con đã sẵn sàng!” Con đọc thầm rồi đọc to.",
+            "Mẹ hỏi: Trí yêu gì, mê gì? Năm nay Trí sẽ đi đâu? Con trả lời rồi đọc lại cả đoạn một lần thật dõng dạc.",
+            "Tập giới thiệu (nói miệng): con đứng thẳng, nhìn mắt mẹ, nói đủ 3 ý thành câu: con tên là gì, con mấy tuổi, con sắp vào lớp mấy.",
+            "Mẹ đóng vai cô giáo, hỏi thêm con thích gì nhất; con trả lời to, rõ, cả câu. Mẹ khen một điều cụ thể con vừa làm tốt."
+          ],
+          "passWhen": "Tự đọc đoạn mới sai không quá 3 tiếng và tự giới thiệu đủ 3 ý tên, tuổi, lớp thành câu.",
+          "watch": "Con nói lí nhí hoặc chỉ đáp một chữ → mẹ không chê, làm mẫu một lần rồi cho con nói lại với gấu bông hoặc với người nhà."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Tổng ôn cộng trừ trong 10 và trong 20",
+          "minutes": 8,
+          "content": "“Thử thách vào lớp 1”: 5 câu hỏi trộn",
+          "skipIf": "Mẹ hỏi liền 5 câu của 5 chặng (ở bước 1 và bước 2), không gợi ý, không dùng đồ vật; con trả lời đúng cả 5 câu.",
           "steps": [
-            "Con tính nhẩm trong 10: 4 + 5, 7 + 3, 9 − 6, 10 − 4.",
-            "Con tính bằng que tính trong 20: 10 + 7, 13 + 5, 18 − 6, 16 − 6.",
-            "Mẹ đố: “Bãi có 14 xe, thêm 4 xe nữa. Có tất cả mấy xe?”",
-            "Con chỉ và gọi tên đồ vật trong nhà có hình vuông, hình tròn, hình tam giác, hình chữ nhật."
-          ]
+            "Mẹ đặt 5 xe làm 5 chặng. Chặng 1: 6 + 3 = ? Chặng 2: 9 − 4 = ? Chặng 3: số nào lớn hơn, 35 hay 53? Con đúng câu nào, đẩy xe chặng đó về đích.",
+            "Chặng 4: mẹ quay đồng hồ 8 giờ cho con đọc. Chặng 5: bãi có 5 xe, thêm 2 xe chạy vào, hỏi có tất cả mấy xe; con nêu phép tính và trả lời.",
+            "Câu nào chưa đúng, mẹ cho con làm lại bằng que tính hoặc xe đồ chơi, không tính là thua; cuối cùng cả 5 xe đều về đích."
+          ],
+          "passWhen": "Làm đúng ngay từ lần đầu ít nhất 4/5 câu thử thách."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Tổng ôn viết",
+          "minutes": 13,
+          "content": "“Sẵn sàng”: viết tên và câu “Con là Quốc Trí.”",
+          "skipIf": "Mẹ chấm mờ sẵn C, Q, T; con tự viết “Con là Quốc Trí.” không nhìn mẫu: đủ 4 tiếng tách rời, đủ dấu huyền và 2 dấu sắc, chữ thường đúng nét, có dấu chấm.",
           "steps": [
-            "Con ngồi đúng tư thế, viết dãy số từ 0 đến 9 một lần.",
-            "Con nhìn mẫu của mẹ và viết câu ngắn “bé vẽ xe”.",
-            "Con tự viết tên “Quốc Trí” không nhìn mẫu, rồi mẹ con cùng so với mẫu."
-          ]
+            "Khởi động 1 phút: con viết lại l, a, c, r, i mỗi chữ một lần; nhắc l cao 5 ô li có nét khuyết trên, r nhỉnh hơn 2 ô li.",
+            "Con tô ngón tay trên câu mẫu cỡ to “Con là Quốc Trí.”, đọc trơn, đếm 4 tiếng và chỉ 3 chữ hoa C, Q, T.",
+            "Mẹ chấm mờ Q, T; con viết tên “Quốc Trí” 2 lần trên 1 dòng. Rồi mẹ chấm mờ C, Q, T; con viết cả câu “Con là Quốc Trí.” 1 dòng.",
+            "Con viết câu thêm 1 lần lên một tấm bìa đẹp làm thẻ tên dán ở góc học tập, rồi khoanh chữ con tự hào nhất."
+          ],
+          "passWhen": "Viết được tên và câu “Con là Quốc Trí.”: đủ 4 tiếng, đủ dấu, chữ thường đúng nét, có dấu chấm.",
+          "watch": "Con viết vội vì đã quen tên, chữ cao thấp không đều → mẹ nhắc viết chậm, xong mỗi tiếng nhấc bút, nhìn lại chữ đã chạm đường kẻ đậm chưa."
         }
       ],
       "materials": [
-        "Thẻ đoạn đọc mẹ viết sẵn",
-        "20 que tính",
-        "Xe ô tô đồ chơi",
-        "Ống giấy cuộn làm loa, nắp nồi làm tay lái",
-        "Vở ô li, bút chì"
+        "Tờ giấy viết sẵn đoạn mới 4 câu",
+        "5 xe đồ chơi, đồng hồ giấy, que tính",
+        "Vở ô li, bút chì",
+        "Tấm bìa đẹp làm thẻ tên, bút màu",
+        "Thẻ bìa nhỏ làm bằng lái xe"
       ],
       "game": {
-        "name": "Phỏng vấn bác tài nhí",
+        "name": "Bằng lái xe vào lớp 1",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Con cầm nắp nồi làm tay lái, đóng vai bác tài; mẹ cầm ống giấy làm phóng viên và hỏi: “Bác tài tên gì?”, “Bác mấy tuổi?”, “Nhà bác có những ai?”, “Bác thích xe gì?”, “12 + 3 bằng mấy?”. Con trả lời to, rõ, tròn câu; xong thì đổi vai."
+        "how": "Mẹ làm một tấm thẻ nhỏ ghi sẵn dòng “Xe của Trí” và chừa chỗ ký tên. Con lái xe qua 3 cổng: đọc 1 câu trong đoạn vừa học, nhẩm 1 phép tính, viết tên “Quốc Trí” lên thẻ (Q, T mẹ chấm mờ). Qua đủ 3 cổng, mẹ trao thẻ làm bằng lái xe vào lớp 1."
       },
       "reviewItems": [
         {
           "id": "t12b4-tv",
           "subject": "tieng-viet",
-          "text": "Đọc “Bé Trí đã lớn. Bé sẵn sàng đi học.” rồi tự giới thiệu tên, tuổi, điều con thích"
+          "text": "Con đọc đoạn: “Con là Quốc Trí. Con yêu xe ô tô và mê vẽ tranh. Năm nay, con sẽ vào trường mới. Con đã sẵn sàng!” rồi tự giới thiệu tên, tuổi, lớp."
         },
         {
           "id": "t12b4-toan",
           "subject": "toan",
-          "text": "Tính 7 + 3, 10 − 4, 13 + 5, 18 − 6"
+          "text": "Mẹ hỏi 3 câu trộn: 1 phép cộng hoặc trừ trong 10, 1 câu so sánh hai số có hai chữ số, 1 bài toán có lời với xe đồ chơi."
         },
         {
           "id": "t12b4-viet",
           "subject": "viet",
-          "text": "Tự viết tên “Quốc Trí” và dãy số 0–9"
+          "text": "Con viết câu “Con là Quốc Trí.” 2 lần vào vở ô li (C, Q, T tô theo nét chấm mờ), đủ dấu huyền, 2 dấu sắc và dấu chấm."
         }
       ]
     },
@@ -317,75 +349,77 @@
       "id": "t12b5",
       "week": 12,
       "session": 5,
-      "title": "Ôn tập tuần 12 · Tổng kết lộ trình",
-      "minutes": 38,
+      "title": "Ôn tập tuần 12: Đọc và kể · Tổng ôn toán · Viết tên và câu",
+      "minutes": 35,
       "goals": [
-        "Đọc trôi chảy một đoạn ngắn, kể lại và tự giới thiệu trước cả nhà",
-        "Làm đúng các bài đếm, so sánh, cộng trừ, đo, xem giờ đã học",
-        "Viết đúng tên mình, dãy số 0–9 và một câu ngắn"
+        "Đọc lại bài con thích, kể lại và tự giới thiệu trước cả nhà.",
+        "Ôn nhẹ nhàng cộng trừ, số, hình, đo, xem giờ.",
+        "Viết chữ thường mẹ đọc và câu “Con là Quốc Trí.”; thấy được mình đã tiến bộ."
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 14,
-          "content": "Tổng kết đọc: âm, vần, câu, đoạn",
+          "minutes": 10,
+          "content": "Kiểm tra vui: đọc bài con thích, kể lại, tự giới thiệu",
           "steps": [
-            "Con đọc nhanh 10 thẻ mẹ rút bất kì: chữ cái, âm ghép, vần.",
-            "Kiểm tra vui: con tự đọc “Bố lái xe chở Trí đi học. Xe đi qua cầu, qua phố. Trí chào bố rồi vào sân.”; đọc trôi chảy được 3 ngôi sao.",
-            "Mẹ hỏi: “Ai chở Trí đi học?”, “Xe đi qua những đâu?”, con trả lời rồi kể lại đoạn vừa đọc.",
-            "Con tự giới thiệu trước cả nhà: tên, tuổi, gia đình, điều con thích."
-          ]
+            "Mẹ bày 3 bài đã đọc trong tuần: đoạn đi chơi công viên, bài vè xe con xe tải, đoạn “Con là Quốc Trí.”; con tự chọn 1 bài đọc to cho cả nhà nghe.",
+            "Con đọc 4 dòng vè: “Xe con, xe tải / Chạy mãi không thôi / Đèn đỏ, xe đợi / Đèn xanh, đi rồi!”, rồi kể lại 3 ý của đoạn đi chơi công viên.",
+            "Con đứng trước cả nhà, tự giới thiệu tên, tuổi, lớp; cả nhà vỗ tay, mỗi người nói một điều con đã tiến bộ sau 12 tuần."
+          ],
+          "passWhen": "Đọc trơn bài con chọn và bài vè, tổng cộng sai không quá 3 tiếng; giới thiệu đủ tên, tuổi, lớp.",
+          "watch": "Hôm nay là buổi mừng con: tiếng nào con sai mẹ chỉ ghi vào ô Ghi chú, không sửa giữa chừng, không so con với bạn khác."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Tổng kết toán",
+          "minutes": 8,
+          "content": "Kiểm tra vui: cộng trừ, số, hình, đo, xem giờ",
           "steps": [
-            "Con đếm từ 0 đến 20 và so sánh 2 cặp số mẹ đưa: 9 và 6, 13 và 17.",
-            "Kiểm tra vui: con tính 6 + 4, 8 − 3, 10 + 5, 12 + 6, 19 − 4; mỗi phép tính đúng được 1 ngôi sao.",
-            "Con đo xe đồ chơi bằng thước kẻ, rồi đọc giờ mẹ xoay trên đồng hồ giấy: 8 giờ, 11 giờ."
-          ]
+            "Con nhẩm 4 phép tính: 5 + 5, 2 + 7, 10 − 4, 8 − 3; đọc 4 số: 16, 20, 42, 90 và chỉ số lớn hơn trong cặp 19 và 91.",
+            "Con gọi tên 4 hình mẹ vẽ (vuông, tròn, tam giác, chữ nhật), đo chiếc xe đồ chơi bằng thước kẻ, đọc 2 giờ đúng mẹ quay trên đồng hồ.",
+            "Con tự đặt 1 đề toán với xe đồ chơi cho mẹ hoặc người nhà giải. Mẹ nói rõ 2 điều con làm tốt nhất và 1 điều cả nhà sẽ chơi lại trong hè."
+          ],
+          "passWhen": "Nhẩm đúng ít nhất 3/4 phép tính, đọc đúng 3/4 số, gọi đúng 4 hình và đọc đúng ít nhất 1/2 giờ."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Tổng kết viết",
+          "minutes": 12,
+          "content": "Kiểm tra vui: chữ thường mẹ đọc, tên và câu “Con là Quốc Trí.”",
           "steps": [
-            "Con viết tên “Quốc Trí” thật đẹp ở đầu trang.",
-            "Con ngồi thẳng lưng, viết dãy số từ 0 đến 9.",
-            "Con nhìn mẫu và viết câu “bé vẽ xe ô tô”, mẹ con cùng chọn chữ đẹp nhất."
-          ]
+            "Khởi động 1 phút: con viết lại 3 nét móc (móc xuôi, móc ngược, móc hai đầu), mỗi nét một lần, rồi mở trang vở tuần 1 để thấy con đã tiến bộ.",
+            "Mẹ đọc 10 chữ bất kỳ (ví dụ a, b, đ, g, h, m, r, s, t, y); con viết chữ thường mỗi chữ 1 lần, đúng độ cao.",
+            "Mẹ chấm mờ C, Q, T; con viết câu “Con là Quốc Trí.” 1 dòng thật nắn nót, rồi tự khoanh 3 chữ con thấy đẹp nhất trong cả trang."
+          ],
+          "passWhen": "Viết đúng nét ít nhất 8/10 chữ thường và viết đủ câu “Con là Quốc Trí.” có dấu thanh, có dấu chấm.",
+          "watch": "Con còn viết in hoa vài chữ là bình thường → mẹ ghi lại đúng các chữ đó để luyện dần mỗi ngày 1 chữ, không bắt viết phạt."
         }
       ],
       "materials": [
-        "Thẻ chữ cái, âm ghép, vần",
-        "Thẻ đoạn đọc mẹ viết sẵn",
-        "Que tính, thước kẻ, đồng hồ giấy",
-        "Giấy vẽ to, bút màu",
-        "Vở ô li, bút chì",
-        "Ngôi sao giấy và “giấy khen” mẹ tự làm"
+        "3 tờ giấy viết sẵn 3 bài đọc của tuần",
+        "Xe đồ chơi, thước kẻ, đồng hồ giấy",
+        "Vở ô li đang dùng và trang vở tuần 1, bút chì",
+        "Giấy vẽ khổ to, bút màu"
       ],
       "game": {
-        "name": "Tranh mừng bé lớn",
+        "name": "Vẽ tranh ngày đầu đến trường",
         "theme": "ve",
-        "minutes": 6,
-        "how": "Con vẽ và tô màu bức tranh “Xe chở Trí đi học”, tự viết tên mình ở góc tranh rồi đọc to tên tranh. Cả nhà vỗ tay, mẹ trao “giấy khen” và treo tranh lên tường."
+        "minutes": 5,
+        "how": "Con vẽ bức tranh con đến trường mới: có con, người thân và chiếc xe con thích. Dưới tranh con viết “Con là Quốc Trí.” (chữ hoa mẹ chấm mờ) rồi đọc to. Cả nhà treo tranh cạnh trang vở tuần 1 và trang vở hôm nay để cùng ngắm."
       },
       "reviewItems": [
         {
           "id": "t12b5-tv",
           "subject": "tieng-viet",
-          "text": "Đọc: “Bố lái xe chở Trí đi học. Xe đi qua cầu, qua phố. Trí chào bố rồi vào sân.”"
+          "text": "Con chọn 1 trong 2 bài để đọc lại: 4 dòng vè “Xe con, xe tải / Chạy mãi không thôi / Đèn đỏ, xe đợi / Đèn xanh, đi rồi!” hoặc đoạn “Con là Quốc Trí. Con yêu xe ô tô và mê vẽ tranh.”"
         },
         {
           "id": "t12b5-toan",
           "subject": "toan",
-          "text": "Tính 6 + 4, 8 − 3, 12 + 6, 19 − 4; đọc giờ đúng trên đồng hồ"
+          "text": "Mẹ hỏi 4 câu: 1 phép cộng, 1 phép trừ trong 10, đọc 1 số có hai chữ số, đọc 1 giờ đúng trên đồng hồ."
         },
         {
           "id": "t12b5-viet",
           "subject": "viet",
-          "text": "Viết tên “Quốc Trí” và câu “bé vẽ xe ô tô”"
+          "text": "Mẹ đọc 5 chữ con còn viết chưa đẹp, con viết mỗi chữ 2 lần; rồi viết câu “Con là Quốc Trí.” 1 lần (C, Q, T tô theo nét chấm mờ)."
         }
       ]
     }

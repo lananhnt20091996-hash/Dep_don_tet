@@ -1,86 +1,94 @@
 {
   "week": 3,
-  "title": "Đủ 5 dấu thanh · Âm d, đ, l, m · So sánh số",
+  "title": "Âm ghép, phép cộng và chữ thường nét móc",
   "focus": {
-    "tiengViet": "Dấu hỏi, dấu nặng, dấu ngã (đủ 5 dấu thanh); âm d, đ, l, m",
-    "toan": "So sánh số trong phạm vi 10: lớn hơn, bé hơn, bằng nhau (>, <, =); thứ tự các số",
-    "viet": "Nét móc hai đầu; nét cong hở phải, cong hở trái, cong kín"
+    "tiengViet": "8 âm ghép ch, nh, th, kh, ph, qu, gi, tr: đọc âm, đánh vần và đọc tiếng, từ có âm ghép",
+    "toan": "Phép cộng trong 10: dấu +, dấu =, đếm thêm, cộng với 0, đổi chỗ hai số, bài toán “thêm”",
+    "viet": "Bắt đầu viết chữ thường nhóm nét móc: i, t, u, ư, n, m, v, r – thay dần thói quen viết chữ in hoa"
   },
   "sessions": [
     {
       "id": "t03b1",
       "week": 3,
       "session": 1,
-      "title": "Dấu hỏi, dấu nặng · Lớn hơn (>) · Nét móc hai đầu",
-      "minutes": 35,
+      "title": "Âm ch, nh · Cộng trong 5 · Chữ i, t",
+      "minutes": 36,
       "goals": [
-        "Nhận biết dấu hỏi, dấu nặng; đọc được bể, cỏ, củ, bọ, cụ",
-        "So sánh hai số, nói “lớn hơn” và dùng dấu >",
-        "Viết được nét móc hai đầu"
+        "Đọc đúng âm ch “chờ”, nh “nhờ”; đọc được chó, chú, chợ, nhà, nho, nhớ",
+        "Làm phép cộng trong 5; đọc và xếp được phép tính với dấu + và dấu =",
+        "Viết được chữ thường i (cao 2 ô li) và t (cao 3 ô li)"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Dấu hỏi, dấu nặng",
+          "minutes": 10,
+          "content": "Âm ghép ch “chờ”, nh “nhờ”",
+          "skipIf": "Mẹ viết ch, nh và 6 tiếng chó, chú, chợ, nhà, nho, nhớ ra giấy; con đọc đúng 2 âm và đọc trơn đúng cả 6 tiếng.",
           "steps": [
-            "Mẹ giơ thẻ dấu hỏi (giống cái móc câu nhỏ), đánh vần mẫu “bờ – ê – bê – hỏi – bể”; con nhắc lại.",
-            "Mẹ giơ thẻ dấu nặng (một chấm nằm dưới chữ), đánh vần mẫu “bờ – o – bo – nặng – bọ”; con nhắc lại.",
-            "Con đánh vần và đọc: “cỏ”, “củ”, “bẻ”, “cả”, “cụ”, “cọ”, “bộ”, “bị”.",
-            "Con đọc từ và câu ngắn: “bể cá”, “cổ cò”, “cụ bà”, “bò ở bờ cỏ”."
-          ]
+            "Mẹ đặt thẻ c sát thẻ h và nói: hai chữ đi chung một xe thành một âm, đọc là “chờ”. Đánh vần mẫu: “chờ – o – cho – sắc – chó”. Con đánh vần tiếp: chú, chợ, che.",
+            "Thẻ n sát thẻ h đọc là “nhờ”. Đánh vần mẫu: “nhờ – a – nha – huyền – nhà”. Con đánh vần tiếp: nho, nhớ, nhỏ.",
+            "Con đọc trơn 4 từ mẹ viết: chú chó, nhà ga, chợ cá, nho nhỏ. Tiếng nào vấp thì đánh vần nhỏ rồi đọc lại cả từ.",
+            "Mẹ đọc một tiếng (chè, nhổ, chị, nhà, chả, nhẹ), con giơ thẻ ch hoặc thẻ nh."
+          ],
+          "passWhen": "Đọc đúng âm ch, nh và đọc đúng ít nhất 6/8 tiếng: chó, chú, chợ, che, nhà, nho, nhớ, nhỏ.",
+          "watch": "Con đọc rời từng chữ “cờ – hờ – o” → mẹ lấy ngón tay che cả hai chữ c, h: “một xe, một âm: chờ”, cho con nhắc lại 3 lần rồi đánh vần lại."
         },
         {
           "subject": "toan",
-          "minutes": 9,
-          "content": "Lớn hơn, dấu >",
+          "minutes": 8,
+          "content": "Phép cộng trong 5, dấu + và dấu =",
+          "skipIf": "Mẹ viết 4 phép tính 2 + 1, 3 + 2, 1 + 3, 4 + 1; con đọc được phép tính và nói đúng kết quả cả 4 phép, không cần đếm đồ vật.",
           "steps": [
-            "Mẹ xếp 5 xe và 3 xe thành hai hàng, con ghép đôi và nói bên nào nhiều hơn.",
-            "Mẹ đặt thẻ số 5 và 3 dưới hai hàng, nói mẫu “5 lớn hơn 3” và đặt thẻ dấu > vào giữa; con nhắc lại.",
-            "Mẹ chỉ cho con: đầu há to của dấu > luôn quay về phía số lớn hơn.",
-            "Con tự đặt dấu > rồi đọc 3 cặp số: 4 và 2, 7 và 6, 10 và 8."
-          ]
+            "Mẹ đỗ 2 xe đồ chơi rồi cho 1 xe nữa chạy vào: “Có 2 xe, thêm 1 xe, tất cả mấy xe?” Con đếm và trả lời. Mẹ nói: “Thêm vào, gộp lại thì làm phép cộng.”",
+            "Mẹ xếp thẻ thành 2 + 1 = 3, chỉ từng thẻ và đọc “hai cộng một bằng ba”. Con đọc lại, chỉ đúng dấu + (cộng) và dấu = (bằng).",
+            "Con dùng nắp chai làm rồi xếp thẻ cho: 1 + 1, 2 + 2, 3 + 1, 3 + 2, 1 + 4. Mỗi phép con đọc to cả câu “… cộng … bằng …”.",
+            "Mẹ che thẻ kết quả, con nói ngay kết quả của 2 + 1, 1 + 3, 2 + 3 mà không đếm nắp (nhớ lại tách – gộp của tuần trước)."
+          ],
+          "passWhen": "Tự xếp và đọc đúng ít nhất 4/5 phép cộng trong 5; chỉ đúng dấu + và dấu =."
         },
         {
           "subject": "viet",
-          "minutes": 7,
-          "content": "Nét móc hai đầu",
+          "minutes": 13,
+          "content": "Chữ i và chữ t (chữ thường, nhóm nét móc)",
+          "skipIf": "Con tự viết chữ thường i và t, mỗi chữ 3 lần: i cao 2 ô li có dấu chấm, t cao 3 ô li có nét ngang, chân có móc tròn, không viết thành I, T in hoa.",
           "steps": [
-            "Mẹ viết mẫu nét móc hai đầu: lượn cong ở trên, kéo thẳng xuống rồi hất cong lên ở dưới; vừa viết vừa nói “nét móc hai đầu”.",
-            "Mẹ hỏi con nét này giống nét móc xuôi ở đâu, giống nét móc ngược ở đâu.",
-            "Con tô theo 5 nét chấm mờ cao 2 ô li rồi tự viết 1 dòng ngắn."
-          ]
+            "Khởi động 1 phút: con viết 3 nét hất (nét xiên phải ngắn) và 3 nét móc ngược ra giấy nháp. Mẹ nói: “Hai nét này ghép lại thành chữ i và chữ t.”",
+            "Chữ i (cao 2 ô li): đặt bút cao 1 ô li, viết nét hất lên tới 2 ô li, kéo nét móc ngược xuống đường kẻ đậm rồi hất lên, dừng ở 1 ô li; nhấc bút đặt dấu chấm trên đầu chữ.",
+            "Chữ t (cao 3 ô li): nét hất như chữ i, đưa bút lên cao 3 ô li rồi kéo nét móc ngược xuống đường kẻ đậm, hất lên; nhấc bút viết nét ngang ngắn cắt thân chữ ở dòng kẻ cao 2 ô li.",
+            "Mỗi chữ: con viết bằng ngón tay trên bàn 3 lần, tô nửa dòng chữ chấm mờ, rồi tự viết 1 dòng (5–6 chữ) vào vở ô li. Viết xong con khoanh 1 chữ i, 1 chữ t đẹp nhất."
+          ],
+          "passWhen": "Tự viết được ít nhất 4 chữ i và 4 chữ t đúng nét, đúng độ cao (i 2 ô li, t 3 ô li), đủ dấu chấm và nét ngang.",
+          "watch": "Con viết thành I, T in hoa (chỉ một nét sổ thẳng, không có móc) → mẹ chỉ chữ mẫu: “chữ thường có cái móc tròn ở chân”, cho con tô lại 2 chữ chấm mờ."
         }
       ],
       "materials": [
-        "Thẻ chữ đã học, thẻ dấu hỏi, dấu nặng",
-        "Thẻ tiếng: bể, cỏ, củ, bọ, cụ, cọ",
-        "Thẻ số 0–10, thẻ dấu >",
-        "8 xe ô tô đồ chơi, 2 cái hộp làm thùng xe",
-        "20 hạt",
-        "Vở ô li, bút chì"
+        "Thẻ chữ c, n, h và 2 thẻ âm ghép ch, nh",
+        "Thẻ số 0–5, thẻ dấu +, =, 5 nắp chai",
+        "3 xe đồ chơi",
+        "Vở ô li, bút chì",
+        "Giấy trắng khổ to, bút màu"
       ],
       "game": {
-        "name": "Xe nào chở nhiều hơn",
+        "name": "Trồng cột đèn chữ i, cột điện chữ t",
         "theme": "o-to",
-        "minutes": 6,
-        "how": "Mẹ và con mỗi người một cái hộp làm thùng xe tải. Mỗi lượt, hai mẹ con rút một thẻ số (trùng số thì rút lại) và chất đúng số hạt lên xe mình. Con đặt dấu > giữa hai thẻ rồi đọc “… lớn hơn …”. Sau đó mẹ giơ một thẻ tiếng (“bể”, “cỏ”, “củ”, “bọ”, “cụ”), con đọc đúng thì xe chở nhiều hơn được tiến một bước."
+        "minutes": 5,
+        "how": "Mẹ vẽ một con đường dài trên giấy khổ to, đánh dấu 8 vạch ven đường. Con lái xe đồ chơi chạy dọc đường; đến mỗi vạch thì dừng xe và “trồng” một cột theo lời mẹ hô: cột đèn là chữ i thường, cột điện là chữ t thường, viết thật to bằng bút màu, chân có móc tròn. Cột đúng nét, đủ dấu chấm hoặc nét ngang thì xe chạy tiếp; viết thành chữ in hoa thì “cột đổ”, con trồng lại. Trồng đủ 4 chữ i, 4 chữ t là cả con đường sáng đèn."
       },
       "reviewItems": [
         {
           "id": "t03b1-tv",
           "subject": "tieng-viet",
-          "text": "Đọc “bể”, “cỏ”, “củ”, “bọ”, “cụ”; chỉ đúng dấu hỏi, dấu nặng"
+          "text": "Mẹ viết ch, nh và chó, chú, chợ, nhà, nho, nhớ ra giấy; con đọc âm (“chờ”, “nhờ”) rồi đánh vần và đọc trơn từng tiếng."
         },
         {
           "id": "t03b1-toan",
           "subject": "toan",
-          "text": "So sánh 3 cặp số bằng đồ vật, đặt dấu > và đọc “… lớn hơn …”"
+          "text": "Con dùng 5 nắp chai làm và đọc to 4 phép cộng: 2 + 1, 3 + 2, 1 + 3, 4 + 1 (ví dụ “hai cộng một bằng ba”)."
         },
         {
           "id": "t03b1-viet",
           "subject": "viet",
-          "text": "Viết 5 nét móc hai đầu"
+          "text": "Con viết 1 dòng ngắn chữ i (cao 2 ô li, có dấu chấm) và 1 dòng ngắn chữ t (cao 3 ô li, có nét ngang) – chữ thường, chân có móc tròn."
         }
       ]
     },
@@ -88,76 +96,84 @@
       "id": "t03b2",
       "week": 3,
       "session": 2,
-      "title": "Dấu ngã, ôn 5 dấu thanh · Bé hơn (<) · Nét cong hở phải",
-      "minutes": 35,
+      "title": "Âm th, kh · Cộng trong 10 bằng đếm thêm · Chữ u, ư",
+      "minutes": 36,
       "goals": [
-        "Nhận biết dấu ngã; đọc đúng một tiếng với đủ 5 dấu thanh",
-        "So sánh hai số, nói “bé hơn” và dùng dấu <",
-        "Viết được nét cong hở phải"
+        "Đọc đúng âm th “thờ”, kh “khờ”; đọc được thỏ, thư, thơ, khế, khỉ, kho",
+        "Cộng trong 10 bằng cách đếm thêm từ số lớn",
+        "Viết được chữ thường u, ư cao 2 ô li, hai nét móc ngược đều nhau"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Dấu ngã; ôn đủ 5 dấu thanh",
+          "minutes": 10,
+          "content": "Âm ghép th “thờ”, kh “khờ”",
+          "skipIf": "Mẹ viết th, kh và 6 tiếng thỏ, thư, thơ, khế, khỉ, kho ra giấy; con đọc đúng 2 âm và đọc trơn đúng cả 6 tiếng.",
           "steps": [
-            "Mẹ giơ thẻ dấu ngã (giống làn sóng nhỏ), đánh vần mẫu “cờ – u – cu – ngã – cũ”; con nhắc lại.",
-            "Con đánh vần và đọc: “cũ”, “cỗ”, “bã”, “cỡ”.",
-            "Mẹ xếp 5 thẻ dấu, con đọc tên sắc, huyền, hỏi, ngã, nặng rồi đọc dãy “bo, bò, bó, bỏ, bõ, bọ”.",
-            "Mẹ đọc một tiếng bất kì trong dãy “bê, bề, bế, bể, bễ, bệ”, con giơ đúng thẻ dấu của tiếng đó."
-          ]
+            "Mẹ đặt thẻ t sát thẻ h: hai chữ một âm, đọc là “thờ”. Đánh vần mẫu: “thờ – o – tho – hỏi – thỏ”. Con đánh vần tiếp: thư, thơ, thả.",
+            "Thẻ k sát thẻ h đọc là “khờ”. Đánh vần mẫu: “khờ – ê – khê – sắc – khế”. Con đánh vần tiếp: khỉ, kho, khó.",
+            "Con đọc trơn 4 từ mẹ viết: chú thỏ, khe đá, thợ mỏ, cá kho. Tiếng nào vấp thì đánh vần nhỏ rồi đọc lại cả từ.",
+            "Mẹ đọc một tiếng (thu, khô, thả, khế, thì, khỉ), con giơ thẻ th hoặc thẻ kh; rồi mẹ giơ lẫn 4 thẻ ch, nh, th, kh cho con đọc âm."
+          ],
+          "passWhen": "Đọc đúng âm th, kh và đọc đúng ít nhất 6/8 tiếng: thỏ, thư, thơ, thả, khế, khỉ, kho, khó.",
+          "watch": "Con đọc th thành “tờ”, kh thành “cờ” → mẹ đưa bàn tay con lại gần miệng mẹ: đọc “thờ”, “khờ” có hơi phả ra tay, đọc “tờ”, “cờ” thì không."
         },
         {
           "subject": "toan",
-          "minutes": 9,
-          "content": "Bé hơn, dấu <",
+          "minutes": 8,
+          "content": "Cộng trong 10 bằng cách đếm thêm",
+          "skipIf": "Mẹ viết 4 phép tính 5 + 2, 6 + 3, 4 + 4, 7 + 3; con nói đúng kết quả cả 4 phép, mỗi phép trong khoảng 5 giây.",
           "steps": [
-            "Mẹ xếp 2 xe và 6 xe, đặt thẻ số bên dưới, nói mẫu “2 bé hơn 6” và đặt thẻ dấu < vào giữa; con nhắc lại.",
-            "Mẹ nhắc: đầu nhọn của dấu luôn chỉ vào số bé hơn, đầu há to quay về số lớn hơn.",
-            "Con tự đặt dấu < rồi đọc 3 cặp số: 1 và 4, 3 và 5, 7 và 9.",
-            "Mẹ đưa cặp 8 và 5, con chọn dấu > hay dấu < rồi đọc."
-          ]
+            "Mẹ viết 6 + 2. Con đặt 6 nắp chai, thêm 2 nắp rồi đếm tất cả. Mẹ chỉ cách nhanh hơn: “Giữ số 6 trong đầu, đếm thêm 2 bước: 7, 8. Vậy 6 + 2 = 8.”",
+            "Con đẩy xe đồ chơi trên dãy thẻ số 0–10: xe đỗ ở số 5, chạy thêm 3 ô thì đến số mấy? Làm tiếp: 7 + 2, 4 + 3, 8 + 1.",
+            "Con tính bằng ngón tay, không dùng đồ vật: 5 + 4, 6 + 3, 7 + 3, và 3 + 6 (mẹ gợi ý: giữ số lớn là 6, đếm thêm 3)."
+          ],
+          "passWhen": "Tính đúng ít nhất 3/4 phép ở bước cuối bằng cách đếm thêm, không đếm lại từ 1.",
+          "watch": "Con đếm lại từ 1, hoặc đếm cả số đang giữ (6 + 2 mà đếm “6, 7”) → cho con nắm một tay “giữ số 6”, tay kia giơ từng ngón đếm “7, 8”."
         },
         {
           "subject": "viet",
-          "minutes": 7,
-          "content": "Nét cong hở phải",
+          "minutes": 13,
+          "content": "Chữ u và chữ ư (chữ thường, cao 2 ô li)",
+          "skipIf": "Con tự viết chữ thường u và ư, mỗi chữ 3 lần: cao 2 ô li, hai nét móc ngược cao bằng nhau, chân chạm đường kẻ đậm, chữ ư có dấu râu.",
           "steps": [
-            "Mẹ viết mẫu nét cong hở phải: đặt bút ở trên, vòng sang trái rồi xuống dưới, để hở ở bên phải, giống chữ c; vừa viết vừa nói “nét cong hở phải”.",
-            "Con tô theo 5 nét chấm mờ cao 2 ô li.",
-            "Con tự viết 1 dòng ngắn; mẹ nhắc viết tròn đều, không viết thành góc nhọn."
-          ]
+            "Khởi động 1 phút: con viết 1 nét hất và 4 nét móc ngược ra giấy nháp. Mẹ xem đáy móc đã tròn, đã chạm đường kẻ đậm chưa.",
+            "Chữ u (cao 2 ô li): đặt bút cao 1 ô li, viết nét hất lên tới 2 ô li, kéo nét móc ngược thứ nhất, hất lên tới 2 ô li rồi kéo tiếp nét móc ngược thứ hai, dừng bút ở 1 ô li.",
+            "Chữ ư: viết như chữ u, rồi nhấc bút thêm dấu râu nhỏ dính vào đầu nét móc thứ hai. Con viết u, ư bằng ngón tay trên bàn, mỗi chữ 3 lần.",
+            "Con tô nửa dòng chữ chấm mờ rồi tự viết 1 dòng chữ u, 1 dòng chữ ư (mỗi dòng 5–6 chữ) vào vở ô li. Viết xong con khoanh 1 chữ đẹp nhất ở mỗi dòng."
+          ],
+          "passWhen": "Tự viết được ít nhất 4 chữ u và 4 chữ ư cao 2 ô li, hai nét móc đều nhau; chữ ư có dấu râu đúng chỗ.",
+          "watch": "Con viết thành U in hoa (đáy cong liền, không có hai móc) hoặc hai nét móc cao thấp không đều → mẹ chấm 2 điểm trên dòng kẻ cao 2 ô li làm mốc đầu mỗi nét."
         }
       ],
       "materials": [
-        "Thẻ chữ đã học, 5 thẻ dấu thanh",
-        "Thẻ tiếng: cũ, cỗ, bã, cỡ",
-        "Thẻ số 0–10, thẻ dấu > và <",
-        "8 xe ô tô đồ chơi",
+        "Thẻ chữ t, k, h và 4 thẻ âm ghép ch, nh, th, kh",
+        "Thẻ số 0–10, 10 nắp chai",
+        "Xe đồ chơi",
         "Vở ô li, bút chì",
-        "Bút màu, giấy trắng"
+        "Giấy vẽ, bút màu"
       ],
       "game": {
-        "name": "Mỏ chim và sóng biển",
+        "name": "Miệng cười chữ u, chữ ư",
         "theme": "ve",
-        "minutes": 6,
-        "how": "Mẹ viết 3 cặp số lên giấy, để trống ở giữa: 3 và 7, 2 và 5, 6 và 9. Con vẽ dấu < vào giữa như cái mỏ chim há về phía số lớn hơn rồi đọc “… bé hơn …”. Tiếp theo con vẽ mặt biển bằng các dấu ngã nối nhau, mỗi con sóng đọc một tiếng mẹ chỉ (“cũ”, “cỗ”, “bã”, “cỡ”), rồi vẽ mặt trăng khuyết bằng một nét cong hở phải."
+        "minutes": 5,
+        "how": "Mẹ vẽ sẵn 8 khuôn mặt tròn chưa có miệng. Mẹ hô “u” hoặc “ư”, con viết chữ thường đó thật to bằng bút màu vào giữa khuôn mặt làm cái miệng cười: nét hất, hai nét móc ngược đều nhau; chữ ư thêm dấu râu. Viết đúng thì con được vẽ thêm mắt, tóc cho khuôn mặt ấy; viết thành chữ in hoa thì mặt “chưa cười”, con viết lại. Xong 6 khuôn mặt là thắng."
       },
       "reviewItems": [
         {
           "id": "t03b2-tv",
           "subject": "tieng-viet",
-          "text": "Đọc tên 5 dấu thanh; đọc dãy “bo, bò, bó, bỏ, bõ, bọ”"
+          "text": "Mẹ viết th, kh và thỏ, thư, thơ, khế, khỉ, kho ra giấy; con đọc âm (“thờ”, “khờ”) rồi đánh vần và đọc trơn từng tiếng."
         },
         {
           "id": "t03b2-toan",
           "subject": "toan",
-          "text": "So sánh 3 cặp số, đặt dấu < và đọc “… bé hơn …”"
+          "text": "Con tính 4 phép cộng bằng cách đếm thêm từ số lớn: 5 + 2, 6 + 3, 4 + 4, 7 + 3 (dùng ngón tay hoặc dãy thẻ số)."
         },
         {
           "id": "t03b2-viet",
           "subject": "viet",
-          "text": "Viết 5 nét cong hở phải (giống chữ c)"
+          "text": "Con viết 1 dòng ngắn chữ u và 1 dòng ngắn chữ ư (chữ thường, cao 2 ô li): nét hất, hai nét móc ngược đều nhau, chữ ư thêm dấu râu."
         }
       ]
     },
@@ -165,74 +181,85 @@
       "id": "t03b3",
       "week": 3,
       "session": 3,
-      "title": "Âm d, đ · Bằng nhau (=) · Nét cong hở trái",
-      "minutes": 35,
+      "title": "Âm ph, qu · Cộng với 0, đổi chỗ hai số · Chữ n, m",
+      "minutes": 36,
       "goals": [
-        "Đọc đúng âm d (“dờ”), đ (“đờ”); ghép và đọc được da, dê, dế, đá, đò, đỗ",
-        "Nhận biết hai số bằng nhau, dùng dấu =; chọn đúng dấu >, <, =",
-        "Viết được nét cong hở trái"
+        "Đọc đúng âm ph “phờ”, qu “quờ”; đọc được phố, phở, phà, quả, quà, quê",
+        "Biết số nào cộng với 0 cũng bằng chính nó; đổi chỗ hai số thì kết quả không đổi",
+        "Viết được chữ thường n, m cao 2 ô li từ nét móc xuôi và nét móc hai đầu"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Âm d, đ",
+          "minutes": 10,
+          "content": "Âm ghép ph “phờ”, qu “quờ”",
+          "skipIf": "Mẹ viết ph, qu và 6 tiếng phố, phở, phà, quả, quà, quê ra giấy; con đọc đúng 2 âm và đọc trơn đúng cả 6 tiếng.",
           "steps": [
-            "Mẹ giơ thẻ d, đọc mẫu “dờ”; giơ thẻ đ, đọc mẫu “đờ”, chỉ cho con thấy đ là d có thêm một nét ngang; con đọc theo.",
-            "Mẹ đánh vần mẫu “dờ – ê – dê” và “đờ – a – đa – sắc – đá”; con nhắc lại rồi đọc trơn.",
-            "Con đánh vần và đọc: “da”, “dế”, “dì”, “dù”, “đò”, “đỗ”, “đỏ”, “đi”, “đo”.",
-            "Con đọc từ và câu ngắn: “đi bộ”, “bí đỏ”, “cờ đỏ”, “dì đi đò”, “bé có dù đỏ”."
-          ]
+            "Mẹ đặt thẻ p sát thẻ h: hai chữ một âm, đọc là “phờ”. Đánh vần mẫu: “phờ – ô – phô – sắc – phố”. Con đánh vần tiếp: phở, phà, pha.",
+            "Thẻ q luôn đi cùng thẻ u, đọc là “quờ”. Đánh vần mẫu: “quờ – a – qua – hỏi – quả”. Con đánh vần tiếp: quà, quê, que.",
+            "Con đọc trơn 4 từ mẹ viết: phố cổ, cà phê, quả khế, quà quê. Tiếng nào vấp thì đánh vần nhỏ rồi đọc lại cả từ.",
+            "Mẹ đọc một tiếng (phà, quà, phở, quê, phí, quả), con giơ thẻ ph hoặc thẻ qu; rồi mẹ giơ lẫn 6 thẻ ch, nh, th, kh, ph, qu cho con đọc âm."
+          ],
+          "passWhen": "Đọc đúng âm ph, qu và đọc đúng ít nhất 6/8 tiếng: phố, phở, phà, pha, quả, quà, quê, que.",
+          "watch": "Con đọc tách “cu – u” hoặc đọc ph thành “pờ – hờ” → mẹ dán hai thẻ dính liền nhau (q với u, p với h): “đôi bạn đi chung, đọc một âm: quờ, phờ”."
         },
         {
           "subject": "toan",
-          "minutes": 9,
-          "content": "Bằng nhau, dấu =",
+          "minutes": 8,
+          "content": "Cộng với 0; đổi chỗ hai số trong phép cộng (3 + 2 = 2 + 3)",
+          "skipIf": "Mẹ hỏi: “4 + 0 bằng mấy? 0 + 7 bằng mấy? 3 + 5 = 8, vậy 5 + 3 bằng mấy?” – con trả lời đúng cả 3 câu ngay, không cần tính lại.",
           "steps": [
-            "Mẹ xếp 4 xe và 4 nắp chai, con ghép đôi và thấy không bên nào thừa.",
-            "Mẹ nói mẫu “4 bằng 4” và đặt thẻ dấu = vào giữa hai thẻ số; con nhắc lại.",
-            "Mẹ đưa lần lượt 4 cặp số: 3 và 3, 6 và 2, 5 và 8, 7 và 7; con chọn thẻ dấu >, < hoặc = rồi đọc."
-          ]
+            "Mẹ đặt 4 xe ở một bãi, bãi bên cạnh để trống: “4 xe thêm 0 xe là mấy xe?” Xếp thẻ 4 + 0 = 4. Làm tiếp 0 + 6, 9 + 0; con nói: “Cộng với 0 thì vẫn là số đó.”",
+            "Mẹ xếp 3 nắp đỏ rồi 2 nắp xanh thành một hàng, con đọc 3 + 2 = 5. Mẹ xoay ngược cả hàng, con đọc 2 + 3 = 5. Mẹ hỏi: “Số nắp có đổi không?”",
+            "Con tự làm với 4 + 1 và 1 + 4, 6 + 2 và 2 + 6. Mẹ chốt: “Đổi chỗ hai số, kết quả vẫn thế – nên cứ giữ số lớn rồi đếm thêm.”",
+            "Hỏi nhanh 4 câu: 0 + 5, 8 + 0, 2 + 7 (con đổi thành 7 + 2 rồi đếm thêm), 1 + 8."
+          ],
+          "passWhen": "Trả lời đúng ít nhất 3/4 câu hỏi nhanh và nói được bằng lời của con: đổi chỗ hai số thì kết quả không đổi."
         },
         {
           "subject": "viet",
-          "minutes": 7,
-          "content": "Nét cong hở trái",
+          "minutes": 13,
+          "content": "Chữ n và chữ m (chữ thường, cao 2 ô li)",
+          "skipIf": "Con tự viết chữ thường n và m, mỗi chữ 3 lần: cao 2 ô li, đầu móc tròn, n đủ 2 nét, m đủ 3 nét, chân chạm đường kẻ đậm, không viết N, M in hoa.",
           "steps": [
-            "Mẹ viết mẫu nét cong hở trái: đặt bút ở trên, vòng sang phải rồi xuống dưới, để hở ở bên trái, giống chữ c quay ngược lại; vừa viết vừa nói “nét cong hở trái”.",
-            "Con tô theo 5 nét chấm mờ cao 2 ô li rồi tự viết 1 dòng ngắn.",
-            "Con viết một nét cong hở phải và một nét cong hở trái quay vào nhau, nói nét nào hở bên nào."
-          ]
+            "Khởi động 1 phút: con viết 3 nét móc xuôi và 3 nét móc hai đầu ra giấy nháp. Mẹ nhắc: cả hai nét đều bắt đầu từ đầu móc phía trên.",
+            "Chữ n (cao 2 ô li): viết nét móc xuôi, dừng ở đường kẻ đậm; không nhấc bút, đưa bút ngược lên theo nét vừa viết tới gần 1 ô li rồi viết nét móc hai đầu, dừng bút ở 1 ô li.",
+            "Chữ m: 2 nét móc xuôi rồi 1 nét móc hai đầu, viết liền như chữ n có thêm một nhịp cầu. Con viết n, m bằng ngón tay trên bàn, mỗi chữ 3 lần, đếm to số nét.",
+            "Con tô nửa dòng chữ chấm mờ rồi tự viết 1 dòng chữ n, 1 dòng chữ m (mỗi dòng 4–5 chữ) vào vở ô li. Viết xong con khoanh 1 chữ đẹp nhất ở mỗi dòng."
+          ],
+          "passWhen": "Tự viết được ít nhất 3 chữ n và 3 chữ m cao 2 ô li, đầu móc tròn, đủ nét (n 2 nét, m 3 nét), chân chạm đường kẻ đậm.",
+          "watch": "Con viết N, M in hoa (nét gãy nhọn) hoặc các nét móc tách rời nhau → mẹ cho con tô lại 2 chữ chấm mờ, nhắc “đầu chữ tròn như vòm cầu, các vòm dính liền nhau”."
         }
       ],
       "materials": [
-        "Thẻ chữ d, đ và các thẻ chữ đã học",
-        "Thẻ tiếng: da, dê, dế, dì, đá, đò, đỗ, đỏ",
-        "Thẻ số 0–10, thẻ dấu >, <, =",
-        "4 xe ô tô đồ chơi, 4 nắp chai",
-        "Vở ô li, bút chì, giấy trắng"
+        "Thẻ chữ p, q, u, h và 6 thẻ âm ghép đã học",
+        "Thẻ số 0–10, thẻ dấu +, =",
+        "5 nắp chai đỏ, 5 nắp chai xanh",
+        "4 xe đồ chơi",
+        "Vở ô li, bút chì",
+        "Giấy trắng khổ to, bút màu"
       ],
       "game": {
-        "name": "Hai bãi đỗ d và đ",
+        "name": "Xe chui hầm chữ n, chữ m",
         "theme": "o-to",
-        "minutes": 6,
-        "how": "Mẹ vẽ hai bãi đỗ trên giấy, một bãi ghi chữ d, một bãi ghi chữ đ. Mẹ đặt lần lượt từng thẻ tiếng (“da”, “dê”, “dế”, “dì”, “đá”, “đò”, “đỗ”, “đỏ”) lên nóc xe, con đọc to rồi lái xe chở thẻ vào đúng bãi. Xong, con đếm số thẻ ở mỗi bãi, đặt thẻ dấu vào giữa và đọc “4 bằng 4”."
+        "minutes": 5,
+        "how": "Mẹ hô “n” hoặc “m”, con viết chữ thường đó thật to bằng bút màu trên giấy khổ to làm đường hầm: chữ n là hầm một vòm, chữ m là hầm hai vòm. Chữ đủ nét, đầu móc tròn thì con lái xe đồ chơi chạy men theo nét chữ đúng chiều viết như xe chui qua hầm; viết thành N, M in hoa thì “hầm sập”, con xây lại. Xây đủ 3 hầm chữ n, 3 hầm chữ m là thông đường."
       },
       "reviewItems": [
         {
           "id": "t03b3-tv",
           "subject": "tieng-viet",
-          "text": "Đọc âm d (“dờ”), đ (“đờ”); đọc “dê”, “dế”, “đá”, “đò”, “đi bộ”"
+          "text": "Mẹ viết ph, qu và phố, phở, phà, quả, quà, quê ra giấy; con đọc âm (“phờ”, “quờ”) rồi đánh vần và đọc trơn từng tiếng."
         },
         {
           "id": "t03b3-toan",
           "subject": "toan",
-          "text": "Chọn đúng dấu >, <, = cho 4 cặp số mẹ đưa"
+          "text": "Mẹ hỏi 4 câu: 0 + 5, 8 + 0, rồi 2 + 7 và 7 + 2; con trả lời và nói vì sao hai phép cuối có kết quả bằng nhau."
         },
         {
           "id": "t03b3-viet",
           "subject": "viet",
-          "text": "Viết 5 nét cong hở trái (hở về bên trái)"
+          "text": "Con viết 1 dòng ngắn chữ n (nét móc xuôi rồi nét móc hai đầu) và 1 dòng ngắn chữ m (2 nét móc xuôi rồi nét móc hai đầu), chữ thường, cao 2 ô li."
         }
       ]
     },
@@ -240,75 +267,85 @@
       "id": "t03b4",
       "week": 3,
       "session": 4,
-      "title": "Âm l, m · Thứ tự các số · Nét cong kín",
-      "minutes": 35,
+      "title": "Âm gi, tr · Bài toán “thêm” · Chữ v, r",
+      "minutes": 37,
       "goals": [
-        "Đọc đúng âm l (“lờ”), m (“mờ”); ghép và đọc được lá, lê, lọ, mẹ, mơ, mũ",
-        "Xếp các số theo thứ tự từ bé đến lớn, từ lớn đến bé; tìm số lớn nhất, bé nhất",
-        "Viết được nét cong kín"
+        "Đọc đúng âm gi “gi”, tr “trờ”; đọc được giá, giò, giỏ, tre, trà, trí",
+        "Nghe bài toán “thêm”, nói được phép cộng và kết quả",
+        "Viết được chữ thường v (cao 2 ô li) và r (hơn 2 ô li một chút), có vòng thắt nhỏ"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 13,
-          "content": "Âm l, m",
+          "minutes": 10,
+          "content": "Âm ghép gi “gi”, tr “trờ”",
+          "skipIf": "Mẹ viết gi, tr và 6 tiếng giá, giò, giỏ, tre, trà, trí ra giấy; con đọc đúng 2 âm và đọc trơn đúng cả 6 tiếng.",
           "steps": [
-            "Mẹ giơ thẻ l, đọc mẫu “lờ”; giơ thẻ m, đọc mẫu “mờ”; con đọc theo mỗi âm 3 lần.",
-            "Mẹ đánh vần mẫu “lờ – a – la – sắc – lá” và “mờ – e – me – nặng – mẹ”; con nhắc lại rồi đọc trơn.",
-            "Con đánh vần và đọc: “lê”, “lọ”, “lễ”, “lò cò”, “mơ”, “mũ”, “mì”, “má”.",
-            "Con đọc từ và câu ngắn: “bố mẹ”, “lá cờ”, “cá mè”, “mẹ bế bé”, “bé có mũ đỏ”."
-          ]
+            "Mẹ đặt thẻ g sát thẻ i: hai chữ một âm, đọc là “gi”. Đánh vần mẫu: “gi – a – gia – sắc – giá”. Con đánh vần tiếp: giò, giỏ, già.",
+            "Thẻ t sát thẻ r đọc là “trờ”. Đánh vần mẫu: “trờ – e – tre”. Con đánh vần tiếp: trà, trẻ, rồi “trờ – i – tri – sắc – trí” – tiếng có trong tên của con.",
+            "Con đọc trơn 4 từ mẹ viết: giỏ cá, cụ già, lá tre, nhà trẻ. Rồi mẹ viết “Quốc Trí”, con đọc trơn cả tên và khoanh âm tr.",
+            "Mẹ đọc một tiếng (giò, trà, giã, trê, giỏ, trú), con giơ thẻ gi hoặc thẻ tr; rồi mẹ giơ lẫn cả 8 thẻ âm ghép của tuần cho con đọc âm."
+          ],
+          "passWhen": "Đọc đúng âm gi, tr và đọc đúng ít nhất 6/8 tiếng: giá, giò, giỏ, già, tre, trà, trẻ, trí.",
+          "watch": "Con đọc rời “gờ – i” hoặc “tờ – rờ” → mẹ lấy ngón tay che cả hai chữ, nói “một âm: gi”, “một âm: trờ”, rồi đánh vần mẫu lại cho con nhắc theo."
         },
         {
           "subject": "toan",
-          "minutes": 9,
-          "content": "Thứ tự các số trong phạm vi 10",
+          "minutes": 8,
+          "content": "Bài toán “thêm” nói bằng lời, nêu phép tính",
+          "skipIf": "Mẹ đọc: “Bãi có 4 xe, thêm 3 xe chạy vào. Hỏi bãi có tất cả mấy xe?” – con nói ngay phép tính 4 + 3 = 7 và làm đúng thêm 1 bài tương tự.",
           "steps": [
-            "Mẹ xáo 5 thẻ số 2, 5, 1, 4, 3; con xếp lại từ bé đến lớn rồi đọc.",
-            "Con xếp chính các thẻ đó từ lớn đến bé, chỉ ra số lớn nhất và số bé nhất.",
-            "Mẹ đưa 3 thẻ 7, 4, 9; con xếp từ bé đến lớn và nói 4 bé hơn 7, 7 bé hơn 9.",
-            "Mẹ hỏi số đứng ngay trước và ngay sau số 6, số 9; con nhìn dãy thẻ số để trả lời."
-          ]
+            "Mẹ vừa kể vừa diễn bằng xe đồ chơi: “Bãi có 3 xe, thêm 2 xe chạy vào. Hỏi bãi có tất cả mấy xe?” Con nhắc lại: lúc đầu có mấy, thêm mấy, mẹ hỏi gì.",
+            "Con nói phép tính “3 + 2 = 5” và xếp thẻ số, thẻ dấu. Mẹ chốt: “Thêm vào, hỏi tất cả thì làm phép cộng.”",
+            "Mẹ kể 3 bài, không diễn: “Trí có 5 nắp chai, mẹ cho thêm 3…”, “Xe buýt có 6 người, thêm 2 người lên…”, “Con vẽ 4 xe, vẽ thêm 4 xe…”. Con nói phép tính và kết quả.",
+            "Đổi vai: con tự kể một bài toán “thêm” với xe của con, mẹ trả lời (thỉnh thoảng mẹ cố ý nói sai để con sửa)."
+          ],
+          "passWhen": "Nói đúng phép cộng và kết quả của ít nhất 2/3 bài mẹ kể; tự kể được 1 bài toán có chữ “thêm”.",
+          "watch": "Con chỉ nói kết quả, không nêu được phép tính → mẹ hỏi lần lượt “lúc đầu có mấy? thêm mấy?”, cho con đặt hai thẻ số trước rồi mới đặt dấu +."
         },
         {
           "subject": "viet",
-          "minutes": 7,
-          "content": "Nét cong kín",
+          "minutes": 14,
+          "content": "Chữ v và chữ r (chữ thường, có vòng thắt nhỏ)",
+          "skipIf": "Con tự viết chữ thường v và r, mỗi chữ 3 lần: v cao 2 ô li, r cao hơn 2 ô li một chút, vòng thắt nhỏ gọn, chân móc tròn, không viết V, R in hoa.",
           "steps": [
-            "Mẹ viết mẫu nét cong kín: đặt bút ở phía trên, vòng sang trái, xuống dưới rồi vòng lên khép kín ở điểm đặt bút, giống chữ o; vừa viết vừa nói “nét cong kín”.",
-            "Con tô theo 5 nét chấm mờ cao 2 ô li.",
-            "Con tự viết 1 dòng ngắn; mẹ nhắc viết một nét liền, không nhấc bút giữa chừng."
-          ]
+            "Khởi động 1 phút: con viết 2 nét móc hai đầu, 2 nét móc ngược và 3 nét thắt ra giấy nháp. Mẹ nhắc: vòng thắt chỉ bé bằng hạt gạo.",
+            "Chữ v (cao 2 ô li): viết nét móc hai đầu, cuối nét hất lên tới dòng kẻ cao 2 ô li thì xoắn một vòng thắt nhỏ rồi dừng bút. Con viết bằng ngón tay trên bàn 3 lần.",
+            "Chữ r: từ đường kẻ đậm viết nét xiên phải lên quá dòng kẻ cao 2 ô li một chút, thắt một vòng nhỏ ở đầu rồi kéo nét móc ngược xuống đường kẻ đậm, hất lên, dừng ở 1 ô li.",
+            "Con viết chữ r trên bàn 3 lần, tô nửa dòng chữ chấm mờ rồi tự viết 1 dòng chữ v, 1 dòng chữ r (mỗi dòng 4–5 chữ) vào vở ô li. Viết xong con khoanh 1 chữ đẹp nhất ở mỗi dòng."
+          ],
+          "passWhen": "Tự viết được ít nhất 3 chữ v và 3 chữ r đúng nét, đúng độ cao, có vòng thắt nhỏ, chân chạm đường kẻ đậm.",
+          "watch": "Con viết V in hoa (hai nét xiên chụm đáy nhọn) hoặc bỏ vòng thắt → mẹ chỉ chữ mẫu: “chữ v thường có đáy tròn và cái nút nhỏ ở cuối”, cho con tô lại 2 chữ chấm mờ."
         }
       ],
       "materials": [
-        "Thẻ chữ l, m và các thẻ chữ đã học",
-        "Thẻ tiếng: lá, lê, lọ, mẹ, mơ, mũ",
-        "Thẻ số 0–10",
+        "Thẻ chữ g, i, t, r và 8 thẻ âm ghép của tuần",
+        "Thẻ số 0–10, thẻ dấu +, =",
+        "5 xe đồ chơi",
         "Vở ô li, bút chì",
-        "Bút màu, giấy trắng"
+        "Giấy vẽ, bút màu"
       ],
       "game": {
-        "name": "Đoàn xe xếp hàng",
+        "name": "Đàn chim chữ v, mầm cây chữ r",
         "theme": "ve",
-        "minutes": 6,
-        "how": "Mẹ vẽ 5 chiếc xe chưa có bánh, ghi lộn xộn các số 3, 8, 1, 6, 10 lên thân xe và viết một tiếng (“lá”, “lê”, “mẹ”, “mơ”, “mũ”) dưới mỗi xe. Con tìm xe có số bé nhất, đọc tiếng dưới xe rồi vẽ bánh xe bằng nét cong kín và tô màu. Cứ thế con làm lần lượt đến xe có số lớn nhất."
+        "minutes": 5,
+        "how": "Con vẽ bức tranh khu vườn. Trên trời là đàn chim, mỗi con chim là một chữ v thường (nét móc hai đầu, cuối có vòng thắt nhỏ). Dưới đất là hàng mầm cây, mỗi mầm là một chữ r thường (xiên lên, thắt ở đầu, móc ngược). Mẹ hô “v” hay “r” thì con viết chữ đó bằng bút màu, to bằng hai đốt ngón tay. Chữ nào có vòng thắt gọn, chân tròn thì con được tô màu nền quanh chữ. Đủ 4 con chim, 4 mầm cây là xong tranh."
       },
       "reviewItems": [
         {
           "id": "t03b4-tv",
           "subject": "tieng-viet",
-          "text": "Đọc âm l (“lờ”), m (“mờ”); đọc “lá”, “lê”, “mẹ”, “mũ”, “bố mẹ”"
+          "text": "Mẹ viết gi, tr và giá, giò, giỏ, tre, trà, trí ra giấy; con đọc âm (“gi”, “trờ”) rồi đánh vần và đọc trơn từng tiếng."
         },
         {
           "id": "t03b4-toan",
           "subject": "toan",
-          "text": "Xếp 5 thẻ số bất kì từ bé đến lớn; chỉ số lớn nhất, số bé nhất"
+          "text": "Mẹ kể 2 bài toán “thêm” về xe đồ chơi (ví dụ: có 5 xe, thêm 2 xe chạy vào), con nói phép cộng và kết quả."
         },
         {
           "id": "t03b4-viet",
           "subject": "viet",
-          "text": "Viết 5 nét cong kín tròn đều (giống chữ o)"
+          "text": "Con viết 1 dòng ngắn chữ v (cao 2 ô li, cuối có vòng thắt nhỏ) và 1 dòng ngắn chữ r (hơn 2 ô li một chút, thắt ở đầu rồi móc ngược), chữ thường."
         }
       ]
     },
@@ -316,75 +353,78 @@
       "id": "t03b5",
       "week": 3,
       "session": 5,
-      "title": "Ôn tập tuần 3 · 5 dấu thanh, d, đ, l, m · So sánh số · 4 nét mới",
-      "minutes": 37,
+      "title": "Ôn tập tuần 3 · 8 âm ghép · Phép cộng trong 10 · Chữ i, t, u, ư, n, m, v, r",
+      "minutes": 35,
       "goals": [
-        "Đọc trơn tiếng, từ, câu ngắn có d, đ, l, m và đủ 5 dấu thanh",
-        "So sánh hai số bằng dấu >, <, =; xếp thứ tự các số",
-        "Viết đúng nét móc hai đầu và 3 nét cong"
+        "Đọc đúng 8 âm ghép ch, nh, th, kh, ph, qu, gi, tr và các tiếng, từ đã học",
+        "Cộng đúng trong 10, kể cả cộng với 0 và bài toán “thêm”",
+        "Viết đúng 8 chữ thường nhóm nét móc: i, t, u, ư, n, m, v, r"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Ôn 5 dấu thanh và âm d, đ, l, m",
+          "minutes": 10,
+          "content": "Kiểm tra vui: 8 âm ghép ch, nh, th, kh, ph, qu, gi, tr",
           "steps": [
-            "Con đọc tên 5 thẻ dấu thanh rồi đọc nhanh 4 thẻ chữ d, đ, l, m.",
-            "Con đọc thẻ tiếng khi mẹ xáo trộn: “bể”, “cỏ”, “cũ”, “dê”, “đá”, “đỗ”, “lá”, “lọ”, “mẹ”, “mũ”.",
-            "Con đọc 4 câu ngắn: “bố mẹ đi bộ”, “dì có dù đỏ”, “bé có lá cờ”, “cò mẹ mò cá”.",
-            "Mẹ đọc một tiếng trong câu, con chỉ đúng tiếng đó và nói tiếng ấy mang dấu gì."
-          ]
+            "Mẹ xáo 8 thẻ âm ghép, con đọc âm thật nhanh 2 vòng (chờ, nhờ, thờ, khờ, phờ, quờ, gi, trờ). Thẻ nào chậm để riêng, hỏi lại.",
+            "Mẹ viết 10 tiếng ra giấy: chó, nhà, thỏ, khế, phố, quả, giỏ, tre, chợ, trí. Con đọc trơn, tiếng nào vấp thì đánh vần rồi đọc lại.",
+            "Con đọc 6 từ mẹ viết: chú thỏ, nhà trẻ, phố cổ, quả nho, giỏ cá, lá tre. Mỗi từ đọc đúng, con vẽ 1 ngôi sao."
+          ],
+          "passWhen": "Đọc đúng cả 8 âm ghép; đọc đúng ít nhất 8/10 tiếng và ít nhất 5/6 từ.",
+          "watch": "Con lẫn ch với tr, hoặc th với kh → mẹ đặt hai thẻ cạnh nhau, đọc mẫu từng âm, con nhắc lại rồi chỉ thẻ theo lời mẹ đọc 4 lượt."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Ôn so sánh số và thứ tự các số",
+          "minutes": 8,
+          "content": "Kiểm tra vui: phép cộng trong 10",
           "steps": [
-            "Mẹ đưa 5 cặp số, con đặt thẻ dấu >, < hoặc = rồi đọc cả câu.",
-            "Con xếp 6 thẻ số bất kì từ bé đến lớn, rồi từ lớn đến bé.",
-            "Mẹ hỏi “số nào lớn hơn 7 mà bé hơn 9?”, “số nào bé hơn 1?”; con nhìn dãy số trả lời."
-          ]
+            "Mẹ viết 6 phép tính ra giấy: 2 + 3, 4 + 1, 6 + 2, 5 + 4, 0 + 7, 3 + 6. Con nói kết quả và xếp thẻ số vào sau dấu =.",
+            "Mẹ hỏi: “4 + 5 = 9, vậy 5 + 4 bằng mấy? Vì sao con biết ngay?”",
+            "Mẹ kể 2 bài toán “thêm” về xe: “Có 6 xe, thêm 3 xe chạy vào…”, “Có 2 xe, thêm 5 xe…”. Con nói phép tính và kết quả."
+          ],
+          "passWhen": "Tính đúng ít nhất 5/6 phép cộng và nêu đúng phép tính của cả 2 bài toán “thêm”."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Ôn nét móc hai đầu, cong hở phải, cong hở trái, cong kín",
+          "minutes": 12,
+          "content": "Kiểm tra vui: 8 chữ thường nhóm nét móc i, t, u, ư, n, m, v, r",
           "steps": [
-            "Mẹ đọc tên từng nét, con viết mỗi nét 2 lần.",
-            "Mẹ viết lẫn các nét, con chỉ và gọi đúng tên.",
-            "Con thử ghép một nét cong kín với một nét móc ngược thành hình giống chữ a; mẹ chỉ cho làm quen, chưa yêu cầu viết đẹp."
-          ]
+            "Khởi động 1 phút: con viết 3 nét móc ngược, 3 nét móc xuôi, 3 nét móc hai đầu ra giấy nháp.",
+            "Mẹ đọc tên từng chữ (i, t, u, ư, n, m, v, r), con viết bằng ngón tay trên bàn và nói chữ đó gồm những nét gì. Chữ nào con quên, mẹ viết mẫu lại.",
+            "Con viết vào vở ô li mỗi chữ 3 lần theo thứ tự i, t, u, ư, n, m, v, r. Mẹ nhắc độ cao: t cao 3 ô li, r hơn 2 ô li một chút, các chữ còn lại cao 2 ô li.",
+            "Con khoanh chữ đẹp nhất của mỗi loại. Chữ nào con còn viết kiểu in hoa, mẹ ghi vào ô Ghi chú để tuần sau khởi động lại."
+          ],
+          "passWhen": "Viết đúng nét, đúng độ cao ít nhất 6/8 chữ; không chữ nào viết thành chữ in hoa."
         }
       ],
       "materials": [
-        "Thẻ chữ đã học và 5 thẻ dấu thanh",
-        "Thẻ tiếng: bể, cỏ, cũ, dê, đá, đỗ, lá, lọ, mẹ, mũ",
-        "Thẻ số 0–10, thẻ dấu >, <, =",
-        "Xe ô tô đồ chơi",
+        "8 thẻ âm ghép ch, nh, th, kh, ph, qu, gi, tr",
+        "Thẻ số 0–10, thẻ dấu +, =, 10 nắp chai",
         "Vở ô li, bút chì",
-        "Hình dán hoặc ngôi sao mẹ vẽ để thưởng"
+        "5 xe đồ chơi",
+        "Giấy trắng, kéo, bút màu"
       ],
       "game": {
-        "name": "Đường đua ba trạm",
+        "name": "Biển số xe chữ nét móc",
         "theme": "o-to",
-        "minutes": 7,
-        "how": "Kiểm tra vui: mẹ đặt 3 trạm trên sàn. Trạm 1: con đọc 5 thẻ tiếng mẹ rút. Trạm 2: con đặt đúng dấu >, <, = cho 3 cặp số. Trạm 3: con viết nét móc hai đầu và 3 nét cong. Qua mỗi trạm con lái xe tiến lên và nhận một hình dán; đủ 3 hình dán là về đích."
+        "minutes": 5,
+        "how": "Mẹ cắt 6 mẩu giấy nhỏ làm biển số xe. Với mỗi biển, mẹ đọc 2 chữ trong nhóm i, t, u, ư, n, m, v, r và 1 phép cộng trong 10 (ví dụ: “n, t, 3 cộng 4”). Con viết 2 chữ thường lên biển, nói kết quả phép cộng cho mẹ ghi số vào, rồi đặt biển lên xe đồ chơi. Biển đúng chữ thường, đúng kết quả thì xe được xuất bến; sai thì xe quay lại “xưởng” để con sửa. Cho 5 xe xuất bến là thắng."
       },
       "reviewItems": [
         {
           "id": "t03b5-tv",
           "subject": "tieng-viet",
-          "text": "Đọc “bố mẹ đi bộ”, “dì có dù đỏ”; nói tên dấu thanh của 3 tiếng mẹ chỉ"
+          "text": "Mẹ xáo 8 thẻ ch, nh, th, kh, ph, qu, gi, tr cho con đọc âm; rồi con đọc 5 tiếng mẹ viết: chó, thỏ, phố, quả, tre."
         },
         {
           "id": "t03b5-toan",
           "subject": "toan",
-          "text": "Đặt đúng dấu >, <, = cho 3 cặp số; xếp 5 số từ bé đến lớn"
+          "text": "Con tính 5 phép cộng: 3 + 2, 6 + 2, 5 + 4, 0 + 7, 3 + 6 (với 3 + 6, giữ số lớn rồi đếm thêm)."
         },
         {
           "id": "t03b5-viet",
           "subject": "viet",
-          "text": "Viết mỗi nét 2 lần: móc hai đầu, cong hở phải, cong hở trái, cong kín"
+          "text": "Con viết lại mỗi chữ i, t, u, ư, n, m, v, r 2 lần vào vở ô li: chữ thường có nét móc, đúng độ cao."
         }
       ]
     }

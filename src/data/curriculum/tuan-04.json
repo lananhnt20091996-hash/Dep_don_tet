@@ -285,8 +285,7 @@
             "Con đọc: “Xe chở gỗ ra ga.”, “Bà cho bé quả lê.”. Sau mỗi câu mẹ hỏi 1 câu: “Xe chở gì?”, “Bà cho bé quả gì?”.",
             "Mẹ cắt rời câu “Bé đi xe ô tô.” thành 5 thẻ tiếng rồi xáo lên; con xếp lại thành câu và đọc."
           ],
-          "passWhen": "Đọc trơn đúng ít nhất 4/5 câu, mỗi câu sai không quá 1 tiếng, và trả lời đúng 2 câu hỏi của mẹ.",
-          "watch": "Con đọc xong mà không hiểu câu → mẹ cho con đọc lại lần hai liền mạch hơn rồi hỏi “ai?”, “làm gì?”."
+          "passWhen": "Đọc trơn đúng ít nhất 4/5 câu, mỗi câu sai không quá 1 tiếng, và trả lời đúng 2 câu hỏi của mẹ."
         },
         {
           "subject": "toan",
@@ -307,7 +306,7 @@
           "skipIf": "Mẹ đọc “e, ê”; con viết mỗi chữ 3 lần: cả 6 chữ cao 2 ô li, đầu chữ có vòng nhỏ không bị bít, không viết thành E in hoa.",
           "steps": [
             "Khởi động 1 phút: con viết 2 nét xiên phải, 2 nét cong hở phải. Mẹ viết mẫu chữ e thật to, nói “xiên lên, vòng lại, cong xuống”; con viết trên không 3 lần.",
-            "Chữ e: đặt bút cao 1 ô li (tính từ đường kẻ đậm), xiên lên phải tới 2 ô li, vòng sang trái rồi cong xuống chạm đường kẻ đậm, cong lên và dừng. Con tô 4 chữ e chấm mờ.",
+            "Chữ e: đặt bút ngay trên đường kẻ đậm một chút, xiên lên phải tới 2 ô li, vòng sang trái rồi cong xuống chạm đường kẻ đậm, cong lên và dừng bút. Con tô 4 chữ e chấm mờ.",
             "Chữ ê: viết e rồi thêm dấu mũ (hai nét xiên ngắn chụm đầu) ngay trên đầu chữ, không chạm vào chữ. Con tô 4 chữ ê chấm mờ.",
             "Con tự viết e, ê mỗi chữ 1 dòng ngắn (5 chữ), rồi viết 2 lần “xe”, “me”. Con khoanh tròn 1 chữ con thấy đẹp nhất."
           ],

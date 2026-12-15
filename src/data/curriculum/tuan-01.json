@@ -1,83 +1,96 @@
 {
   "week": 1,
-  "title": "Làm quen nguyên âm, số 1–5 và cây bút",
+  "title": "Rà nhanh chữ, số và ba nét móc",
   "focus": {
-    "tiengViet": "Nhận diện và đọc 7 nguyên âm a, o, ô, ơ, e, ê, i (chưa ghép vần)",
-    "toan": "Đếm và nhận biết số 1–5; nhiều hơn – ít hơn",
-    "viet": "Tư thế ngồi, cầm bút 3 ngón; tô, vẽ nét tự do; nét ngang, nét sổ thẳng"
+    "tiengViet": "Rà nhanh 29 chữ cái, đọc theo âm (a, bờ, cờ…) để tìm chữ con chưa chắc; bắt đầu đánh vần tiếng hai âm không dấu",
+    "toan": "Rà nhanh số 0–10: đếm, thứ tự, liền trước – liền sau, so sánh và dấu >, <, =",
+    "viet": "Tư thế ngồi, cách cầm bút, vở ô li; 4 nét thẳng và kỹ nhất là 3 nét móc: móc ngược, móc xuôi, móc hai đầu"
   },
   "sessions": [
     {
       "id": "t01b1",
       "week": 1,
       "session": 1,
-      "title": "Âm a · Đếm 1–3 · Tư thế ngồi và cầm bút",
-      "minutes": 35,
+      "title": "Rà 12 nguyên âm · Đếm, đọc, viết thử số 0–10 · Cầm bút, vở ô li, 4 nét thẳng",
+      "minutes": 36,
       "goals": [
-        "Nhận ra và đọc đúng âm a",
-        "Đếm và nhận biết số 1, 2, 3",
-        "Ngồi đúng tư thế, cầm bút bằng 3 ngón"
+        "Đọc đúng 12 nguyên âm; mẹ biết chữ nào con chưa chắc",
+        "Đếm xuôi, đếm ngược 0–10, đọc đúng số bất kỳ; mẹ biết số nào con viết ngược",
+        "Ngồi đúng, cầm bút đúng, viết được 4 nét thẳng cao 2 ô li"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Âm a",
+          "minutes": 9,
+          "content": "Rà nhanh 12 nguyên âm: a, ă, â, o, ô, ơ, e, ê, i, u, ư, y",
+          "skipIf": "Mẹ xáo 12 thẻ nguyên âm (chữ thường), con đọc đúng cả 12 thẻ, mỗi thẻ dưới 3 giây.",
           "steps": [
-            "Mẹ giơ thẻ chữ a, đọc mẫu “a” 3 lần (miệng mở to), con nhìn miệng mẹ và đọc theo.",
-            "Con dùng ngón tay tô theo chữ a in to trên thẻ, vừa tô vừa đọc “a”.",
-            "Mẹ nói chậm từng tiếng “ba”, “cá”, “xe”, “lá”; con chỉ nghe, tiếng nào có âm a thì vỗ tay.",
-            "Mẹ xáo thẻ a lẫn với 4 thẻ chữ khác, con tìm nhanh thẻ a và đọc to."
-          ]
+            "Mẹ lật từng thẻ, con đọc to: a, ă (á), â (ớ), o, ô, ơ, e, ê, i, u, ư, y (i dài). Thẻ đọc đúng xếp bên phải; thẻ sai hoặc ngập ngừng xếp bên trái.",
+            "Với chồng thẻ bên trái: mẹ đọc mẫu, con nhắc lại 2 lần rồi chỉ ra chỗ khác nhau trong từng nhóm a – ă – â, o – ô – ơ, e – ê, u – ư (cái mũ, cái râu, dấu á).",
+            "Mẹ đọc một âm bất kỳ, con chỉ nhanh vào thẻ. Chơi 6 lượt, ưu tiên các thẻ con vừa sai.",
+            "Mẹ ghi các chữ con chưa chắc vào ô Ghi chú của buổi để mấy hôm sau hỏi lại. Không dạy lại những chữ con đã đọc đúng."
+          ],
+          "passWhen": "Mẹ xáo lại, con đọc đúng ít nhất 11/12 thẻ, không cần mẹ nhắc.",
+          "watch": "Con lẫn ă với â, ô với ơ → mẹ chỉ vào dấu: “mũ nhọn là â (ớ), ô, ê; râu là ơ, ư; dấu cong ngửa là ă (á)”."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Đếm 1–3, nhận biết số 1, 2, 3",
+          "minutes": 9,
+          "content": "Rà đếm xuôi, đếm ngược, đọc số và viết thử số 0–10",
+          "skipIf": "Con đếm xuôi 0 đến 10, đếm ngược 10 về 0 không vấp, đọc đúng 5 thẻ số mẹ rút bất kỳ và viết thử 0–10 không số nào bị ngược.",
           "steps": [
-            "Mẹ xếp lần lượt 1, 2, 3 xe ô tô đồ chơi, con chạm tay vào từng xe và đếm to.",
-            "Mẹ giơ thẻ số 1, 2, 3 và đọc mẫu, con đọc theo rồi đặt thẻ số cạnh nhóm xe có số lượng đúng.",
-            "Mẹ nói “lấy cho mẹ 2 xe”, “lấy 3 xe”; con lấy đúng số lượng và đếm lại."
-          ]
+            "Con đếm to từ 0 đến 10, rồi đếm ngược từ 10 về 0 như đếm lùi cho xe đua xuất phát.",
+            "Mẹ bốc một nắm nắp chai (lần lượt 4, 7, 9 cái), con chạm tay đếm từng cái rồi chọn thẻ số đúng đặt bên cạnh.",
+            "Mẹ xáo thẻ số 0–10, rút từng thẻ cho con đọc. Thẻ nào con đọc chậm thì để riêng, hỏi lại cuối phần.",
+            "Con viết thử các số từ 0 đến 10 ra giấy trắng. Mẹ không sửa, chỉ ghi số nào con viết ngược vào ô Ghi chú (đến tuần 8 mới tập viết chữ số)."
+          ],
+          "passWhen": "Đếm xuôi, đếm ngược không sót số; đếm đúng cả 3 nắm nắp chai; đọc đúng ít nhất 10/11 thẻ số.",
+          "watch": "Con đếm miệng nhanh hơn tay nên thừa hoặc thiếu → cho con đẩy từng nắp sang một bên, đẩy cái nào đếm cái đó."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Tư thế ngồi, cầm bút 3 ngón",
+          "minutes": 13,
+          "content": "Tư thế ngồi, cách cầm bút, vở ô li và 4 nét thẳng: ngang, sổ thẳng, xiên trái, xiên phải",
+          "skipIf": "Con ngồi và cầm bút đúng, tự viết mỗi nét ngang, sổ thẳng, xiên trái, xiên phải 3 lần: nét thẳng, cao (hoặc dài) đúng 2 ô li.",
           "steps": [
-            "Mẹ ngồi mẫu: lưng thẳng, hai chân đặt xuống sàn, ngực không tì vào bàn, mắt cách giấy khoảng 25–30 cm; con làm theo.",
-            "Mẹ chỉ cách cầm bút bằng 3 ngón: ngón cái và ngón trỏ giữ thân bút, ngón giữa đỡ bên dưới.",
-            "Con cầm bút đúng cách, vẽ vài đường tùy thích trên giấy trắng; mẹ sửa tay nhẹ nhàng và khen ngay khi con cầm đúng."
-          ]
+            "Mẹ sửa tư thế: lưng thẳng, ngực không tì bàn, mắt cách vở khoảng 25 cm, tay trái giữ vở. Cầm bút bằng 3 ngón (cái, trỏ, giữa), cách đầu ngòi khoảng 2,5 cm.",
+            "Mở vở ô li: con chỉ ô li nhỏ, dòng kẻ ngang và đường kẻ đậm – “mặt đường” cho nét chữ đỗ lên. Con tô màu 2 ô li chồng nhau, tính từ đường kẻ đậm, để thấy “cao 2 ô li”.",
+            "Mẹ viết mẫu: nét ngang kéo từ trái sang phải, dài 2 ô li; nét sổ thẳng, nét xiên trái (chéo xuống bên phải), nét xiên phải (chéo xuống bên trái) kéo từ trên xuống, cao 2 ô li.",
+            "Với mỗi nét: con viết bằng ngón tay trên bàn 3 lần, tô 3 nét chấm mờ mẹ viết sẵn, rồi tự viết nửa dòng (5–6 nét) vào vở, nét nào cũng dừng bút đúng đường kẻ đậm."
+          ],
+          "passWhen": "Cầm bút đúng suốt phần viết; mỗi nét trong 4 nét có ít nhất 4 lần viết thẳng, cao đúng 2 ô li.",
+          "watch": "Con cầm bút sát đầu ngòi, tì mạnh làm hằn giấy → mẹ quấn một vòng băng dính màu cách ngòi 2,5 cm làm “chỗ đỗ ngón tay”, nhắc con viết nhẹ tay."
         }
       ],
       "materials": [
-        "Thẻ chữ a và 4 thẻ chữ khác",
-        "Thẻ số 1, 2, 3",
-        "3 xe ô tô đồ chơi",
-        "Bút chì, giấy trắng"
+        "12 thẻ nguyên âm chữ thường (mẹ tự cắt)",
+        "Thẻ số 0–10",
+        "10 nắp chai",
+        "Vở ô li, bút chì, bút màu",
+        "Giấy trắng khổ to",
+        "Xe đồ chơi"
       ],
       "game": {
-        "name": "Bãi đỗ xe số",
+        "name": "Bốn làn đường nét thẳng",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Mẹ vẽ 3 ô đỗ xe đánh số 1, 2, 3. Mẹ hô số, con lái xe vào đúng ô và đọc to số đó. Mỗi lần đỗ đúng, con được bấm còi bằng âm vừa học: “a a a”."
+        "how": "Mẹ kẻ thật to trên giấy 4 nét: ngang, sổ thẳng, xiên trái, xiên phải làm 4 làn đường, chấm một chấm đỏ ở điểm đặt bút. Con lái xe đồ chơi chạy từ chấm đỏ theo đúng chiều viết của từng nét, vừa chạy vừa gọi tên nét. Chạy đúng chiều mỗi làn được 1 điểm, đủ 4 điểm thì xe về đích. Sau đó đổi vai: mẹ lái, thỉnh thoảng cố ý đi ngược chiều cho con “thổi còi” bắt lỗi."
       },
       "reviewItems": [
         {
           "id": "t01b1-tv",
           "subject": "tieng-viet",
-          "text": "Đọc âm a trên thẻ; nghe mẹ nói 4 tiếng, vỗ tay khi tiếng có âm a"
+          "text": "Mẹ xáo 12 thẻ nguyên âm (a, ă, â, o, ô, ơ, e, ê, i, u, ư, y), con đọc nhanh từng thẻ; thẻ nào sai thì đọc lại 3 lần cùng mẹ."
         },
         {
           "id": "t01b1-toan",
           "subject": "toan",
-          "text": "Đếm 1–3 bằng xe đồ chơi; chỉ đúng thẻ số 1, 2, 3"
+          "text": "Con đếm xuôi từ 0 đến 10, đếm ngược từ 10 về 0, rồi đọc 5 thẻ số mẹ rút bất kỳ."
         },
         {
           "id": "t01b1-viet",
           "subject": "viet",
-          "text": "Ngồi thẳng lưng, cầm bút bằng 3 ngón rồi vẽ vài đường tùy thích"
+          "text": "Con ngồi đúng tư thế, cầm bút đúng rồi viết mỗi nét ngang, sổ thẳng, xiên trái, xiên phải 3 lần vào vở ô li, cao 2 ô li."
         }
       ]
     },
@@ -85,74 +98,82 @@
       "id": "t01b2",
       "week": 1,
       "session": 2,
-      "title": "Âm o, ô · Số 4, 5 · Vẽ nét tự do",
+      "title": "Rà phụ âm b–m · Số liền trước, liền sau · Nét móc ngược",
       "minutes": 36,
       "goals": [
-        "Nhận ra và đọc đúng âm o, ô; phân biệt o với ô",
-        "Đếm và nhận biết số 4, 5",
-        "Cầm bút đúng, vẽ được các đường tự do liền nét"
+        "Đọc đúng theo âm 9 phụ âm b, c, d, đ, g, h, k, l, m",
+        "Nói được số liền trước, liền sau; xếp thứ tự và tìm số còn thiếu trong 0–10",
+        "Viết được nét móc ngược cao 2 ô li, đúng chiều, đáy móc tròn"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Âm o, ô",
+          "minutes": 10,
+          "content": "Rà nhanh 9 phụ âm: b, c, d, đ, g, h, k, l, m – đọc theo âm",
+          "skipIf": "Mẹ xáo 9 thẻ b, c, d, đ, g, h, k, l, m; con đọc đúng âm cả 9 thẻ (bờ, cờ, dờ, đờ, gờ, hờ, ca, lờ, mờ), mỗi thẻ dưới 3 giây.",
           "steps": [
-            "Mẹ giơ thẻ o, đọc mẫu “o” (miệng tròn), nói thêm chữ o tròn như bánh xe; con đọc theo.",
-            "Mẹ giơ thẻ ô, đọc mẫu “ô”, chỉ cho con thấy ô là o đội thêm mũ; con đọc theo.",
-            "Mẹ nói chậm “ô tô”, “cô”, “bò”, “cỏ”; con chỉ nghe rồi giơ thẻ o hoặc thẻ ô.",
-            "Mẹ xáo 3 thẻ a, o, ô, đọc âm nào con chỉ nhanh thẻ đó."
-          ]
+            "Mẹ lật từng thẻ, con đọc theo âm: b “bờ”, c “cờ”, d “dờ”, đ “đờ”, g “gờ”, h “hờ”, k “ca”, l “lờ”, m “mờ”. Thẻ sai hoặc chậm xếp riêng.",
+            "Với thẻ xếp riêng: mẹ đọc mẫu, con nhìn miệng mẹ rồi nhắc lại 2 lần. Đặt d cạnh đ, con chỉ ra nét ngang nhỏ của đ.",
+            "Mẹ đọc âm, con đập tay vào đúng thẻ trên bàn, mỗi thẻ một lượt. Mẹ ghi chữ con chưa chắc vào ô Ghi chú."
+          ],
+          "passWhen": "Đọc đúng âm ít nhất 8/9 thẻ, không cần mẹ nhắc.",
+          "watch": "Con đọc tên chữ “bê, xê” → mẹ nói lại theo âm “bờ, cờ” cho con nhắc theo, không chê."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Số 4, 5; đếm 1–5",
+          "minutes": 8,
+          "content": "Số liền trước, liền sau; xếp thứ tự; tìm số còn thiếu (0–10)",
+          "skipIf": "Mẹ hỏi 4 câu: liền sau của 6, liền trước của 9, liền trước của 1, số còn thiếu trong dãy 4, 5, …, 7 – con trả lời đúng cả 4, mỗi câu dưới 5 giây.",
           "steps": [
-            "Con đếm lại 3 xe, mẹ thêm 1 xe rồi cùng đếm đến 4; mẹ giới thiệu thẻ số 4.",
-            "Mẹ thêm 1 xe nữa, cùng đếm đến 5; mẹ giới thiệu thẻ số 5 và cho con xòe 5 ngón tay.",
-            "Mẹ giơ thẻ số bất kì từ 1 đến 5, con lấy đúng số nắp chai tương ứng."
-          ]
+            "Con xếp 11 thẻ số từ 0 đến 10 thành một hàng như dãy ô đỗ xe. Mẹ chỉ một số, con đọc số đứng ngay trước và ngay sau nó.",
+            "Mẹ nói bằng xe: “Xe số 5 đỗ giữa, xe liền trước là 4, xe liền sau là 6.” Hỏi 5 lượt với các số 3, 7, 1, 9, 6.",
+            "Con nhắm mắt, mẹ rút đi 2 thẻ rồi dồn hàng lại. Con mở mắt tìm số còn thiếu và đặt thẻ về đúng chỗ. Chơi 3 lượt."
+          ],
+          "passWhen": "Nói đúng số liền trước và liền sau của ít nhất 4/5 số mẹ hỏi; tìm đúng thẻ thiếu cả 3 lượt.",
+          "watch": "Con lẫn “liền trước” với “liền sau” → cho con đặt ngón tay lên dãy thẻ: lùi 1 ô là liền trước, tiến 1 ô là liền sau."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Tô, vẽ nét tự do",
+          "minutes": 13,
+          "content": "Nét móc ngược (đầu móc ở phía dưới, giống lưỡi câu)",
+          "skipIf": "Con tự viết 3 nét móc ngược vào vở: kéo từ trên xuống, cao 2 ô li, đáy móc tròn chạm đường kẻ đậm, đuôi hất lên tới 1 ô li.",
           "steps": [
-            "Mẹ nhắc lại tư thế ngồi và cách cầm bút 3 ngón trước khi vẽ.",
-            "Mẹ vẽ 2 chấm ở hai đầu tờ giấy làm nhà và bến xe, con vẽ một đường lượn sóng nối hai chấm mà không nhấc bút.",
-            "Con vẽ thêm một đường gấp khúc và một đường xoáy trôn ốc; mẹ khen nét liền, không cần đẹp."
-          ]
+            "Mẹ viết mẫu thật to và nói: “Đặt bút ở dòng kẻ cao 2 ô li, kéo thẳng xuống, gần tới đường kẻ đậm thì lượn tròn sang phải, chạm đường kẻ đậm rồi hất lên, dừng bút ở 1 ô li.”",
+            "Con viết nét móc ngược trên không 3 lần, trên mặt bàn bằng ngón tay 3 lần, miệng đọc: “xuống thẳng – lượn tròn – hất lên”.",
+            "Con tô 1 dòng nét chấm mờ mẹ viết sẵn (6 nét) bằng bút chì, tô chậm, đúng chiều từ trên xuống.",
+            "Con tự viết 1 dòng (6–8 nét) vào vở ô li, mẹ chấm sẵn điểm đặt bút cho 3 nét đầu. Viết xong con khoanh nét con thấy đẹp nhất."
+          ],
+          "passWhen": "Tự viết 1 dòng, có ít nhất 5 nét đúng chiều, cao 2 ô li, đáy móc tròn chạm đường kẻ đậm.",
+          "watch": "Con viết ngược chiều (từ đuôi móc đi lên) hoặc đáy móc nhọn như chữ V → mẹ cầm tay con viết chậm 2 nét, nhắc “xuống trước, lượn tròn sau”."
         }
       ],
       "materials": [
-        "Thẻ chữ a, o, ô",
-        "Thẻ số 1–5",
-        "5 xe ô tô đồ chơi",
-        "5 nắp chai",
-        "Bút chì, bút màu, giấy trắng"
+        "9 thẻ phụ âm b, c, d, đ, g, h, k, l, m",
+        "Thẻ số 0–10",
+        "Vở ô li, bút chì",
+        "Giấy vẽ, bút màu"
       ],
       "game": {
-        "name": "Bánh xe tròn chữ o",
+        "name": "Câu cá bằng nét móc ngược",
         "theme": "ve",
-        "minutes": 6,
-        "how": "Mẹ vẽ sẵn 5 chiếc xe chưa có bánh. Con vẽ bánh xe hình chữ o cho từng xe, vừa vẽ vừa đọc “o”. Xe nào mẹ vẽ thêm mũ trên bánh thì con đọc “ô”. Vẽ xong, con đếm xem có mấy chiếc xe rồi tô màu xe con thích."
+        "minutes": 5,
+        "how": "Mẹ vẽ một vạch mặt nước ở giữa trang giấy và 6 con cá nhỏ phía dưới. Con vẽ từ mặt nước xuống mỗi con cá một nét móc ngược thật to làm lưỡi câu (kéo thẳng xuống, lượn tròn, hất lên). Lưỡi câu đúng chiều, đáy tròn thì câu được cá và con tô màu con cá đó; lưỡi câu nhọn thì cá “tuột mất”, con vẽ lại bên cạnh. Câu được 5 con là thắng."
       },
       "reviewItems": [
         {
           "id": "t01b2-tv",
           "subject": "tieng-viet",
-          "text": "Đọc thẻ o, ô; nói được ô khác o ở chỗ có mũ"
+          "text": "Mẹ xáo 9 thẻ b, c, d, đ, g, h, k, l, m; con đọc theo âm (bờ, cờ, dờ, đờ, gờ, hờ, ca, lờ, mờ), thẻ nào sai thì đọc lại 3 lần."
         },
         {
           "id": "t01b2-toan",
           "subject": "toan",
-          "text": "Đếm 1–5 bằng nắp chai; chỉ đúng thẻ số 4 và 5"
+          "text": "Mẹ hỏi nhanh 5 câu “liền trước của…”, “liền sau của…” với các số trong 0–10; con được nhìn dãy thẻ số nếu cần."
         },
         {
           "id": "t01b2-viet",
           "subject": "viet",
-          "text": "Cầm bút đúng, vẽ một đường lượn sóng liền nét từ đầu này sang đầu kia tờ giấy"
+          "text": "Con viết 1 dòng ngắn (5 nét) nét móc ngược cao 2 ô li: kéo thẳng xuống, lượn tròn chạm đường kẻ đậm, hất lên tới 1 ô li."
         }
       ]
     },
@@ -160,73 +181,83 @@
       "id": "t01b3",
       "week": 1,
       "session": 3,
-      "title": "Âm ơ, e · Đếm xuôi, đếm ngược 1–5 · Nét ngang",
-      "minutes": 35,
+      "title": "Rà phụ âm n–x, cặp chữ dễ nhầm · Nhiều hơn, ít hơn, bằng nhau · Nét móc xuôi",
+      "minutes": 36,
       "goals": [
-        "Nhận ra và đọc đúng âm ơ, e; phân biệt o, ô, ơ",
-        "Đếm xuôi, đếm ngược trong phạm vi 5",
-        "Viết được nét ngang từ trái sang phải"
+        "Đọc đúng theo âm 8 phụ âm n, p, q, r, s, t, v, x; không nhầm b–d, p–q, s–x, l–n",
+        "So sánh hai nhóm đồ vật và hai số: nhiều hơn, ít hơn, bằng nhau; lớn hơn, bé hơn",
+        "Viết được nét móc xuôi cao 2 ô li, đầu móc tròn, dừng đúng đường kẻ đậm"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Âm ơ, e",
+          "minutes": 10,
+          "content": "Rà nhanh 8 phụ âm: n, p, q, r, s, t, v, x; phân biệt các cặp b–d, p–q, s–x, l–n",
+          "skipIf": "Mẹ xáo 11 thẻ n, p, q, r, s, t, v, x, b, d, l; con đọc đúng âm cả 11 thẻ, mỗi thẻ dưới 3 giây, không nhầm b với d, p với q.",
           "steps": [
-            "Mẹ giơ thẻ ơ, đọc mẫu “ơ”, chỉ cho con thấy ơ là o có thêm râu; con đọc theo.",
-            "Mẹ giơ thẻ e, đọc mẫu “e” (miệng bẹt sang hai bên); con đọc theo.",
-            "Mẹ đặt 3 thẻ o, ô, ơ cạnh nhau, con chỉ và nói: o không có gì, ô có mũ, ơ có râu.",
-            "Mẹ nói chậm “xe”, “mẹ”, “bơ”, “nơ”; con chỉ nghe rồi giơ thẻ e hoặc thẻ ơ."
-          ]
+            "Mẹ lật từng thẻ, con đọc theo âm: n “nờ”, p “pờ”, q “cu”, r “rờ”, s “sờ”, t “tờ”, v “vờ”, x “xờ”. Thẻ sai hoặc chậm xếp riêng.",
+            "Đặt cạnh nhau từng cặp b–d, p–q. Con tô màu “cái bụng” của chữ và nói: b, p bụng ở bên phải nét thẳng; d, q bụng ở bên trái nét thẳng.",
+            "Cặp s–x, l–n: mẹ đọc chậm “sờ” (cong lưỡi) – “xờ” (lưỡi thẳng), “lờ” – “nờ” (bóp nhẹ mũi thì “nờ” bị nghẹt). Con nhắc lại, rồi mẹ đọc cho con chỉ thẻ, 8 lượt.",
+            "Mẹ ghi các chữ, các cặp con còn nhầm vào ô Ghi chú."
+          ],
+          "passWhen": "Đọc đúng âm ít nhất 7/8 thẻ n, p, q, r, s, t, v, x; chỉ đúng thẻ ít nhất 7/8 lượt ở các cặp dễ nhầm.",
+          "watch": "Con nhầm b với d, p với q → không bắt đọc đi đọc lại; cho con tô màu bụng chữ rồi tự nói “bụng bên phải là bờ, bụng bên trái là dờ”."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Đếm xuôi, đếm ngược 1–5",
+          "minutes": 8,
+          "content": "Nhiều hơn, ít hơn, bằng nhau; số lớn hơn, số bé hơn",
+          "skipIf": "Mẹ bày 2 nhóm nắp chai (6 và 8), con nói đúng nhóm nào nhiều hơn, nhóm nào ít hơn; rồi nói đúng số lớn hơn trong cả 3 cặp: 5 và 9, 7 và 4, 3 và 2.",
           "steps": [
-            "Con xếp 5 thẻ số theo thứ tự 1, 2, 3, 4, 5 rồi chỉ từng thẻ đếm xuôi.",
-            "Mẹ con cùng đếm ngược “5, 4, 3, 2, 1 – xuất phát!” rồi đẩy một xe chạy đi; làm 3 lần.",
-            "Mẹ úp 1 thẻ số trong dãy, con đoán số bị giấu."
-          ]
+            "Mẹ xếp 5 xe đồ chơi và 3 nắp chai thành 2 hàng, mỗi xe đối diện một nắp. Con nối từng đôi bằng ngón tay rồi nói: “Xe nhiều hơn nắp, nắp ít hơn xe.”",
+            "Làm tiếp với 4 và 4 (bằng nhau), 6 và 7. Mỗi lần con nói đủ câu có chữ “nhiều hơn”, “ít hơn” hoặc “bằng nhau”.",
+            "Chuyển sang số: mẹ giơ 2 thẻ số (8 và 5, 2 và 6, 9 và 10, 7 và 7), con nói “8 lớn hơn 5, 5 bé hơn 8”. Chưa chắc thì xếp nắp chai để kiểm tra."
+          ],
+          "passWhen": "So sánh đúng ít nhất 3/4 cặp thẻ số và nói được cả hai chiều “… lớn hơn …”, “… bé hơn …”."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Nét ngang",
+          "minutes": 13,
+          "content": "Nét móc xuôi (đầu móc ở phía trên, giống cây gậy ba toong)",
+          "skipIf": "Con tự viết 3 nét móc xuôi vào vở: đầu móc tròn chạm dòng kẻ cao 2 ô li, thân kéo thẳng xuống, dừng bút đúng đường kẻ đậm.",
           "steps": [
-            "Mẹ viết mẫu nét ngang trên vở ô li: đặt bút, kéo thẳng từ trái sang phải dài 2 ô, vừa viết vừa nói “nét ngang”.",
-            "Con dùng ngón tay vẽ nét ngang trên mặt bàn 3 lần rồi tô theo 5 nét chấm mờ mẹ vẽ sẵn.",
-            "Con tự viết 1 dòng ngắn nét ngang; mẹ nhắc ngồi thẳng, cầm bút 3 ngón."
-          ]
+            "Mẹ viết mẫu to và nói: “Đặt bút ở giữa ô li thứ hai (tính từ đường kẻ đậm lên), lượn tròn lên chạm dòng kẻ cao 2 ô li, rồi kéo thẳng xuống, dừng bút ở đường kẻ đậm.”",
+            "Con viết trên không 3 lần, trên bàn bằng ngón tay 3 lần, miệng đọc: “lượn lên – kéo thẳng xuống – dừng”. Mẹ đặt nét móc ngược hôm trước bên cạnh để con thấy hai nét lộn ngược nhau.",
+            "Con tô 1 dòng nét chấm mờ mẹ viết sẵn (6 nét), tô chậm, bắt đầu từ đầu móc phía trên.",
+            "Con tự viết 1 dòng (6–8 nét) vào vở ô li, mẹ chấm sẵn điểm đặt bút cho 3 nét đầu. Viết xong con khoanh nét con thấy đẹp nhất."
+          ],
+          "passWhen": "Tự viết 1 dòng, có ít nhất 5 nét đầu móc tròn, thân thẳng, cao 2 ô li, dừng đúng đường kẻ đậm.",
+          "watch": "Con viết từ dưới lên, hoặc đầu móc nhọn, quá rộng → mẹ chấm điểm đặt bút, nhắc “đầu móc tròn và hẹp như đầu cây gậy”, cho con tô lại 2 nét chấm mờ."
         }
       ],
       "materials": [
-        "Thẻ chữ o, ô, ơ, e",
-        "Thẻ số 1–5",
-        "5 xe ô tô đồ chơi",
-        "Vở ô li, bút chì"
+        "Thẻ chữ n, p, q, r, s, t, v, x và b, d, l",
+        "Thẻ số 0–10, 10 nắp chai",
+        "5 xe đồ chơi",
+        "Vở ô li, bút chì, bút màu",
+        "Giấy trắng khổ to"
       ],
       "game": {
-        "name": "Trạm thu phí chữ cái",
+        "name": "Bãi đỗ xe của b, d, p, q",
         "theme": "o-to",
         "minutes": 5,
-        "how": "Mẹ xếp 4 thẻ o, ô, ơ, e thành hàng làm 4 trạm thu phí. Con lái xe đến từng trạm, đọc đúng âm trên thẻ thì được đi qua; đọc sai thì lùi xe về trạm trước. Về đích, mẹ con cùng đếm ngược 5, 4, 3, 2, 1 để xe xuất phát lượt mới."
+        "how": "Mẹ vẽ trên giấy khổ to 8 ô đỗ xe, mỗi ô viết một chữ thường: b, d, p, q, s, x, l, n. Mẹ hô một âm (“bờ”, “dờ”, “pờ”, “cu”, “sờ”, “xờ”, “lờ”, “nờ”), con lái xe đồ chơi vào đúng ô và đọc lại âm đó. Đỗ đúng được 1 điểm; đỗ nhầm thì xe lùi ra, mẹ chỉ lại “cái bụng” của chữ. Được 8 điểm sau 10 lượt thì đổi vai: con hô, mẹ lái."
       },
       "reviewItems": [
         {
           "id": "t01b3-tv",
           "subject": "tieng-viet",
-          "text": "Đọc 4 thẻ o, ô, ơ, e khi mẹ xáo trộn"
+          "text": "Mẹ xáo 8 thẻ n, p, q, r, s, t, v, x cho con đọc theo âm; rồi đặt b cạnh d, p cạnh q, mẹ đọc âm cho con chỉ đúng thẻ 6 lượt."
         },
         {
           "id": "t01b3-toan",
           "subject": "toan",
-          "text": "Đếm xuôi 1–5 rồi đếm ngược 5–1"
+          "text": "Mẹ giơ 4 cặp thẻ số trong 0–10, con nói số nào lớn hơn, số nào bé hơn; cặp nào chưa chắc thì xếp nắp chai để so."
         },
         {
           "id": "t01b3-viet",
           "subject": "viet",
-          "text": "Viết 5 nét ngang từ trái sang phải trên vở ô li"
+          "text": "Con viết 1 dòng ngắn (5 nét) nét móc xuôi cao 2 ô li: lượn tròn ở trên, kéo thẳng xuống, dừng bút ở đường kẻ đậm."
         }
       ]
     },
@@ -234,74 +265,84 @@
       "id": "t01b4",
       "week": 1,
       "session": 4,
-      "title": "Âm ê, i · Nhiều hơn, ít hơn · Nét sổ thẳng",
+      "title": "Đánh vần tiếng hai âm · Dấu >, <, = · Nét móc hai đầu",
       "minutes": 36,
       "goals": [
-        "Nhận ra và đọc đúng âm ê, i; phân biệt e với ê",
-        "So sánh hai nhóm đồ vật: nhiều hơn, ít hơn",
-        "Viết được nét sổ thẳng từ trên xuống dưới"
+        "Đánh vần rồi đọc trơn được tiếng hai âm không dấu: ba, bo, cô, đi, xe, me, na, ô tô",
+        "Dùng đúng dấu >, <, = để so sánh hai số trong 0–10",
+        "Viết được nét móc hai đầu cao 2 ô li, liền một nét"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Âm ê, i",
+          "minutes": 10,
+          "content": "Đánh vần tiếng hai âm không dấu: ba, bo, cô, đi, xe, me, na, ô tô",
+          "skipIf": "Mẹ viết ba, bo, cô, đi, xe, me, na, ô tô ra giấy, chỉ không theo thứ tự; con đọc trơn đúng cả 8, không cần đánh vần thành tiếng.",
           "steps": [
-            "Mẹ giơ thẻ ê, đọc mẫu “ê”, chỉ cho con thấy ê là e đội thêm mũ; con đọc theo.",
-            "Mẹ giơ thẻ i, đọc mẫu “i”, nói thêm chữ i là một nét thẳng ngắn có chấm trên đầu; con đọc theo.",
-            "Mẹ nói chậm “bê”, “bi”, “xe”, “đi”; con chỉ nghe rồi giơ đúng thẻ e, ê hoặc i.",
-            "Con xếp cả 7 thẻ a, o, ô, ơ, e, ê, i thành hàng và đọc lần lượt."
-          ]
+            "Mẹ đặt thẻ b cạnh thẻ a, đẩy hai “toa xe” chạm vào nhau và đánh vần mẫu: “bờ – a – ba”. Con làm lại: tự đẩy thẻ, đánh vần rồi đọc trơn “ba”.",
+            "Con ghép thẻ và đánh vần lần lượt: bo, cô, đi, xe, me, na (“cờ – ô – cô”, “xờ – e – xe”…). Mỗi tiếng đánh vần 1 lần rồi đọc trơn 1 lần.",
+            "Mẹ viết “ô tô”: tiếng “ô” chỉ có một âm, tiếng “tô” đánh vần “tờ – ô – tô”. Con đọc trơn cả từ “ô tô” rồi vẽ nhanh một chiếc xe bên cạnh.",
+            "Mẹ viết 8 tiếng, từ vừa học lên 8 mẩu giấy, xáo lên cho con rút và đọc trơn. Tiếng nào con còn phải đánh vần lâu thì ghi vào ô Ghi chú."
+          ],
+          "passWhen": "Tự đánh vần và đọc trơn đúng ít nhất 6/8 mẩu giấy: ba, bo, cô, đi, xe, me, na, ô tô.",
+          "watch": "Con đọc rời “bờ… a” mà không gộp được → mẹ kéo dài “bờờ – a” rồi nói nhanh dần cho hai âm dính vào nhau thành “ba”, con làm theo."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Nhiều hơn, ít hơn",
+          "minutes": 8,
+          "content": "Dấu >, <, = (so sánh hai số trong 0–10)",
+          "skipIf": "Mẹ viết 4 dòng có chỗ trống: 7 … 4, 3 … 8, 6 … 6, 9 … 10; con đặt đúng thẻ dấu >, <, = vào cả 4 chỗ và đọc đúng từng dòng.",
           "steps": [
-            "Mẹ xếp 3 xe và 5 nắp chai thành hai hàng, con ghép mỗi xe với một nắp chai.",
-            "Mẹ hỏi hàng nào còn thừa rồi nói mẫu “nắp chai nhiều hơn xe, xe ít hơn nắp chai”; con nhắc lại.",
-            "Mẹ đổi số lượng 2 lần (4 xe và 2 nắp chai, 1 xe và 3 nắp chai), con tự ghép đôi và nói bên nào nhiều hơn, bên nào ít hơn."
-          ]
+            "Mẹ cắt 3 thẻ dấu >, <, =. Mẹ nói: dấu > và < giống cái gầu xe xúc há miệng, miệng gầu luôn há về phía số LỚN hơn; hai số bằng nhau thì dùng dấu =.",
+            "Mẹ xếp 5 nắp chai bên trái, 2 nắp bên phải, đặt thẻ số 5 và 2. Con đặt thẻ dấu vào giữa rồi đọc “5 lớn hơn 2”. Làm tiếp: 3 và 6 (“3 bé hơn 6”), 4 và 4 (“4 bằng 4”).",
+            "Mẹ viết ra giấy: 8 … 5, 2 … 9, 7 … 7, 6 … 10, 1 … 0. Con đặt thẻ dấu vào chỗ trống và đọc to từng dòng."
+          ],
+          "passWhen": "Đặt đúng dấu và đọc đúng ít nhất 4/5 dòng so sánh mẹ viết.",
+          "watch": "Con lẫn > với < → chưa cần thuộc tên dấu; mẹ chỉ hỏi “số nào lớn hơn?” rồi cho con xoay miệng gầu há về phía số đó."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Nét sổ thẳng",
+          "minutes": 13,
+          "content": "Nét móc hai đầu (móc cả ở trên và ở dưới)",
+          "skipIf": "Con tự viết 3 nét móc hai đầu vào vở, mỗi nét viết liền không nhấc bút: móc trên chạm dòng kẻ cao 2 ô li, móc dưới chạm đường kẻ đậm.",
           "steps": [
-            "Mẹ viết mẫu nét sổ thẳng: đặt bút ở trên, kéo thẳng xuống dưới cao 2 ô li, vừa viết vừa nói “nét sổ thẳng”.",
-            "Con tô theo 5 nét chấm mờ rồi tự viết 1 dòng ngắn nét sổ thẳng.",
-            "Con viết xen kẽ một nét ngang, một nét sổ thẳng và đọc tên từng nét."
-          ]
+            "Khởi động 1 phút: con viết 3 nét móc xuôi, 3 nét móc ngược ra giấy nháp. Mẹ nói: “Hôm nay hai nét này nối lại thành một nét liền.”",
+            "Mẹ viết mẫu to: “Đặt bút ở giữa ô li thứ hai, lượn lên chạm dòng kẻ cao 2 ô li, kéo thẳng xuống, gần đường kẻ đậm thì lượn tròn sang phải rồi hất lên, dừng bút ở 1 ô li.”",
+            "Con viết trên không và trên bàn 3 lần, đọc “lượn lên – xuống thẳng – lượn tròn – hất lên”; rồi tô 1 dòng nét chấm mờ (5 nét), không nhấc bút giữa chừng.",
+            "Con tự viết 1 dòng (5–6 nét) vào vở ô li rồi khoanh nét đẹp nhất. Mẹ so với nét mẫu: hai đầu móc có tròn, thân có thẳng không."
+          ],
+          "passWhen": "Tự viết 1 dòng, có ít nhất 4 nét viết liền, cao 2 ô li, hai đầu móc tròn, chạm đúng hai dòng kẻ.",
+          "watch": "Con nhấc bút giữa chừng thành hai nét rời, hoặc thân nét bị nghiêng → cho con tô lại nét chấm mờ thật chậm, mẹ đếm “1 – 2 – 3 – 4” theo bốn nhịp."
         }
       ],
       "materials": [
-        "Thẻ chữ a, o, ô, ơ, e, ê, i",
-        "5 xe ô tô đồ chơi",
-        "5 nắp chai",
+        "Thẻ chữ b, c, đ, x, m, n, t và a, o, ô, i, e",
+        "Thẻ số 0–10, 3 thẻ dấu >, <, =",
+        "10 nắp chai",
         "Vở ô li, bút chì",
-        "Bút màu, giấy trắng"
+        "Giấy vẽ, bút màu"
       ],
       "game": {
-        "name": "Hàng rào bãi xe",
+        "name": "Vẽ sóng biển móc hai đầu",
         "theme": "ve",
-        "minutes": 6,
-        "how": "Mẹ vẽ hai bãi xe, một bãi 2 xe, một bãi 4 xe, và viết e, ê, i lên ba chiếc xe. Con vẽ hàng rào quanh mỗi bãi chỉ bằng nét sổ thẳng và nét ngang. Sau đó con tô màu đỏ cho bãi nhiều xe hơn, màu xanh cho bãi ít xe hơn, rồi đọc to âm ghi trên ba chiếc xe."
+        "minutes": 5,
+        "how": "Mẹ vẽ một chiếc thuyền ở nửa trên tờ giấy. Con vẽ 3 hàng sóng bên dưới, mỗi con sóng là một nét móc hai đầu thật to (lượn lên – xuống thẳng – lượn tròn – hất lên), mỗi hàng 4 con sóng, mỗi hàng một màu. Con sóng nào viết liền một nét, đủ hai đầu móc tròn thì mẹ vẽ thêm một chú cá nhảy lên. Được 8 chú cá là thắng."
       },
       "reviewItems": [
         {
           "id": "t01b4-tv",
           "subject": "tieng-viet",
-          "text": "Đọc thẻ e, ê, i; nói được ê khác e ở chỗ có mũ"
+          "text": "Mẹ viết ba, bo, cô, đi, xe, me, na, ô tô ra giấy; con đánh vần từng tiếng (“bờ – a – ba”) rồi đọc trơn."
         },
         {
           "id": "t01b4-toan",
           "subject": "toan",
-          "text": "Ghép đôi hai nhóm đồ vật rồi nói bên nào nhiều hơn, bên nào ít hơn"
+          "text": "Mẹ viết 4 cặp số có chỗ trống ở giữa (6 … 3, 2 … 7, 5 … 5, 8 … 9), con đặt thẻ dấu >, <, = và đọc to từng dòng."
         },
         {
           "id": "t01b4-viet",
           "subject": "viet",
-          "text": "Viết 5 nét sổ thẳng từ trên xuống dưới trên vở ô li"
+          "text": "Con viết 1 dòng ngắn (5 nét) nét móc hai đầu cao 2 ô li, viết liền một nét: lượn lên, kéo thẳng xuống, lượn tròn, hất lên."
         }
       ]
     },
@@ -309,75 +350,78 @@
       "id": "t01b5",
       "week": 1,
       "session": 5,
-      "title": "Ôn tập tuần 1 · 7 nguyên âm · Số 1–5 · Nét ngang, nét sổ thẳng",
-      "minutes": 37,
+      "title": "Ôn tập tuần 1 · Chữ cái và tiếng hai âm · Số 0–10, dấu >, <, = · 4 nét thẳng, 3 nét móc",
+      "minutes": 35,
       "goals": [
-        "Đọc nhanh, đúng 7 âm a, o, ô, ơ, e, ê, i",
-        "Đếm, nhận biết số 1–5 và so sánh nhiều hơn – ít hơn",
-        "Ngồi và cầm bút đúng; viết được nét ngang, nét sổ thẳng"
+        "Đọc đúng âm của 29 chữ cái và đọc trơn tiếng hai âm không dấu",
+        "Đếm, xếp thứ tự và so sánh các số trong 0–10",
+        "Viết đúng chiều 4 nét thẳng và 3 nét móc cao 2 ô li"
       ],
       "parts": [
         {
           "subject": "tieng-viet",
-          "minutes": 12,
-          "content": "Ôn 7 nguyên âm a, o, ô, ơ, e, ê, i",
+          "minutes": 10,
+          "content": "Kiểm tra vui: đọc âm 29 chữ cái và tiếng hai âm không dấu",
           "steps": [
-            "Con xếp 7 thẻ chữ thành hàng, đọc xuôi một lượt rồi đọc ngược lại.",
-            "Mẹ xáo thẻ, lật từng thẻ cho con đọc nhanh; thẻ nào đọc sai mẹ để riêng và cho đọc lại cuối lượt.",
-            "Mẹ đọc một âm, con tìm thẻ; sau đó đổi vai, con đọc cho mẹ tìm.",
-            "Con xếp riêng nhóm o, ô, ơ và nhóm e, ê, rồi nói điểm khác nhau của từng chữ."
-          ]
+            "Mẹ xáo cả 29 thẻ chữ, con đọc theo âm thật nhanh trong 2 phút. Mẹ đếm số thẻ đúng, để riêng thẻ sai.",
+            "Mẹ đọc âm của các thẻ sai và của 4 cặp dễ nhầm (b–d, p–q, s–x, l–n), con chỉ đúng thẻ.",
+            "Con đọc 12 mẩu giấy mẹ viết: ba, bo, cô, đi, xe, me, na, ô tô và 4 tiếng mới bi, đo, lê, ve. Tiếng nào khó thì đánh vần rồi đọc trơn.",
+            "Mẹ mở ô Ghi chú các buổi trước: chữ nào con đã chắc thì thôi, chữ nào còn sai thì ghi lại để hỏi thêm đầu tuần 2."
+          ],
+          "passWhen": "Đọc đúng âm ít nhất 26/29 thẻ chữ và đọc đúng ít nhất 9/12 mẩu giấy ghi tiếng."
         },
         {
           "subject": "toan",
-          "minutes": 10,
-          "content": "Ôn đếm, số 1–5, nhiều hơn – ít hơn",
+          "minutes": 8,
+          "content": "Kiểm tra vui: đếm, thứ tự, so sánh các số 0–10",
           "steps": [
-            "Con xếp thẻ số 1–5 theo thứ tự, đếm xuôi rồi đếm ngược.",
-            "Mẹ giơ lần lượt cả 5 thẻ số, con lấy đúng số que tính.",
-            "Mẹ chia nắp chai thành 2 nhóm không đều, con ghép đôi và nói nhóm nào nhiều hơn, nhóm nào ít hơn."
-          ]
+            "Con đếm ngược từ 10 về 0, rồi xếp 11 thẻ số theo thứ tự từ 0 đến 10.",
+            "Mẹ hỏi 4 câu: liền trước của 8, liền sau của 4, liền trước của 10, liền sau của 0.",
+            "Mẹ viết 5 dòng có chỗ trống: 9 … 6, 3 … 5, 10 … 10, 0 … 2, 7 … 8. Con đặt thẻ dấu >, <, = và đọc to từng dòng."
+          ],
+          "passWhen": "Xếp đúng dãy số; trả lời đúng ít nhất 3/4 câu liền trước – liền sau; đặt đúng ít nhất 4/5 dấu."
         },
         {
           "subject": "viet",
-          "minutes": 8,
-          "content": "Ôn tư thế, nét ngang, nét sổ thẳng",
+          "minutes": 12,
+          "content": "Kiểm tra vui: 4 nét thẳng và 3 nét móc",
           "steps": [
-            "Con tự ngồi và cầm bút, nói lại 3 điều cần nhớ: lưng thẳng, cầm bút 3 ngón, mắt xa vở.",
-            "Con viết 1 dòng ngắn nét ngang và 1 dòng ngắn nét sổ thẳng.",
-            "Con ghép hai nét để vẽ một cái thang hoặc ô cửa sổ; mẹ khen nét thẳng."
-          ]
+            "Mẹ gọi tên nét (ngang, sổ thẳng, xiên trái, xiên phải, móc ngược, móc xuôi, móc hai đầu), con viết nét đó bằng ngón tay trên bàn. Nét nào con lưỡng lự, mẹ viết mẫu lại.",
+            "Mẹ nhắc tư thế ngồi, cách cầm bút. Con viết vào vở ô li mỗi nét thẳng 3 lần, mỗi nét móc nửa dòng (4–5 nét), tất cả cao 2 ô li.",
+            "Con tự chấm: khoanh 1 nét đẹp nhất ở mỗi dòng. Mẹ vẽ ngôi sao cạnh nét móc nào tròn, đúng chiều, chạm đúng dòng kẻ."
+          ],
+          "passWhen": "Viết đúng chiều cả 7 nét; mỗi nét móc có ít nhất 3 lần móc tròn, cao 2 ô li, chạm đúng dòng kẻ.",
+          "watch": "Con mỏi tay, nét cuối dòng xấu dần → cho con nghỉ, vẩy tay 10 giây giữa các dòng; không bắt viết lại cả dòng."
         }
       ],
       "materials": [
-        "7 thẻ chữ a, o, ô, ơ, e, ê, i",
-        "Thẻ số 1–5",
-        "5 que tính, 5 nắp chai",
-        "Xe ô tô đồ chơi",
+        "29 thẻ chữ cái chữ thường",
+        "Thẻ số 0–10, 3 thẻ dấu >, <, =",
         "Vở ô li, bút chì",
-        "Tờ bằng lái mẹ tự vẽ để thưởng"
+        "Xe đồ chơi",
+        "Giấy trắng khổ to, bút màu"
       ],
       "game": {
-        "name": "Thi bằng lái tuần 1",
+        "name": "Trạm thu phí ba nét móc",
         "theme": "o-to",
-        "minutes": 7,
-        "how": "Kiểm tra vui: mẹ xếp 5 chặng trên sàn. Mỗi chặng con làm một việc: đọc 3 thẻ chữ mẹ rút, lấy đúng số nắp chai theo thẻ số, nói nhóm nào nhiều hơn, viết một nét ngang, viết một nét sổ thẳng. Qua mỗi chặng con lái xe tiến lên; về đích mẹ trao tờ bằng lái tuần 1."
+        "minutes": 5,
+        "how": "Mẹ vẽ trên giấy khổ to một con đường có 6 trạm thu phí. Ở mỗi trạm mẹ viết sẵn một nét bằng nét chấm mờ: móc ngược, móc xuôi, móc hai đầu, rồi lặp lại lần nữa. Con lái xe đến trạm nào thì gọi tên nét, tô nét chấm mờ và viết thêm 1 nét giống thế bên cạnh để “trả phí”. Đúng chiều, móc tròn thì thanh chắn mở, xe đi tiếp. Qua đủ 6 trạm, con được chọn màu tô chiếc xe mẹ vẽ ở đích."
       },
       "reviewItems": [
         {
           "id": "t01b5-tv",
           "subject": "tieng-viet",
-          "text": "Đọc đúng cả 7 thẻ a, o, ô, ơ, e, ê, i khi mẹ xáo trộn"
+          "text": "Mẹ xáo các thẻ chữ con còn đọc sai trong tuần 1, con đọc theo âm; rồi đọc trơn 5 tiếng mẹ viết: ba, cô, đi, xe, me."
         },
         {
           "id": "t01b5-toan",
           "subject": "toan",
-          "text": "Lấy đúng số đồ vật theo thẻ số 1–5; so sánh hai nhóm nhiều hơn – ít hơn"
+          "text": "Con xếp thẻ số 0–10 theo thứ tự, trả lời 2 câu liền trước – liền sau và đặt dấu >, <, = cho 3 cặp số mẹ viết."
         },
         {
           "id": "t01b5-viet",
           "subject": "viet",
-          "text": "Viết 3 nét ngang và 3 nét sổ thẳng, ngồi và cầm bút đúng"
+          "text": "Con viết mỗi nét móc ngược, móc xuôi, móc hai đầu 3 lần vào vở ô li: cao 2 ô li, đúng chiều, móc tròn."
         }
       ]
     }
